@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 02:09 UTC",
-  "total_companies": 1311,
+  "updated_at": "2026-11-30 11:05 UTC",
+  "total_companies": 1314,
   "companies": {
     "15five": {
       "name": "15Five Inc",
@@ -1128,7 +1128,7 @@
       "ats": "Ashby",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "total_jobs_seen": 4
+      "total_jobs_seen": 5
     },
     "aurelius-systems": {
       "name": "Aurelius Systems",
@@ -1576,7 +1576,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-30",
-      "total_jobs_seen": 187
+      "total_jobs_seen": 189
     },
     "bot-auto": {
       "name": "Bot Auto",
@@ -2154,13 +2154,18 @@
       "last_seen": "2026-11-28",
       "total_jobs_seen": 2
     },
+    "cirrus-logic": {
+      "name": "Cirrus Logic",
+      "career_url": "https://job-boards.greenhouse.io/cirruslogic",
+      "ats": "Greenhouse"
+    },
     "cisco": {
       "name": "Cisco",
       "career_url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
       "ats": "Workday",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-11-29",
-      "total_jobs_seen": 1500
+      "last_seen": "2026-11-30",
+      "total_jobs_seen": 1501
     },
     "citian": {
       "name": "Citian",
@@ -2256,7 +2261,7 @@
       "ats": "Ashby",
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-29",
-      "total_jobs_seen": 465
+      "total_jobs_seen": 471
     },
     "clever": {
       "name": "Clever Inc.",
@@ -2655,8 +2660,13 @@
       "career_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
       "ats": "Workday",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "total_jobs_seen": 440
+    },
+    "crowe": {
+      "name": "Crowe",
+      "career_url": "https://crowe.wd12.myworkdayjobs.com/External_Careers",
+      "ats": "Workday"
     },
     "crunchyroll": {
       "name": "Crunchyroll",
@@ -2920,7 +2930,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-30",
-      "total_jobs_seen": 133
+      "total_jobs_seen": 135
     },
     "dma---ducharme-mcmillen-&-associates": {
       "name": "DMA - DuCharme, McMillen & Associates, Inc.",
@@ -4698,6 +4708,14 @@
       "last_seen": "2026-11-20",
       "total_jobs_seen": 1
     },
+    "huron": {
+      "name": "Huron",
+      "career_url": "https://huron.wd1.myworkdayjobs.com/huroncareers",
+      "ats": "Workday",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "total_jobs_seen": 1
+    },
     "hypebeast": {
       "name": "Hypebeast",
       "career_url": "https://jobs.lever.co/hypebeast",
@@ -5815,8 +5833,8 @@
       "career_url": "https://medtronic.wd1.myworkdayjobs.com/medtroniccareers",
       "ats": "Workday",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-26",
-      "total_jobs_seen": 1199
+      "last_seen": "2026-11-30",
+      "total_jobs_seen": 1200
     },
     "melotech": {
       "name": "Melotech",
@@ -6864,7 +6882,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
-      "total_jobs_seen": 1154
+      "total_jobs_seen": 1190
     },
     "passage-health": {
       "name": "Passage Health",
@@ -7853,7 +7871,10 @@
     "rhombus-power": {
       "name": "Rhombus Power Inc.",
       "career_url": "https://job-boards.greenhouse.io/rhombuspower",
-      "ats": "Greenhouse"
+      "ats": "Greenhouse",
+      "first_seen": "9999",
+      "last_seen": "",
+      "total_jobs_seen": 1
     },
     "rillet": {
       "name": "Rillet",
@@ -8034,7 +8055,10 @@
     "runpod": {
       "name": "Runpod",
       "career_url": "https://jobs.ashbyhq.com/runpod",
-      "ats": "Ashby"
+      "ats": "Ashby",
+      "first_seen": "9999",
+      "last_seen": "",
+      "total_jobs_seen": 1
     },
     "runway": {
       "name": "Runway",
@@ -9705,8 +9729,8 @@
       "career_url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers",
       "ats": "Workday",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-11-28",
-      "total_jobs_seen": 1230
+      "last_seen": "2026-11-30",
+      "total_jobs_seen": 1233
     },
     "vaco-by-highspring": {
       "name": "Vaco by Highspring",
@@ -9833,8 +9857,8 @@
       "career_url": "https://job-boards.greenhouse.io/vercel",
       "ats": "Greenhouse",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-19",
-      "total_jobs_seen": 75
+      "last_seen": "2026-11-30",
+      "total_jobs_seen": 76
     },
     "verda": {
       "name": "Verda",
@@ -10090,7 +10114,7 @@
       "ats": "Greenhouse",
       "first_seen": "2026-10-30",
       "last_seen": "2026-11-28",
-      "total_jobs_seen": 124
+      "total_jobs_seen": 125
     },
     "waystar": {
       "name": "Waystar",
