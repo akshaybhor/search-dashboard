@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 14:21 UTC",
-  "total_companies": 1326,
+  "updated_at": "2026-11-30 15:03 UTC",
+  "total_companies": 1329,
   "companies": {
     "15five": {
       "name": "15Five Inc",
@@ -2239,6 +2239,11 @@
       "last_seen": "2026-11-26",
       "total_jobs_seen": 10
     },
+    "clarios": {
+      "name": "Clarios",
+      "career_url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers",
+      "ats": "Workday"
+    },
     "claritypay": {
       "name": "ClarityPay",
       "career_url": "https://jobs.ashbyhq.com/claritypay",
@@ -2693,7 +2698,7 @@
       "ats": "Workday",
       "first_seen": "2026-10-22",
       "last_seen": "2026-11-30",
-      "total_jobs_seen": 444
+      "total_jobs_seen": 445
     },
     "crowe": {
       "name": "Crowe",
@@ -2756,8 +2761,8 @@
       "career_url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers",
       "ats": "Workday",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-11-28",
-      "total_jobs_seen": 18551
+      "last_seen": "2026-11-30",
+      "total_jobs_seen": 18552
     },
     "cylake": {
       "name": "Cylake",
@@ -3605,7 +3610,7 @@
       "ats": "Workday",
       "first_seen": "2026-10-24",
       "last_seen": "2026-11-30",
-      "total_jobs_seen": 1008
+      "total_jobs_seen": 1009
     },
     "figma": {
       "name": "Figma",
@@ -5228,8 +5233,8 @@
       "career_url": "https://job-boards.greenhouse.io/kaseya",
       "ats": "Greenhouse",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-25",
-      "total_jobs_seen": 10
+      "last_seen": "2026-11-30",
+      "total_jobs_seen": 11
     },
     "kastle": {
       "name": "Kastle",
@@ -8535,6 +8540,14 @@
       "last_seen": "2026-11-17",
       "total_jobs_seen": 12
     },
+    "singularity-defense": {
+      "name": "Singularity Defense",
+      "career_url": "https://ats.rippling.com/singularity-defense/jobs",
+      "ats": "Rippling",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "total_jobs_seen": 1
+    },
     "sirenopt": {
       "name": "SirenOpt",
       "career_url": "https://job-boards.greenhouse.io/sirenopt",
@@ -9750,6 +9763,11 @@
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "total_jobs_seen": 1
+    },
+    "universal-avionics": {
+      "name": "Universal Avionics",
+      "career_url": "https://job-boards.greenhouse.io/universal",
+      "ats": "Greenhouse"
     },
     "universal-music": {
       "name": "Universal Music Group",
