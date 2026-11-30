@@ -1,8 +1,53 @@
 {
-  "scraped_at": "2026-11-30 00:48 UTC",
-  "total": 54,
-  "new_count": 54,
+  "scraped_at": "2026-11-30 01:53 UTC",
+  "total": 56,
+  "new_count": 9,
   "jobs": [
+    {
+      "company": "SteerBridge",
+      "title": "Senior Software Engineer (Data Backend)",
+      "location": "Vienna, VA",
+      "url": "https://www.linkedin.com/jobs/view/4496302399/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Applied Materials",
+      "title": "Systems Engineer E3",
+      "location": "Gloucester, MA",
+      "url": "https://www.linkedin.com/jobs/view/4494288949/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Applied Materials",
+      "title": "Systems Engineer",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4494500400/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Runpod",
+      "title": "Senior ML Systems Engineer, Inference",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4470513239/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Talemexa",
+      "title": "Cloud Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4495647949/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": true
+    },
     {
       "company": "Applied Materials",
       "title": "Software Engineer",
@@ -11,6 +56,33 @@
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
+    },
+    {
+      "company": "Rolls-Royce",
+      "title": "Senior Software Engineer - Aerospace Controls",
+      "location": "Washington, VA",
+      "url": "https://www.linkedin.com/jobs/view/4495671189/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "SVI Technologies, Inc.",
+      "title": "Robotics Software Engineer",
+      "location": "Calabasas, CA",
+      "url": "https://www.linkedin.com/jobs/view/4495669022/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Talemexa",
+      "title": "DevOps Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4495646924/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": true
     },
     {
       "company": "Flowserve Corporation",
@@ -49,6 +121,15 @@
       "remote": true
     },
     {
+      "company": "scalr",
+      "title": "AI Engineer (Forward Deployed)",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4494299460/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Talemexa",
       "title": "Machine Learning Engineer",
       "location": "United States",
@@ -56,6 +137,15 @@
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": true
+    },
+    {
+      "company": "Nord Resume",
+      "title": "Senior Software Engineer",
+      "location": "Centreville, VA",
+      "url": "https://www.linkedin.com/jobs/view/4496309129/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": false
     },
     {
       "company": "Applied Materials",
@@ -71,15 +161,6 @@
       "title": "Plasma Sensing Systems Engineer",
       "location": "Santa Clara, CA",
       "url": "https://www.linkedin.com/jobs/view/4494298427/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Tesla",
-      "title": "Embedded Software Engineer, SI Data Infra",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496306258/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
@@ -121,15 +202,6 @@
       "remote": false
     },
     {
-      "company": "Applied Materials",
-      "title": "Systems Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4494500400/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "DNV",
       "title": "Senior Power Systems Engineer, Resource Integration",
       "location": "Austin, TX",
@@ -148,15 +220,6 @@
       "remote": false
     },
     {
-      "company": "Applied Materials",
-      "title": "Systems Engineer E3",
-      "location": "Gloucester, MA",
-      "url": "https://www.linkedin.com/jobs/view/4494288949/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "DNV",
       "title": "Senior Power Systems Engineer, Resource Integration",
       "location": "Medford, MA",
@@ -168,8 +231,8 @@
     {
       "company": "Slalom",
       "title": "Salesforce DevOps Architect",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461301891/",
+      "location": "Orange County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4461303901/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
@@ -177,8 +240,8 @@
     {
       "company": "Slalom",
       "title": "Salesforce DevOps Architect",
-      "location": "Orange County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461303901/",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4461301891/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
@@ -328,19 +391,10 @@
       "remote": false
     },
     {
-      "company": "Superworq",
-      "title": "Python Software Engineer",
+      "company": "DocVerify",
+      "title": "ML Infrastructure Engineer",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495358956/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Superworq",
-      "title": "Java Software Engineer, Associate",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495376146/",
+      "url": "https://www.linkedin.com/jobs/view/4496090623/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": true
@@ -382,42 +436,6 @@
       "remote": false
     },
     {
-      "company": "DocVerify",
-      "title": "ML Infrastructure Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4496090623/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Superworq",
-      "title": "DevOps Engineer, Sr.",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495378060/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Superworq",
-      "title": "DevOps Deployment Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495365561/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Superworq",
-      "title": "Data Engineer - Remote",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495362709/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
       "company": "Salesforce",
       "title": "Machine Learning Engineer - MTS",
       "location": "Bellevue, WA",
@@ -454,19 +472,19 @@
       "remote": false
     },
     {
+      "company": "BarkReply",
+      "title": "Software Engineer Intern",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4496093388/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
       "company": "talentpluto",
       "title": "Mid-Level Software Engineer",
       "location": "New York, NY",
       "url": "https://www.linkedin.com/jobs/view/4496096507/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Nextech",
-      "title": "Systems Engineer",
-      "location": "Terre Haute, IN",
-      "url": "https://www.linkedin.com/jobs/view/4494283877/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
@@ -492,490 +510,85 @@
   ],
   "new_jobs": [
     {
-      "company": "Applied Materials",
-      "title": "Software Engineer",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494502282/",
+      "company": "SteerBridge",
+      "title": "Senior Software Engineer (Data Backend)",
+      "location": "Vienna, VA",
+      "url": "https://www.linkedin.com/jobs/view/4496302399/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Flowserve Corporation",
-      "title": "Data Engineer MS Fabric",
-      "location": "Irving, TX",
-      "url": "https://www.linkedin.com/jobs/view/4495643947/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Goldman Sachs",
-      "title": "Asset & Wealth Management-Data Engineer-Associate-Richardson",
-      "location": "Richardson, TX",
-      "url": "https://www.linkedin.com/jobs/view/4495650487/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Talemexa",
-      "title": "AI Engineer",
+      "company": "Runpod",
+      "title": "Senior ML Systems Engineer, Inference",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495660249/",
+      "url": "https://www.linkedin.com/jobs/view/4470513239/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": true
     },
     {
       "company": "Talemexa",
-      "title": "Data Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495643977/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Talemexa",
-      "title": "Machine Learning Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495651627/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Software Engineer",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494299400/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Plasma Sensing Systems Engineer",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494298427/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Tesla",
-      "title": "Embedded Software Engineer, SI Data Infra",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496306258/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461311793/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4461307889/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "DNV",
-      "title": "Senior Power Systems Engineer, Resource Integration",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4471198747/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4461311790/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Systems Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4494500400/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "DNV",
-      "title": "Senior Power Systems Engineer, Resource Integration",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4471404540/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4461307890/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Systems Engineer E3",
-      "location": "Gloucester, MA",
-      "url": "https://www.linkedin.com/jobs/view/4494288949/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "DNV",
-      "title": "Senior Power Systems Engineer, Resource Integration",
-      "location": "Medford, MA",
-      "url": "https://www.linkedin.com/jobs/view/4471406381/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461301891/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Orange County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461303901/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4461306832/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Denver, CO",
-      "url": "https://www.linkedin.com/jobs/view/4461302888/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4460999879/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461301892/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Portland, OR",
-      "url": "https://www.linkedin.com/jobs/view/4461302886/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "DNV",
-      "title": "Senior Power Systems Engineer, Resource Integration",
-      "location": "Portland, OR",
-      "url": "https://www.linkedin.com/jobs/view/4471196752/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Salt Lake City, UT",
-      "url": "https://www.linkedin.com/jobs/view/4461304841/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Miami, FL",
-      "url": "https://www.linkedin.com/jobs/view/4461309822/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4461304839/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Slalom",
-      "title": "Salesforce DevOps Architect",
-      "location": "Minneapolis, MN",
-      "url": "https://www.linkedin.com/jobs/view/4461309821/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Lead Software Engineer",
-      "location": "Windsor, CT",
-      "url": "https://www.linkedin.com/jobs/view/4494283987/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Synechron",
-      "title": "Senior Java Software Engineer",
-      "location": "Charlotte, NC",
-      "url": "https://www.linkedin.com/jobs/view/4492622084/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Focus Cloud Group",
-      "title": "Software Engineer",
-      "location": "Houston, TX",
-      "url": "https://www.linkedin.com/jobs/view/4483487398/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Focus Cloud Group",
-      "title": "Senior Software Engineer",
-      "location": "Houston, TX",
-      "url": "https://www.linkedin.com/jobs/view/4481812269/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Capgemini",
-      "title": "Lead Software Engineer - Senior GECX AI Engineer-",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4494224369/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "VetJobs",
-      "title": "Software Developer - Pittsburgh, PA",
-      "location": "Pittsburgh, PA",
-      "url": "https://www.linkedin.com/jobs/view/4495629913/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Superworq",
-      "title": "Python Software Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495358956/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Superworq",
-      "title": "Java Software Engineer, Associate",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495376146/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Trubot Technology",
-      "title": "Senior Software Engineer",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4449336929/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Trubot Technology",
-      "title": "Robotics Software Engineer \u2013 Full Stack Mobile Robotics (ROS2)",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4436057914/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Rivet Industries",
-      "title": "Software Engineer, XR Team",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4496095496/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Oliver James",
       "title": "Cloud Engineer",
-      "location": "Overland Park, KS",
-      "url": "https://www.linkedin.com/jobs/view/4495648754/",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4495647949/",
+      "date_posted": "2026-11-29",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Rolls-Royce",
+      "title": "Senior Software Engineer - Aerospace Controls",
+      "location": "Washington, VA",
+      "url": "https://www.linkedin.com/jobs/view/4495671189/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "DocVerify",
-      "title": "ML Infrastructure Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4496090623/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Superworq",
-      "title": "DevOps Engineer, Sr.",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495378060/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Superworq",
-      "title": "DevOps Deployment Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495365561/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Superworq",
-      "title": "Data Engineer - Remote",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4495362709/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Salesforce",
-      "title": "Machine Learning Engineer - MTS",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4496304148/",
+      "company": "SVI Technologies, Inc.",
+      "title": "Robotics Software Engineer",
+      "location": "Calabasas, CA",
+      "url": "https://www.linkedin.com/jobs/view/4495669022/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Salesforce",
-      "title": "Machine Learning Engineer - MTS",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496090505/",
+      "company": "Talemexa",
+      "title": "DevOps Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4495646924/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
-      "remote": false
+      "remote": true
     },
     {
-      "company": "Shields Group Search",
-      "title": "Machine Learning Engineer",
+      "company": "scalr",
+      "title": "AI Engineer (Forward Deployed)",
       "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4491876560/",
+      "url": "https://www.linkedin.com/jobs/view/4494299460/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Salesforce",
-      "title": "Machine Learning Engineer - MTS",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496303185/",
+      "company": "Nord Resume",
+      "title": "Senior Software Engineer",
+      "location": "Centreville, VA",
+      "url": "https://www.linkedin.com/jobs/view/4496309129/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "talentpluto",
-      "title": "Mid-Level Software Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4496096507/",
+      "company": "BarkReply",
+      "title": "Software Engineer Intern",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4496093388/",
       "date_posted": "2026-11-29",
       "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Nextech",
-      "title": "Systems Engineer",
-      "location": "Terre Haute, IN",
-      "url": "https://www.linkedin.com/jobs/view/4494283877/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Uniform Advantage (UA Brands)",
-      "title": "Manhattan SCALE 2016 WMS Software Developer",
-      "location": "Lithia Springs, GA",
-      "url": "https://www.linkedin.com/jobs/view/4495635516/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Synechron",
-      "title": "Software Engineer in Test",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4491653497/",
-      "date_posted": "2026-11-29",
-      "ats": "LinkedIn",
-      "remote": false
+      "remote": true
     }
   ]
 }

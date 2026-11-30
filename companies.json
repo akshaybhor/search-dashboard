@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 01:03 UTC",
-  "total_companies": 1308,
+  "updated_at": "2026-11-30 02:09 UTC",
+  "total_companies": 1311,
   "companies": {
     "15five": {
       "name": "15Five Inc",
@@ -1128,7 +1128,7 @@
       "ats": "Ashby",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "total_jobs_seen": 3
+      "total_jobs_seen": 4
     },
     "aurelius-systems": {
       "name": "Aurelius Systems",
@@ -1576,7 +1576,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-30",
-      "total_jobs_seen": 185
+      "total_jobs_seen": 187
     },
     "bot-auto": {
       "name": "Bot Auto",
@@ -2256,7 +2256,7 @@
       "ats": "Ashby",
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-29",
-      "total_jobs_seen": 459
+      "total_jobs_seen": 465
     },
     "clever": {
       "name": "Clever Inc.",
@@ -2920,7 +2920,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-30",
-      "total_jobs_seen": 131
+      "total_jobs_seen": 133
     },
     "dma---ducharme-mcmillen-&-associates": {
       "name": "DMA - DuCharme, McMillen & Associates, Inc.",
@@ -3717,7 +3717,10 @@
     "focus-cloud": {
       "name": "Focus Cloud Group",
       "career_url": "https://jobs.ashbyhq.com/focus",
-      "ats": "Ashby"
+      "ats": "Ashby",
+      "first_seen": "9999",
+      "last_seen": "",
+      "total_jobs_seen": 1
     },
     "foodsmart": {
       "name": "Foodsmart",
@@ -4317,7 +4320,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-30",
-      "total_jobs_seen": 154
+      "total_jobs_seen": 155
     },
     "gusto": {
       "name": "Gusto",
@@ -5687,6 +5690,14 @@
       "last_seen": "2026-11-08",
       "total_jobs_seen": 1
     },
+    "major-league-baseball-mlb": {
+      "name": "Major League Baseball (MLB)",
+      "career_url": "https://job-boards.greenhouse.io/majorleaguebaseball",
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "total_jobs_seen": 1
+    },
     "mapbox": {
       "name": "Mapbox Inc",
       "career_url": "https://jobs.ashbyhq.com/mapbox",
@@ -6853,7 +6864,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
-      "total_jobs_seen": 1118
+      "total_jobs_seen": 1154
     },
     "passage-health": {
       "name": "Passage Health",
@@ -7839,6 +7850,11 @@
       "last_seen": "2026-10-31",
       "total_jobs_seen": 1
     },
+    "rhombus-power": {
+      "name": "Rhombus Power Inc.",
+      "career_url": "https://job-boards.greenhouse.io/rhombuspower",
+      "ats": "Greenhouse"
+    },
     "rillet": {
       "name": "Rillet",
       "career_url": "https://jobs.ashbyhq.com/rillet",
@@ -8014,6 +8030,11 @@
       "first_seen": "2026-10-30",
       "last_seen": "2026-11-24",
       "total_jobs_seen": 41
+    },
+    "runpod": {
+      "name": "Runpod",
+      "career_url": "https://jobs.ashbyhq.com/runpod",
+      "ats": "Ashby"
     },
     "runway": {
       "name": "Runway",
@@ -10069,7 +10090,7 @@
       "ats": "Greenhouse",
       "first_seen": "2026-10-30",
       "last_seen": "2026-11-28",
-      "total_jobs_seen": 123
+      "total_jobs_seen": 124
     },
     "waystar": {
       "name": "Waystar",
