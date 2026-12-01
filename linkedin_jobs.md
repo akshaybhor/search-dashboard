@@ -1,7 +1,7 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-01 03:10 UTC*
+*Last updated: 2026-12-01 03:45 UTC*
 
-**102 new role(s)** since last run · 287 total in last 5h
+**103 new role(s)** since last run · 275 total in last 5h
 
 ### [Senior Software Engineer, Backend](https://www.linkedin.com/jobs/view/4496537999/) — Beacon AI
 - 📍 **Location:** San Carlos, CA
@@ -167,20 +167,24 @@
 - 📍 **Location:** Austin, TX
 - 🕒 **Posted:** 2026-11-30
 
-### [Senior Platform Engineer](https://www.linkedin.com/jobs/view/4496242167/) — Apellai
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-11-30
-
 ### [Associate Systems Engineer](https://www.linkedin.com/jobs/view/4492795356/) — MITRE
 - 📍 **Location:** Bedford, MA
+- 🕒 **Posted:** 2026-11-30
+
+### [ML Infrastructure Engineer](https://www.linkedin.com/jobs/view/4496248012/) — Alpaca Research
+- 📍 **Location:** Cambridge, MA
+- 🕒 **Posted:** 2026-11-30
+
+### [Senior Engineer, Platform Engineering & AI Enablement](https://www.linkedin.com/jobs/view/4481500258/) — Alkermes
+- 📍 **Location:** Greater Boston
 - 🕒 **Posted:** 2026-11-30
 
 ### [Senior Platform Engineer](https://www.linkedin.com/jobs/view/4492072344/) — MITRE
 - 📍 **Location:** Bedford, MA
 - 🕒 **Posted:** 2026-11-30
 
-### [Senior Engineer, Platform Engineering & AI Enablement](https://www.linkedin.com/jobs/view/4481500258/) — Alkermes
-- 📍 **Location:** Greater Boston
+### [Senior Platform Engineer](https://www.linkedin.com/jobs/view/4496242167/) — Apellai
+- 📍 **Location:** Boston, MA
 - 🕒 **Posted:** 2026-11-30
 
 ### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4493688450/) — MiniMed
@@ -211,11 +215,15 @@
 - 📍 **Location:** Greater Sydney Area
 - 🕒 **Posted:** 2026-11-30
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4496567694/) — Nebula Partners
+### [Software Engineer](https://www.linkedin.com/jobs/view/4496579083/) — Nebula Partners
 - 📍 **Location:** Alpharetta, GA
 - 🕒 **Posted:** 2026-11-30
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4496579083/) — Nebula Partners
+### [Software Developer](https://www.linkedin.com/jobs/view/4496568627/) — Nebula Partners
+- 📍 **Location:** Alpharetta, GA
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4496567694/) — Nebula Partners
 - 📍 **Location:** Alpharetta, GA
 - 🕒 **Posted:** 2026-11-30
 
@@ -273,10 +281,6 @@
 
 ### [Sr. Systems Engineer (Active Directory)](https://www.linkedin.com/jobs/view/4446163068/) — Berkley Technology Services
 - 📍 **Location:** Wilmington, DE
-- 🕒 **Posted:** 2026-11-30
-
-### [Senior Control Systems Engineer](https://www.linkedin.com/jobs/view/4496544797/) — Talently
-- 📍 **Location:** Hightstown, NJ
 - 🕒 **Posted:** 2026-11-30
 
 ### [Software Engineer, Kernels/CUDA (C++)](https://www.linkedin.com/jobs/view/4496529852/) — SpaceX
@@ -359,6 +363,10 @@
 - 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-11-30
 
+### [AI Software Engineer](https://www.linkedin.com/jobs/view/4494582254/) — Talener
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-11-30
+
 ### [Software Engineer - Payment Services](https://www.linkedin.com/jobs/view/4496541880/) — Costco Wholesale
 - 📍 **Location:** Seattle, WA
 - 🕒 **Posted:** 2026-11-30
@@ -367,12 +375,8 @@
 - 📍 **Location:** Torrance, CA
 - 🕒 **Posted:** 2026-11-30
 
-### [Sr. Lead Software Engineer/Architect](https://www.linkedin.com/jobs/view/4496531016/) — Newell Brands
+### [Software Engineer](https://www.linkedin.com/jobs/view/4494575599/) — SoftEdge
 - 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-11-30
-
-### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4496224913/) — Bluestaq
-- 📍 **Location:** Dallas, TX
 - 🕒 **Posted:** 2026-11-30
 
 ### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4494528266/) — Virtusa
