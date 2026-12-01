@@ -461,6 +461,12 @@
     "status": "found",
     "total_jobs": 34
   },
+  "alaffia-health": {
+    "jobs_seen": 1,
+    "name": "Alaffia Health",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "alans": {
     "jobs_seen": 1,
     "name": "ALANS Group",
@@ -527,6 +533,12 @@
     "probed_at": "2026-11-30",
     "status": "not_found"
   },
+  "alkermes": {
+    "jobs_seen": 1,
+    "name": "Alkermes",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "allcares": {
     "jobs_seen": 2,
     "name": "AllCares",
@@ -546,6 +558,12 @@
     "probed_at": "2026-11-10",
     "status": "found",
     "total_jobs": 327
+  },
+  "allegro-microsystems": {
+    "jobs_seen": 1,
+    "name": "Allegro MicroSystems",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
   },
   "allen-institute": {
     "jobs_seen": 3,
@@ -577,6 +595,12 @@
     "jobs_seen": 3,
     "name": "ALO",
     "probed_at": "2026-11-13",
+    "status": "not_found"
+  },
+  "aloolaio": {
+    "jobs_seen": 2,
+    "name": "Aloola.io",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "alpine-an-itw-company": {
@@ -781,6 +805,12 @@
     "probed_at": "2026-11-29",
     "status": "not_found"
   },
+  "analysis": {
+    "jobs_seen": 1,
+    "name": "Analysis Group",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "anavation": {
     "jobs_seen": 1,
     "name": "AnaVation LLC",
@@ -873,6 +903,12 @@
     "jobs_seen": 2,
     "name": "Apartments.com",
     "probed_at": "2026-11-13",
+    "status": "not_found"
+  },
+  "apellai": {
+    "jobs_seen": 1,
+    "name": "Apellai",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "apetan-consulting": {
@@ -1031,6 +1067,12 @@
     "jobs_seen": 1,
     "name": "Arconic",
     "probed_at": "2026-11-27",
+    "status": "not_found"
+  },
+  "ares-management": {
+    "jobs_seen": 1,
+    "name": "Ares Management",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "aretum": {
@@ -1499,6 +1541,12 @@
     "probed_at": "2026-11-15",
     "status": "not_found"
   },
+  "avanos-medical": {
+    "jobs_seen": 1,
+    "name": "Avanos Medical",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "aventis-solutions": {
     "jobs_seen": 2,
     "name": "Aventis Solutions",
@@ -1543,6 +1591,12 @@
     "jobs_seen": 2,
     "name": "Axelon Services Corporation",
     "probed_at": "2026-11-26",
+    "status": "not_found"
+  },
+  "axiamatic": {
+    "jobs_seen": 1,
+    "name": "Axiamatic",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "axiom": {
@@ -1813,10 +1867,28 @@
     "probed_at": "2026-11-25",
     "status": "not_found"
   },
+  "belcan": {
+    "jobs_seen": 2,
+    "name": "Belcan",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "belfry": {
     "jobs_seen": 1,
     "name": "Belfry",
     "probed_at": "2026-11-29",
+    "status": "not_found"
+  },
+  "bellatrix-systems": {
+    "jobs_seen": 1,
+    "name": "Bellatrix Systems LLC",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
+  "benchstack-ai": {
+    "jobs_seen": 1,
+    "name": "Benchstack Ai",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "bentley-systems": {
@@ -1871,6 +1943,12 @@
     "jobs_seen": 1,
     "name": "Berlin Space Technologies GmbH",
     "probed_at": "2026-11-27",
+    "status": "not_found"
+  },
+  "bet365": {
+    "jobs_seen": 4,
+    "name": "bet365",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "beth-israel-lahey-health": {
@@ -2029,6 +2107,14 @@
     "probed_at": "2026-11-18",
     "status": "not_found"
   },
+  "blue-cross-and-blue-shield-of-vermont": {
+    "ats": "Lever",
+    "career_url": "https://jobs.lever.co/blue",
+    "name": "Blue Cross and Blue Shield of Vermont",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 12
+  },
   "blue-cross-blue-shield-of-massachusetts": {
     "ats": "Lever",
     "career_url": "https://jobs.lever.co/blue",
@@ -2122,6 +2208,14 @@
     "name": "Bonduelle",
     "probed_at": "2026-11-24",
     "status": "not_found"
+  },
+  "boom-supersonic": {
+    "ats": "Rippling",
+    "career_url": "https://ats.rippling.com/boom-supersonic/jobs",
+    "name": "Boom Supersonic",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 20
   },
   "border-states": {
     "jobs_seen": 2,
@@ -2223,6 +2317,12 @@
     "jobs_seen": 1,
     "name": "BridgeView",
     "probed_at": "2026-11-29",
+    "status": "not_found"
+  },
+  "briefly": {
+    "jobs_seen": 1,
+    "name": "Briefly",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "brightpath-associates": {
@@ -2507,10 +2607,22 @@
     "status": "found",
     "total_jobs": 39
   },
+  "carhartt": {
+    "jobs_seen": 1,
+    "name": "Carhartt",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "caris-life-sciences": {
     "jobs_seen": 3,
     "name": "Caris Life Sciences",
     "probed_at": "2026-11-13",
+    "status": "not_found"
+  },
+  "carmichael-lynch": {
+    "jobs_seen": 2,
+    "name": "Carmichael Lynch",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "carr-riggs-&-ingram": {
@@ -2653,6 +2765,12 @@
     "jobs_seen": 1,
     "name": "Century Health",
     "probed_at": "2026-11-20",
+    "status": "not_found"
+  },
+  "cepeda": {
+    "jobs_seen": 1,
+    "name": "Cepeda",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "cerbo": {
@@ -2885,6 +3003,12 @@
     "probed_at": "2026-11-12",
     "status": "not_found"
   },
+  "cirruslabs": {
+    "jobs_seen": 1,
+    "name": "CirrusLabs",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "cis": {
     "jobs_seen": 2,
     "name": "CIS TECHNOLOGIES INC",
@@ -2995,6 +3119,12 @@
     "probed_at": "2026-11-19",
     "status": "not_found"
   },
+  "coda-search\u2502staffing": {
+    "jobs_seen": 1,
+    "name": "Coda Search\u2502Staffing",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "code-and-theory": {
     "ats": "Greenhouse",
     "career_url": "https://job-boards.greenhouse.io/codeandtheory",
@@ -3056,6 +3186,12 @@
     "probed_at": "2026-11-22",
     "status": "found",
     "total_jobs": 108
+  },
+  "cognitron": {
+    "jobs_seen": 1,
+    "name": "Cognitron",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
   },
   "cognizant": {
     "jobs_seen": 24,
@@ -3149,6 +3285,12 @@
     "probed_at": "2026-11-23",
     "status": "not_found"
   },
+  "communitech-recruitment": {
+    "jobs_seen": 2,
+    "name": "CommuniTech Recruitment Group",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "commure": {
     "ats": "Ashby",
     "career_url": "https://jobs.ashbyhq.com/commure",
@@ -3171,6 +3313,14 @@
     "probed_at": "2026-11-08",
     "status": "not_found"
   },
+  "complete-automation-controls": {
+    "ats": "Ashby",
+    "career_url": "https://jobs.ashbyhq.com/complete",
+    "name": "Complete Automation Controls, LLC",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 6
+  },
   "compunnel": {
     "jobs_seen": 2,
     "name": "Compunnel Inc.",
@@ -3190,6 +3340,12 @@
     "probed_at": "2026-11-12",
     "status": "found",
     "total_jobs": 25
+  },
+  "comtech-telecommunications": {
+    "jobs_seen": 1,
+    "name": "Comtech Telecommunications Corp.",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
   },
   "concora-credit": {
     "jobs_seen": 2,
@@ -3254,6 +3410,14 @@
     "name": "Consertus",
     "probed_at": "2026-11-11",
     "status": "not_found"
+  },
+  "constellation": {
+    "ats": "Ashby",
+    "career_url": "https://jobs.ashbyhq.com/constellation",
+    "name": "Constellation",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 7
   },
   "constructconnect": {
     "jobs_seen": 2,
@@ -3323,6 +3487,12 @@
     "status": "found",
     "total_jobs": 4
   },
+  "cora": {
+    "jobs_seen": 1,
+    "name": "CORA",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "core4ce": {
     "jobs_seen": 1,
     "name": "Core4ce",
@@ -3367,6 +3537,12 @@
     "jobs_seen": 1,
     "name": "CosmoProf Beauty",
     "probed_at": "2026-11-23",
+    "status": "not_found"
+  },
+  "costco-wholesale": {
+    "jobs_seen": 1,
+    "name": "Costco Wholesale",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "cotality": {
@@ -3615,6 +3791,12 @@
     "probed_at": "2026-11-30",
     "status": "not_found"
   },
+  "d-e-shaw-research": {
+    "jobs_seen": 1,
+    "name": "D. E. Shaw Research",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "da-davidson-companies": {
     "jobs_seen": 1,
     "name": "D.A. Davidson Companies",
@@ -3789,6 +3971,12 @@
     "probed_at": "2026-11-25",
     "status": "not_found"
   },
+  "deeprecai": {
+    "jobs_seen": 1,
+    "name": "DeepRec.ai",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "deka-research-&-development": {
     "jobs_seen": 1,
     "name": "DEKA Research & Development",
@@ -3949,6 +4137,12 @@
     "jobs_seen": 5,
     "name": "Digital Realty",
     "probed_at": "2026-11-09",
+    "status": "not_found"
+  },
+  "digital-science": {
+    "jobs_seen": 2,
+    "name": "Digital Science",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "digital-technology-international": {
@@ -4417,10 +4611,24 @@
     "probed_at": "2026-11-18",
     "status": "not_found"
   },
+  "enable-dental": {
+    "ats": "Lever",
+    "career_url": "https://jobs.lever.co/enable",
+    "name": "Enable Dental",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 6
+  },
   "encloud-services": {
     "jobs_seen": 1,
     "name": "eNcloud Services LLC",
     "probed_at": "2026-11-28",
+    "status": "not_found"
+  },
+  "endurion": {
+    "jobs_seen": 3,
+    "name": "Endurion",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "enexus-global": {
@@ -4477,6 +4685,12 @@
     "jobs_seen": 4,
     "name": "Entec Partners",
     "probed_at": "2026-11-21",
+    "status": "not_found"
+  },
+  "entech": {
+    "jobs_seen": 1,
+    "name": "Entech",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "entegee": {
@@ -4675,6 +4889,12 @@
     "probed_at": "2026-11-19",
     "status": "not_found"
   },
+  "eureka-robotics": {
+    "jobs_seen": 1,
+    "name": "Eureka Robotics",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "eventual": {
     "ats": "Ashby",
     "career_url": "https://jobs.ashbyhq.com/eventual",
@@ -4729,6 +4949,12 @@
     "jobs_seen": 5,
     "name": "Exelon",
     "probed_at": "2026-11-12",
+    "status": "not_found"
+  },
+  "exemplar-luxury": {
+    "jobs_seen": 1,
+    "name": "Exemplar Luxury Group",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "exl": {
@@ -5017,6 +5243,12 @@
     "jobs_seen": 7,
     "name": "FIS",
     "probed_at": "2026-11-08",
+    "status": "not_found"
+  },
+  "fisher-investments": {
+    "jobs_seen": 6,
+    "name": "Fisher Investments",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "fitch-ratings": {
@@ -5555,6 +5787,12 @@
     "jobs_seen": 4,
     "name": "Georgia Tech Research Institute",
     "probed_at": "2026-11-10",
+    "status": "not_found"
+  },
+  "giga": {
+    "jobs_seen": 2,
+    "name": "Giga",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "gigs": {
@@ -6229,6 +6467,12 @@
     "status": "found",
     "total_jobs": 29
   },
+  "horiba-laqua-emea": {
+    "jobs_seen": 1,
+    "name": "HORIBA LAQUA EMEA",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "hotplate": {
     "ats": "Ashby",
     "career_url": "https://jobs.ashbyhq.com/hotplate",
@@ -6535,6 +6779,12 @@
     "jobs_seen": 2,
     "name": "InfoDyne Solutions, LLC",
     "probed_at": "2026-11-19",
+    "status": "not_found"
+  },
+  "infoimage": {
+    "jobs_seen": 1,
+    "name": "InfoIMAGE, Inc.",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "infojini": {
@@ -6879,6 +7129,14 @@
     "status": "found",
     "total_jobs": 34
   },
+  "iterable": {
+    "ats": "Ashby",
+    "career_url": "https://jobs.ashbyhq.com/iterable",
+    "name": "Iterable",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 17
+  },
   "itmc-systems": {
     "jobs_seen": 2,
     "name": "ITMC Systems, Inc",
@@ -6995,6 +7253,12 @@
     "jobs_seen": 4,
     "name": "JM Family Enterprises, Inc.",
     "probed_at": "2026-11-11",
+    "status": "not_found"
+  },
+  "jmd": {
+    "jobs_seen": 2,
+    "name": "JMD Technologies Inc.",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "jobba-trade": {
@@ -7121,6 +7385,12 @@
     "jobs_seen": 5,
     "name": "Kake",
     "probed_at": "2026-11-19",
+    "status": "not_found"
+  },
+  "kaleido": {
+    "jobs_seen": 1,
+    "name": "Kaleido",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "kansas-city-national-security-campus": {
@@ -7301,6 +7571,14 @@
     "probed_at": "2026-11-23",
     "status": "not_found"
   },
+  "kite": {
+    "ats": "Ashby",
+    "career_url": "https://jobs.ashbyhq.com/kite",
+    "name": "Kite Technologies",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 7
+  },
   "kkr": {
     "jobs_seen": 2,
     "name": "KKR",
@@ -7334,6 +7612,12 @@
     "probed_at": "2026-11-24",
     "status": "found",
     "total_jobs": 16
+  },
+  "kodeva": {
+    "jobs_seen": 1,
+    "name": "Kodeva LLC",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
   },
   "koniag-government-services": {
     "jobs_seen": 2,
@@ -7439,6 +7723,12 @@
     "probed_at": "2026-11-19",
     "status": "not_found"
   },
+  "laravel": {
+    "jobs_seen": 1,
+    "name": "Laravel",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "latham-&-watkins": {
     "jobs_seen": 2,
     "name": "Latham & Watkins",
@@ -7499,10 +7789,22 @@
     "probed_at": "2026-11-25",
     "status": "not_found"
   },
+  "learnvector": {
+    "jobs_seen": 1,
+    "name": "LearnVector",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "ledgent-technology": {
     "jobs_seen": 4,
     "name": "Ledgent Technology",
     "probed_at": "2026-11-12",
+    "status": "not_found"
+  },
+  "legence": {
+    "jobs_seen": 1,
+    "name": "Legence",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "leggett-&-platt": {
@@ -8147,6 +8449,12 @@
     "status": "found",
     "total_jobs": 674
   },
+  "mckinsey-&-company": {
+    "jobs_seen": 2,
+    "name": "McKinsey & Company",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "mecagent": {
     "jobs_seen": 1,
     "name": "MecAgent",
@@ -8257,6 +8565,12 @@
     "jobs_seen": 4,
     "name": "Metas Solutions",
     "probed_at": "2026-11-10",
+    "status": "not_found"
+  },
+  "metlife": {
+    "jobs_seen": 2,
+    "name": "MetLife",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "metroplushealth": {
@@ -8371,6 +8685,14 @@
     "probed_at": "2026-11-21",
     "status": "not_found"
   },
+  "mindbody": {
+    "ats": "Ashby",
+    "career_url": "https://jobs.ashbyhq.com/mindbody",
+    "name": "Mindbody",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 20
+  },
   "mindex": {
     "jobs_seen": 2,
     "name": "Mindex",
@@ -8393,6 +8715,12 @@
     "jobs_seen": 7,
     "name": "MiniMed",
     "probed_at": "2026-11-08",
+    "status": "not_found"
+  },
+  "minnesota-it-services": {
+    "jobs_seen": 1,
+    "name": "Minnesota IT Services",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "mintive": {
@@ -8563,6 +8891,12 @@
     "probed_at": "2026-11-10",
     "status": "not_found"
   },
+  "monolithic-power-systems": {
+    "jobs_seen": 1,
+    "name": "Monolithic Power Systems",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "monster-energy": {
     "ats": "Greenhouse",
     "career_url": "https://job-boards.greenhouse.io/monsterenergy",
@@ -8644,6 +8978,14 @@
     "name": "Mosai",
     "probed_at": "2026-11-13",
     "status": "not_found"
+  },
+  "moss": {
+    "ats": "Ashby",
+    "career_url": "https://jobs.ashbyhq.com/moss",
+    "name": "Moss",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 33
   },
   "motherson": {
     "jobs_seen": 1,
@@ -8859,6 +9201,18 @@
     "probed_at": "2026-11-19",
     "status": "not_found"
   },
+  "nebraska-department-of-health-and-human-services": {
+    "jobs_seen": 1,
+    "name": "Nebraska Department of Health and Human Services",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
+  "nebula-partners": {
+    "jobs_seen": 5,
+    "name": "Nebula Partners",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "neerinfo-solutions": {
     "jobs_seen": 2,
     "name": "NeerInfo Solutions",
@@ -8869,6 +9223,12 @@
     "jobs_seen": 1,
     "name": "Nelnet",
     "probed_at": "2026-11-23",
+    "status": "not_found"
+  },
+  "neogen": {
+    "jobs_seen": 2,
+    "name": "Neogen Corporation",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "neon-aero": {
@@ -8921,6 +9281,12 @@
     "jobs_seen": 2,
     "name": "Netspend",
     "probed_at": "2026-11-16",
+    "status": "not_found"
+  },
+  "netsuite": {
+    "jobs_seen": 1,
+    "name": "NetSuite",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "neuberger": {
@@ -8997,6 +9363,12 @@
     "probed_at": "2026-11-24",
     "status": "not_found"
   },
+  "nextphaseai": {
+    "jobs_seen": 1,
+    "name": "NextPhase.ai",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "nextwo": {
     "jobs_seen": 1,
     "name": "Nextwo Co.",
@@ -9051,6 +9423,12 @@
     "jobs_seen": 2,
     "name": "NLB Services",
     "probed_at": "2026-11-18",
+    "status": "not_found"
+  },
+  "noble-machines": {
+    "jobs_seen": 1,
+    "name": "Noble Machines",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "noblis": {
@@ -9301,6 +9679,12 @@
     "probed_at": "2026-11-16",
     "status": "not_found"
   },
+  "odme-solutions": {
+    "jobs_seen": 1,
+    "name": "ODME SOLUTIONS, LLC",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "oec": {
     "jobs_seen": 2,
     "name": "OEC",
@@ -9363,6 +9747,12 @@
     "jobs_seen": 4,
     "name": "Group One Trading",
     "probed_at": "2026-11-11",
+    "status": "not_found"
+  },
+  "one51-|-data-analytics-&-ai-consulting": {
+    "jobs_seen": 1,
+    "name": "One51 | Data, Analytics & AI Consulting",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "oneblood": {
@@ -9461,6 +9851,14 @@
     "probed_at": "2026-11-16",
     "status": "not_found"
   },
+  "opiniion": {
+    "ats": "Rippling",
+    "career_url": "https://ats.rippling.com/opiniion/jobs",
+    "name": "Opiniion Inc.",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 9
+  },
   "optimize-search": {
     "jobs_seen": 1,
     "name": "Optimize Search Group",
@@ -9531,6 +9929,12 @@
     "jobs_seen": 3,
     "name": "Ovative Group",
     "probed_at": "2026-11-12",
+    "status": "not_found"
+  },
+  "oxygenai": {
+    "jobs_seen": 1,
+    "name": "OxygenAI",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "paccar": {
@@ -9765,6 +10169,12 @@
     "probed_at": "2026-11-11",
     "status": "not_found"
   },
+  "penguin-random-house": {
+    "jobs_seen": 1,
+    "name": "Penguin Random House",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "peoplebank": {
     "jobs_seen": 2,
     "name": "Peoplebank",
@@ -9871,6 +10281,14 @@
     "status": "found",
     "total_jobs": 12
   },
+  "phoenix-cyber": {
+    "ats": "Ashby",
+    "career_url": "https://jobs.ashbyhq.com/phoenix",
+    "name": "Phoenix Cyber",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 8
+  },
   "photon": {
     "jobs_seen": 5,
     "name": "Photon",
@@ -9973,6 +10391,12 @@
     "probed_at": "2026-11-20",
     "status": "not_found"
   },
+  "planview": {
+    "jobs_seen": 1,
+    "name": "Planview",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "plug": {
     "jobs_seen": 3,
     "name": "Plug",
@@ -10039,6 +10463,12 @@
     "probed_at": "2026-11-27",
     "status": "not_found"
   },
+  "posit-pbc": {
+    "jobs_seen": 1,
+    "name": "Posit PBC",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "postman": {
     "ats": "Workday",
     "career_url": "https://postman.wd108.myworkdayjobs.com/Careers",
@@ -10093,6 +10523,12 @@
     "jobs_seen": 2,
     "name": "Premier Global Links LLC",
     "probed_at": "2026-11-28",
+    "status": "not_found"
+  },
+  "prepass": {
+    "jobs_seen": 1,
+    "name": "PrePass",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "presto-phoenix": {
@@ -10279,6 +10715,12 @@
     "jobs_seen": 1,
     "name": "Protiviti",
     "probed_at": "2026-11-19",
+    "status": "not_found"
+  },
+  "providence": {
+    "jobs_seen": 1,
+    "name": "Providence",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "provn": {
@@ -10485,6 +10927,12 @@
     "probed_at": "2026-11-13",
     "status": "not_found"
   },
+  "ramonspace": {
+    "jobs_seen": 1,
+    "name": "Ramon.Space",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "randstad-japan": {
     "jobs_seen": 2,
     "name": "Randstad Japan",
@@ -10572,6 +11020,12 @@
     "probed_at": "2026-11-20",
     "status": "found",
     "total_jobs": 58
+  },
+  "recordly": {
+    "jobs_seen": 1,
+    "name": "Recordly",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
   },
   "recruiterforge": {
     "jobs_seen": 3,
@@ -10845,6 +11299,14 @@
     "probed_at": "2026-11-29",
     "status": "not_found"
   },
+  "rightway-resources": {
+    "ats": "Greenhouse",
+    "career_url": "https://job-boards.greenhouse.io/rightway",
+    "name": "Rightway Resources",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 5
+  },
   "rincon-research": {
     "jobs_seen": 1,
     "name": "Rincon Research Corporation",
@@ -10855,6 +11317,12 @@
     "jobs_seen": 2,
     "name": "Ring",
     "probed_at": "2026-11-15",
+    "status": "not_found"
+  },
+  "ringer-sciences": {
+    "jobs_seen": 1,
+    "name": "Ringer Sciences",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "rippling": {
@@ -11737,6 +12205,12 @@
     "probed_at": "2026-11-18",
     "status": "not_found"
   },
+  "simplify-software-experts-/-simpli-software-solutions": {
+    "jobs_seen": 1,
+    "name": "Simplify Software Experts LLC/ Simpli Software Solutions Inc",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "simplisafe": {
     "ats": "Greenhouse",
     "career_url": "https://job-boards.greenhouse.io/simplisafe",
@@ -11797,6 +12271,12 @@
     "jobs_seen": 3,
     "name": "Skild AI",
     "probed_at": "2026-11-12",
+    "status": "not_found"
+  },
+  "skn": {
+    "jobs_seen": 1,
+    "name": "SKN",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "skyrocket-ventures": {
@@ -11883,6 +12363,14 @@
     "probed_at": "2026-11-21",
     "status": "not_found"
   },
+  "smithrx": {
+    "ats": "Greenhouse",
+    "career_url": "https://job-boards.greenhouse.io/smithrx",
+    "name": "SmithRx",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 13
+  },
   "smx": {
     "jobs_seen": 2,
     "name": "SMX",
@@ -11923,6 +12411,12 @@
     "jobs_seen": 1,
     "name": "SOFICO",
     "probed_at": "2026-11-23",
+    "status": "not_found"
+  },
+  "softedge": {
+    "jobs_seen": 1,
+    "name": "SoftEdge",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "software-ag": {
@@ -11979,6 +12473,12 @@
     "jobs_seen": 3,
     "name": "Solventum",
     "probed_at": "2026-11-12",
+    "status": "not_found"
+  },
+  "sonar": {
+    "jobs_seen": 1,
+    "name": "Sonar",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "soni": {
@@ -12121,6 +12621,12 @@
     "jobs_seen": 2,
     "name": "Sprouts Healthy Communities Foundation",
     "probed_at": "2026-11-13",
+    "status": "not_found"
+  },
+  "spx": {
+    "jobs_seen": 1,
+    "name": "SPX Technologies",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "square": {
@@ -12447,6 +12953,14 @@
     "status": "found",
     "total_jobs": 62
   },
+  "sunrise": {
+    "ats": "Greenhouse",
+    "career_url": "https://job-boards.greenhouse.io/sunrise",
+    "name": "Sunrise Group Inc.",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 13
+  },
   "suntek-corporations": {
     "jobs_seen": 2,
     "name": "Suntek Corporations Inc",
@@ -12617,6 +13131,14 @@
     "probed_at": "2026-11-19",
     "status": "not_found"
   },
+  "talent-edge-recruiting": {
+    "ats": "Greenhouse",
+    "career_url": "https://job-boards.greenhouse.io/talent",
+    "name": "Talent Edge Recruiting",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 2
+  },
   "talentally": {
     "jobs_seen": 15,
     "name": "TalentAlly",
@@ -12719,6 +13241,12 @@
     "probed_at": "2026-11-14",
     "status": "not_found"
   },
+  "td-synnex-multi-country-area-english": {
+    "jobs_seen": 1,
+    "name": "TD SYNNEX Multi-Country Area (English)",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "tdi": {
     "jobs_seen": 1,
     "name": "TDI Technologies, Inc",
@@ -12738,6 +13266,18 @@
     "probed_at": "2026-11-27",
     "status": "found",
     "total_jobs": 11
+  },
+  "tech-genius": {
+    "jobs_seen": 2,
+    "name": "Tech Genius inc",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
+  "tech-ladies\u00ae": {
+    "jobs_seen": 3,
+    "name": "Tech Ladies\u00ae",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
   },
   "technical-integrity": {
     "jobs_seen": 2,
@@ -12933,6 +13473,12 @@
     "probed_at": "2026-11-27",
     "status": "not_found"
   },
+  "terrafirma": {
+    "jobs_seen": 3,
+    "name": "TerraFirma",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "terran-orbital": {
     "jobs_seen": 1,
     "name": "Terran Orbital Corporation",
@@ -12970,6 +13516,14 @@
     "probed_at": "2026-11-16",
     "status": "found",
     "total_jobs": 35
+  },
+  "tetra-tech": {
+    "ats": "Greenhouse",
+    "career_url": "https://job-boards.greenhouse.io/tetra",
+    "name": "Tetra Tech",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 1
   },
   "tetramem---accelerate-the-world": {
     "jobs_seen": 3,
@@ -13139,6 +13693,12 @@
     "probed_at": "2026-11-14",
     "status": "not_found"
   },
+  "the-hershey-company": {
+    "jobs_seen": 1,
+    "name": "The Hershey Company",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "the-home-depot": {
     "jobs_seen": 11,
     "name": "The Home Depot",
@@ -13167,6 +13727,12 @@
     "jobs_seen": 11,
     "name": "The Marlin Alliance, Inc.",
     "probed_at": "2026-11-08",
+    "status": "not_found"
+  },
+  "the-planet": {
+    "jobs_seen": 1,
+    "name": "The Planet Group",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "the-redesign": {
@@ -13685,6 +14251,12 @@
     "status": "found",
     "total_jobs": 416
   },
+  "ultimus-fund-solutions": {
+    "jobs_seen": 1,
+    "name": "Ultimus Fund Solutions",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "umatr": {
     "jobs_seen": 5,
     "name": "UMATR",
@@ -13757,6 +14329,12 @@
     "probed_at": "2026-11-20",
     "status": "not_found"
   },
+  "unitedhealthcare": {
+    "jobs_seen": 1,
+    "name": "UnitedHealthcare",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "unity": {
     "jobs_seen": 14,
     "name": "Unity",
@@ -13770,6 +14348,12 @@
     "probed_at": "2026-11-28",
     "status": "found",
     "total_jobs": 4
+  },
+  "university-of-california-berkeley": {
+    "jobs_seen": 2,
+    "name": "University of California, Berkeley",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
   },
   "university-of-california-san-francisco": {
     "jobs_seen": 1,
@@ -13881,6 +14465,12 @@
     "probed_at": "2026-11-16",
     "status": "not_found"
   },
+  "v2-infra-tech": {
+    "jobs_seen": 1,
+    "name": "V2 Infra Tech",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "v2x": {
     "jobs_seen": 4,
     "name": "V2X Inc",
@@ -13911,6 +14501,12 @@
     "jobs_seen": 1,
     "name": "Valeo",
     "probed_at": "2026-11-21",
+    "status": "not_found"
+  },
+  "valley-medical-center-&-clinics": {
+    "jobs_seen": 5,
+    "name": "Valley Medical Center & Clinics",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "valleywise-health": {
@@ -13986,6 +14582,14 @@
     "name": "Varonis",
     "probed_at": "2026-11-30",
     "status": "not_found"
+  },
+  "vast-data": {
+    "ats": "Greenhouse",
+    "career_url": "https://job-boards.greenhouse.io/vast",
+    "name": "VAST Data",
+    "probed_at": "2026-12-01",
+    "status": "found",
+    "total_jobs": 204
   },
   "vastai": {
     "ats": "Ashby",
@@ -14561,6 +15165,12 @@
     "probed_at": "2026-11-11",
     "status": "not_found"
   },
+  "west-pharmaceutical-services": {
+    "jobs_seen": 1,
+    "name": "West Pharmaceutical Services",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "western-governors-university": {
     "jobs_seen": 15,
     "name": "Western Governors University",
@@ -14649,6 +15259,12 @@
     "jobs_seen": 1,
     "name": "Winmark \u2013 the Resale Company",
     "probed_at": "2026-11-29",
+    "status": "not_found"
+  },
+  "winsupply": {
+    "jobs_seen": 1,
+    "name": "Winsupply",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "wintrust-financial": {
@@ -14791,6 +15407,12 @@
     "status": "found",
     "total_jobs": 12
   },
+  "wss-associates": {
+    "jobs_seen": 1,
+    "name": "WSS Associates",
+    "probed_at": "2026-12-01",
+    "status": "not_found"
+  },
   "ww-talents": {
     "jobs_seen": 18,
     "name": "WW Talents",
@@ -14845,6 +15467,12 @@
     "jobs_seen": 1,
     "name": "Xforia Tech",
     "probed_at": "2026-11-20",
+    "status": "not_found"
+  },
+  "xifin": {
+    "jobs_seen": 1,
+    "name": "XiFin, Inc.",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "xnrgy-climate-systems": {
@@ -15111,6 +15739,12 @@
     "jobs_seen": 4,
     "name": "Zodiac Solutions, Inc",
     "probed_at": "2026-11-11",
+    "status": "not_found"
+  },
+  "zs": {
+    "jobs_seen": 1,
+    "name": "ZS",
+    "probed_at": "2026-12-01",
     "status": "not_found"
   },
   "zt-systems": {
