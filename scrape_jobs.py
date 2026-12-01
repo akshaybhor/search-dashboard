@@ -488,11 +488,16 @@ EXCLUDED_COMPANIES = [
     "Archer",
     "Leidos",
     "Trinzic",
+    "General Dynamics",
+    "Sierra Nevada Corporation",
     "zenotis infotech",
     "tsr consulting"
 ]
 _EXCLUDED_COMPANY_RE = re.compile(
     "|".join(re.escape(c) for c in EXCLUDED_COMPANIES), re.IGNORECASE
+)
+_EXCLUDED_COMPANY_ACRONYM_RE = re.compile(
+    r"\b(?:bah|ngc|gdit|snc)\b", re.IGNORECASE
 )
 
 EXCLUDED_LOCATIONS = [
@@ -577,13 +582,23 @@ EXCLUDED_LOCATIONS = [
     "Gurgaon",
     "Mumbai",
     "Delhi",
+    "Shanghai",
+    "Beijing",
+    "Shenzhen",
+    "DE Bundesweit",
+    "Bundesweit",
+    "Ramat Gan",
+    "Herzliya",
+    "Petah Tikva",
 ]
 _EXCLUDED_LOCATION_RE = re.compile(
     r'\b(?:' + "|".join(re.escape(c) for c in EXCLUDED_LOCATIONS) + r'|uk|korea)\b|\b-\s*IN\b|---IN', re.IGNORECASE
 )
 
 def is_excluded_company(company: str) -> bool:
-    return bool(company) and bool(_EXCLUDED_COMPANY_RE.search(company))
+    return bool(company) and bool(
+        _EXCLUDED_COMPANY_RE.search(company) or _EXCLUDED_COMPANY_ACRONYM_RE.search(company)
+    )
 
 def is_excluded_location(location: str) -> bool:
     return bool(location) and bool(_EXCLUDED_LOCATION_RE.search(location))

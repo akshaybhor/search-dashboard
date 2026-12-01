@@ -46,4 +46,29 @@ jobs:
           echo "No linkedin_watch run in $current_hour, dispatching backup"
           gh -R ${{ github.repository }} workflow run linkedin_watch.yml --ref main
 
+      - name: Nightly Tech Sweep — dispatch backup if skipped past 14:00 UTC
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          utc_hour=$(date -u +%H)
+          if [ "$utc_hour" -lt 14 ]; then
+            exit 0
+          fi
+          today_utc=$(date -u +%Y-%m-%d)
+          last=$(gh -R ${{ github.repository }} run list \
+            --workflow=scrape_jobs.yml --limit 1 \
+            --json createdAt,status)
+          status=$(echo "$last" | jq -r '.[0].status')
+          createdAt=$(echo "$last" | jq -r '.[0].createdAt')
+          if [ "$status" = "in_progress" ] || [ "$status" = "queued" ]; then
+            echo "scrape_jobs in flight ($status); nothing to do"
+            exit 0
+          fi
+          if [ "${createdAt:0:10}" = "$today_utc" ]; then
+            echo "scrape_jobs already ran today ($today_utc) at $createdAt"
+            exit 0
+          fi
+          echo "No scrape_jobs run on $today_utc, dispatching backup"
+          gh -R ${{ github.repository }} workflow run scrape_jobs.yml --ref main
 

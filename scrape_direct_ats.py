@@ -11,6 +11,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 import urllib.parse
 from datetime import datetime, timezone, timedelta
@@ -132,13 +133,147 @@ def probe_greenhouse_company(company_name: str, slug: str, max_lookback_hours: i
     return jobs
 
 
+_ASHBY_GQL_URL = "https://jobs.ashbyhq.com/api/non-user-graphql"
+_ASHBY_BOARD_QUERY = (
+    "query ApiJobBoardWithTeams($organizationHostedJobsPageName: String!) { "
+    "jobBoard: jobBoardWithTeams(organizationHostedJobsPageName: $organizationHostedJobsPageName) { "
+    "jobPostings { id title locationName workplaceType } } }"
+)
+_ASHBY_DETAIL_QUERY = (
+    "query ApiJobPosting($organizationHostedJobsPageName: String!, $jobPostingId: String!) { "
+    "jobPosting(organizationHostedJobsPageName: $organizationHostedJobsPageName, jobPostingId: $jobPostingId) { "
+    "id title publishedDate locationName workplaceType isListed descriptionHtml } }"
+)
+
+
+def _ashby_graphql_post(op_name: str, query: str, variables: dict) -> dict:
+    """Executes an Ashby non-user GraphQL query and returns parsed JSON."""
+    payload = json.dumps({
+        "operationName": op_name,
+        "variables": variables,
+        "query": query,
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        f"{_ASHBY_GQL_URL}?op={op_name}",
+        data=payload,
+        headers={**HEADERS, "Content-Type": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=10) as res:
+        return json.loads(res.read().decode("utf-8"))
+
+
+def _build_ashby_job_record(
+    company_name: str,
+    slug: str,
+    job_id: str,
+    title: str,
+    location: str,
+    workplace_type: str,
+    is_remote_flag: bool,
+    pub_dt: datetime,
+    apply_url: str = "",
+) -> dict:
+    """Constructs a normalized Ashby job dictionary."""
+    date_posted = pub_dt.strftime("%Y-%m-%d") if pub_dt else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    workplace = (workplace_type or "").lower()
+    is_remote = bool(is_remote_flag or "remote" in location.lower() or workplace == "remote")
+    final_url = apply_url or f"https://jobs.ashbyhq.com/{slug}/{job_id}"
+    return {
+        "company": company_name,
+        "title": title,
+        "location": location,
+        "url": final_url,
+        "date_posted": date_posted,
+        "ats": "Ashby",
+        "remote": is_remote,
+        "direct_url": final_url,
+        "source": "direct_ats",
+    }
+
+
+def _probe_ashby_graphql(company_name: str, slug: str, max_lookback_hours: int = 48) -> list[dict]:
+    """Fallback scraper using Ashby's public GraphQL board endpoint when REST returns 403/404."""
+    try:
+        board_data = _ashby_graphql_post(
+            "ApiJobBoardWithTeams",
+            _ASHBY_BOARD_QUERY,
+            {"organizationHostedJobsPageName": slug},
+        )
+    except Exception as e:
+        print(f"    [Ashby GraphQL error: {slug}] {e}")
+        return []
+
+    job_board = (board_data.get("data") or {}).get("jobBoard")
+    if not job_board:
+        return []
+
+    jobs = []
+    for posting in job_board.get("jobPostings", []):
+        title = (posting.get("title") or "").strip()
+        if not title or not is_mle_role(title) or EXCLUDED_SENIORITY_RE.search(title):
+            continue
+        if is_dealbreaker_role(title, ""):
+            continue
+        location = (posting.get("locationName") or "").strip() or "United States"
+        if is_excluded_location(location):
+            continue
+
+        job_id = posting.get("id")
+        if not job_id:
+            continue
+
+        # Fetch individual posting metadata only for pre-filtered engineering candidates
+        try:
+            detail_data = _ashby_graphql_post(
+                "ApiJobPosting",
+                _ASHBY_DETAIL_QUERY,
+                {"organizationHostedJobsPageName": slug, "jobPostingId": job_id},
+            )
+            detail = (detail_data.get("data") or {}).get("jobPosting") or {}
+        except Exception:
+            continue
+
+        if not detail.get("isListed", True):
+            continue
+        desc_plain = re.sub(r"<[^>]+>", " ", detail.get("descriptionHtml") or "")
+        if EXCLUDED_CLEARANCE_RE.search(desc_plain) or is_dealbreaker_role(title, desc_plain):
+            continue
+
+        pub_str = detail.get("publishedDate")
+        pub_dt = parse_iso_or_epoch_to_dt(pub_str)
+        if max_lookback_hours > 0:
+            if not pub_dt:
+                continue
+            age_hours = (datetime.now(timezone.utc) - pub_dt).total_seconds() / 3600.0
+            # Allow -12h slack for date-only YYYY-MM-DD timestamps across timezones
+            if age_hours < -12 or age_hours > max_lookback_hours:
+                continue
+
+        jobs.append(_build_ashby_job_record(
+            company_name=company_name,
+            slug=slug,
+            job_id=job_id,
+            title=title,
+            location=location,
+            workplace_type=detail.get("workplaceType") or posting.get("workplaceType") or "",
+            is_remote_flag=False,
+            pub_dt=pub_dt,
+        ))
+    return jobs
+
+
 def probe_ashby_company(company_name: str, slug: str, max_lookback_hours: int = 48) -> list[dict]:
-    """Scrapes fresh matching jobs from a company's Ashby board."""
+    """Scrapes fresh matching jobs from a company's Ashby board (REST with GraphQL fallback)."""
     url = f"https://api.ashbyhq.com/posting-api/job-board/{slug}"
     req = urllib.request.Request(url, headers=HEADERS)
     try:
         with urllib.request.urlopen(req, timeout=10) as res:
             data = json.loads(res.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 404):
+            return _probe_ashby_graphql(company_name, slug, max_lookback_hours=max_lookback_hours)
+        print(f"    [Ashby error: {slug}] {e}")
+        return []
     except Exception as e:
         print(f"    [Ashby error: {slug}] {e}")
         return []
@@ -172,22 +307,18 @@ def probe_ashby_company(company_name: str, slug: str, max_lookback_hours: int = 
         if max_lookback_hours > 0 and not is_job_fresh(pub_dt, max_lookback_hours):
             continue
 
-        date_posted = pub_dt.strftime("%Y-%m-%d") if pub_dt else datetime.now(timezone.utc).strftime("%Y-%m-%d")
-        workplace = (item.get("workplaceType") or "").lower()
-        is_remote = bool(item.get("isRemote") or "remote" in location.lower() or workplace == "remote")
-        apply_url = item.get("jobUrl") or item.get("applyUrl") or f"https://jobs.ashbyhq.com/{slug}/{item.get('id')}"
-
-        jobs.append({
-            "company": company_name,
-            "title": title,
-            "location": location,
-            "url": apply_url,
-            "date_posted": date_posted,
-            "ats": "Ashby",
-            "remote": is_remote,
-            "direct_url": apply_url,
-            "source": "direct_ats",
-        })
+        apply_url = item.get("jobUrl") or item.get("applyUrl") or ""
+        jobs.append(_build_ashby_job_record(
+            company_name=company_name,
+            slug=slug,
+            job_id=item.get("id", ""),
+            title=title,
+            location=location,
+            workplace_type=item.get("workplaceType") or "",
+            is_remote_flag=bool(item.get("isRemote")),
+            pub_dt=pub_dt,
+            apply_url=apply_url,
+        ))
     return jobs
 
 
