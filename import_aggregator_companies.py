@@ -56,17 +56,48 @@ HEADERS = {
     "Accept": "application/json",
 }
 
-US_STATE_RE = re.compile(
-    r",\s*(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|"
-    r"MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b"
+_US_ABBR = (
+    "AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|"
+    "MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC"
+)
+# Case-sensitive check for comma-separated 2-letter codes or leading ST- prefixes to avoid lowercase word collisions
+US_STATE_STRICT_RE = re.compile(
+    rf"(?:,\s*({_US_ABBR})\b|^\s*US[\s-]+({_US_ABBR})\b|^\s*({_US_ABBR})-[A-Z])"
+)
+US_FULL_STATE_RE = re.compile(
+    r"\b(?:Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|"
+    r"Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|"
+    r"Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|"
+    r"Nebraska|Nevada|New\s+Hampshire|New\s+Jersey|New\s+Mexico|New\s+York|"
+    r"North\s+Carolina|North\s+Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode\s+Island|"
+    r"South\s+Carolina|South\s+Dakota|Tennessee|Texas|Utah|Vermont|Virginia|"
+    r"Washington|West\s+Virginia|Wisconsin|Wyoming|District\s+of\s+Columbia)\b",
+    re.IGNORECASE,
+)
+US_MAJOR_CITY_RE = re.compile(
+    r"\b(?:San\s+Francisco|New\s+York|NYC|Manhattan|Brooklyn|Seattle|Bellevue|Redmond|"
+    r"Austin|Boston|Chicago|Atlanta|Denver|Boulder|Minneapolis|Los\s+Angeles|"
+    r"San\s+Jose|San\s+Diego|Palo\s+Alto|Mountain\s+View|Sunnyvale|Menlo\s+Park|"
+    r"Santa\s+Clara|Cupertino|Foster\s+City|Redwood\s+City|San\s+Mateo|Irvine|"
+    r"Houston|Dallas|Plano|Fort\s+Worth|Phoenix|Scottsdale|Tempe|Miami|Tampa|Orlando|"
+    r"Charlotte|Raleigh|Durham|Pittsburgh|Philadelphia|Salt\s+Lake\s+City|Draper|Lehi|"
+    r"Detroit|Ann\s+Arbor|Nashville|Columbus|Indianapolis|Kansas\s+City|St\.?\s+Louis|"
+    r"Milwaukee|Madison|Washington\s*,?\s*D\.?C\.?|McLean|Reston|Herndon|Tysons|"
+    r"Arlington|Bethesda|Rockville)\b",
+    re.IGNORECASE,
+)
+_URL_US_STATE_RE = re.compile(
+    r"-(?:AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IA|KS|KY|LA|ME|MD|MA|MI|MN|"
+    r"MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)(?:/|-|$)",
+    re.IGNORECASE,
 )
 NON_US_URL_RE = re.compile(
     r"\b(canada|toronto|vancouver|montreal|ottawa|london|uk|romania|bucharest|"
-    r"india|noida|bangalore|bengaluru|hyderabad|pune|mumbai|delhi|gurgaon|gurugram|"
-    r"singapore|poland|warsaw|krakow|germany|berlin|munich|frankfurt|australia|"
-    r"sydney|melbourne|dublin|ireland|amsterdam|netherlands|paris|france|tokyo|"
-    r"japan|mexico|guadalajara|monterrey|zurich|switzerland|madrid|barcelona|"
-    r"spain|sweden|stockholm|taipei|taiwan|seoul|lisbon|prague|tel-aviv|dubai)\b",
+    r"india|noida|bangalore|bengaluru|hyderabad|pune|mumbai|delhi|gurgaon|gurugram|blr|"
+    r"singapore|poland|warsaw|krakow|gdansk|serbia|belgrade|germany|berlin|munich|frankfurt|"
+    r"australia|sydney|melbourne|dublin|ireland|amsterdam|netherlands|paris|france|tokyo|"
+    r"japan|mexico|guadalajara|monterrey|zurich|switzerland|madrid|barcelona|campinas|cebu|"
+    r"spain|sweden|stockholm|taipei|taiwan|seoul|lisbon|prague|tel-aviv|dubai|abu-dhabi|uae|tbilisi)\b",
     re.IGNORECASE,
 )
 
@@ -89,32 +120,40 @@ def is_excluded_slug_or_name(name: str) -> bool:
     )
 
 
+def _text_matches_us(text: str) -> bool:
+    """Checks positive US location tokens on a human-readable string."""
+    lower = text.lower().strip()
+    if any(tok in lower for tok in ("united states", "u.s.", "us remote")):
+        return True
+    if re.search(r"\b(?:us|usa)\b", lower):
+        return True
+    if US_STATE_STRICT_RE.search(text) or US_FULL_STATE_RE.search(text) or US_MAJOR_CITY_RE.search(text):
+        return True
+    return False
+
+
 def looks_us_location(location: str, url: str) -> bool:
     """Returns True when a posting is clearly US or US-Remote."""
     if not location:
         return False
-    if is_excluded_location(location) or NON_US_URL_RE.search(url or ""):
+    url_norm = (url or "").replace("---", " ").replace("-", " ").replace("_", " ")
+    if is_excluded_location(location) or NON_US_URL_RE.search(url or "") or is_excluded_location(url_norm):
         return False
+
     loc_lower = location.lower().strip()
-    if any(
-        tok in loc_lower
-        for tok in (
-            "united states",
-            "usa",
-            "u.s.",
-            "remote - us",
-            "remote, us",
-            "remote (us",
-            "us -",
-            "us,",
-            "us remote",
-        )
-    ):
-        return True
-    if US_STATE_RE.search(location):
+    if _text_matches_us(location):
         return True
     if loc_lower in ("remote", "remote - anywhere", "anywhere"):
         return True
+
+    # Workday multi-location summary ("2 Locations", "48 Locations") or "Not specified": inspect URL path
+    if re.match(r"^\d+\s+locations?$", loc_lower) or loc_lower == "not specified":
+        m = re.search(r"/job/([^/]+)", url or "", re.IGNORECASE)
+        if m:
+            slug_seg = m.group(1)
+            slug_text = slug_seg.replace("---", ", ").replace("-", " ").replace("_", " ")
+            if _text_matches_us(slug_text) or _URL_US_STATE_RE.search(slug_seg):
+                return True
     return False
 
 

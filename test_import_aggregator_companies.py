@@ -16,9 +16,18 @@ class TestImportAggregatorCompanies(unittest.TestCase):
         self.assertTrue(looks_us_location("United States", "https://jobs.ashbyhq.com/acme/123"))
         self.assertTrue(looks_us_location("Remote - US", "https://jobs.lever.co/acme/123"))
         self.assertTrue(looks_us_location("Remote", "https://jobs.lever.co/acme/123"))
+        self.assertTrue(looks_us_location("Fort Worth, Texas", "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/SWE_1"))
+        self.assertTrue(looks_us_location("US Ohio", "https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Ohio/SWE_1"))
+        self.assertTrue(looks_us_location("GA-Atlanta-3500PiedmontRd", "https://amerisbank.wd108.myworkdayjobs.com/ameris/job/GA-Atlanta/SWE_1"))
+        self.assertTrue(looks_us_location("San Francisco", "https://adobe.wd5.myworkdayjobs.com/ext/job/San-Francisco/SWE_1"))
+        self.assertTrue(looks_us_location("Washington DC", "https://aamc.wd5.myworkdayjobs.com/aamc/job/Washington-DC/SWE_1"))
+        self.assertTrue(looks_us_location("2 Locations", "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Denver-CO-Corporate/SWE_1"))
+        self.assertTrue(looks_us_location("48 Locations", "https://amerilife.wd5.myworkdayjobs.com/external/job/Remote-FL/SWE_1"))
         self.assertFalse(looks_us_location("London, United Kingdom", "https://jobs.lever.co/acme/123"))
         self.assertFalse(looks_us_location("Bengaluru, India", "https://jobs.lever.co/acme/123"))
         self.assertFalse(looks_us_location("Remote", "https://acme.wd1.myworkdayjobs.com/careers/job/Toronto-Canada/123"))
+        self.assertFalse(looks_us_location("2 Locations", "https://abcfinancial.wd5.myworkdayjobs.com/abc/job/Poland/SWE_1"))
+        self.assertFalse(looks_us_location("2 Locations", "https://allstate.wd5.myworkdayjobs.com/allstate/job/Ind--Blr-Sez-1/SWE_1"))
         self.assertFalse(looks_us_location("", "https://jobs.lever.co/acme/123"))
 
     def test_canonicalize_root_url_custom_domain(self):
