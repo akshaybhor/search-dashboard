@@ -100,6 +100,42 @@ class TestAuditFixes(unittest.TestCase):
         self.assertEqual(jobs[0]["url"], "https://jobs.ashbyhq.com/whatnot/j1")
         self.assertEqual(jobs[0]["ats"], "Ashby")
 
+    def test_smartrecruiters_probe(self):
+        now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+        payload = {
+            "totalFound": 3,
+            "content": [
+                {
+                    "id": "7440001",
+                    "name": "Senior Cloud Engineer",
+                    "releasedDate": now_iso,
+                    "company": {"identifier": "CheckPointSoftwareTechnologies2"},
+                    "location": {"city": "Dallas", "region": "TX", "country": "us", "remote": False, "fullLocation": "Dallas, TX, United States"},
+                },
+                {
+                    "id": "7440002",
+                    "name": "Principal Software Engineer",
+                    "releasedDate": now_iso,
+                    "company": {"identifier": "CheckPointSoftwareTechnologies2"},
+                    "location": {"city": "San Jose", "region": "CA", "country": "us", "remote": False, "fullLocation": "San Jose, CA, United States"},
+                },
+                {
+                    "id": "7440003",
+                    "name": "Senior DevOps Engineer",
+                    "releasedDate": "2025-01-01T00:00:00Z",
+                    "company": {"identifier": "CheckPointSoftwareTechnologies2"},
+                    "location": {"city": "Austin", "region": "TX", "country": "us", "remote": True, "fullLocation": "Austin, TX, United States"},
+                },
+            ],
+        }
+        with patch.object(scrape_direct_ats.urllib.request, "urlopen", return_value=_FakeResponse(payload)):
+            jobs = scrape_direct_ats.probe_smartrecruiters_company("Check Point Software", "CheckPointSoftwareTechnologies2", max_lookback_hours=48)
+
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0]["title"], "Senior Cloud Engineer")
+        self.assertEqual(jobs[0]["ats"], "SmartRecruiters")
+        self.assertEqual(jobs[0]["url"], "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/7440001")
+
 
 if __name__ == "__main__":
     unittest.main()

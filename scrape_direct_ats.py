@@ -493,6 +493,92 @@ def probe_workday_company(company_name: str, career_url: str, max_lookback_hours
     return list(seen.values())
 
 
+def probe_smartrecruiters_company(company_name: str, slug: str, max_lookback_hours: int = 48) -> list[dict]:
+    """Scrapes fresh US matching engineering roles from a company's SmartRecruiters public API."""
+    if not slug:
+        return []
+
+    jobs = []
+    offset = 0
+    limit = 100
+    max_pages = 5
+
+    for _ in range(max_pages):
+        url = (
+            f"https://api.smartrecruiters.com/v1/companies/{urllib.parse.quote(slug)}"
+            f"/postings?limit={limit}&offset={offset}&country=us"
+        )
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=12) as res:
+                data = json.loads(res.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                print(f"    [SmartRecruiters error: {slug}] {e}")
+            break
+        except Exception as e:
+            print(f"    [SmartRecruiters error: {slug}] {e}")
+            break
+
+        postings = data.get("content", [])
+        if not postings:
+            break
+
+        stop_paging = False
+        for item in postings:
+            pub_dt = parse_iso_or_epoch_to_dt(item.get("releasedDate"))
+            if max_lookback_hours > 0 and pub_dt and not is_job_fresh(pub_dt, max_lookback_hours):
+                # SmartRecruiters returns postings newest-first
+                stop_paging = True
+                continue
+            if max_lookback_hours > 0 and not pub_dt:
+                continue
+
+            title = (item.get("name") or "").strip()
+            if not title or not is_mle_role(title) or EXCLUDED_SENIORITY_RE.search(title):
+                continue
+            if EXCLUDED_CLEARANCE_RE.search(title) or is_dealbreaker_role(title, ""):
+                continue
+
+            loc_obj = item.get("location") or {}
+            country = (loc_obj.get("country") or "").lower()
+            if country and country != "us":
+                continue
+            location = (loc_obj.get("fullLocation") or "").strip()
+            if not location:
+                parts = [loc_obj.get("city", ""), loc_obj.get("region", "")]
+                location = ", ".join(p for p in parts if p) or "United States"
+            if is_excluded_location(location):
+                continue
+
+            job_id = item.get("id")
+            if not job_id:
+                continue
+            comp_ident = (item.get("company") or {}).get("identifier") or slug
+            apply_url = f"https://jobs.smartrecruiters.com/{comp_ident}/{job_id}"
+            date_posted = pub_dt.strftime("%Y-%m-%d") if pub_dt else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+            is_remote = bool(loc_obj.get("remote") or "remote" in location.lower() or "remote" in title.lower())
+
+            jobs.append({
+                "company": company_name,
+                "title": title,
+                "location": location,
+                "url": apply_url,
+                "date_posted": date_posted,
+                "ats": "SmartRecruiters",
+                "remote": is_remote,
+                "direct_url": apply_url,
+                "source": "direct_ats",
+            })
+
+        total_found = int(data.get("totalFound", 0))
+        offset += limit
+        if stop_paging or offset >= total_found:
+            break
+
+    return jobs
+
+
 def _probe_company_task(item: dict, lookback_hours: int) -> tuple[str, str, list[dict]]:
     """Helper to probe an individual company across its detected ATS platform."""
     c_name = item["name"]
@@ -509,6 +595,8 @@ def _probe_company_task(item: dict, lookback_hours: int) -> tuple[str, str, list
             found = probe_lever_company(c_name, slug, max_lookback_hours=lookback_hours)
         elif ats == "Workday":
             found = probe_workday_company(c_name, career_url, max_lookback_hours=lookback_hours)
+        elif ats == "SmartRecruiters":
+            found = probe_smartrecruiters_company(c_name, slug, max_lookback_hours=lookback_hours)
     except Exception as e:
         pass
     return c_name, ats, found
@@ -517,7 +605,7 @@ def _probe_company_task(item: dict, lookback_hours: int) -> tuple[str, str, list
 def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> list[dict]:
     """
     Scans cataloged companies from companies.json, fetches fresh roles via direct APIs,
-    and merges them into all_jobs.json. Supports Greenhouse, Ashby, Lever, and Workday.
+    and merges them into all_jobs.json. Supports Greenhouse, Ashby, Lever, Workday, and SmartRecruiters.
     Uses ThreadPoolExecutor across 15 parallel workers for high throughput.
     If max_companies <= 0, scans all eligible companies in the directory.
     """
@@ -529,7 +617,7 @@ def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> 
         print("[Direct ATS] No companies found in companies.json.")
         return []
 
-    # Select candidate companies that use Greenhouse, Ashby, Lever, or Workday
+    # Select candidate companies that use Greenhouse, Ashby, Lever, Workday, or SmartRecruiters
     target_list = []
     for key, c in companies.items():
         c_name = c.get("name", key)
@@ -539,7 +627,7 @@ def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> 
         career_url = (c.get("career_url") or "").strip()
         if not career_url:
             continue
-        if ats in ("Greenhouse", "Ashby", "Lever", "Workday"):
+        if ats in ("Greenhouse", "Ashby", "Lever", "Workday", "SmartRecruiters"):
             slug = career_url.rstrip("/").split("/")[-1] if ats != "Workday" else ""
             target_list.append({
                 "name": c_name,
