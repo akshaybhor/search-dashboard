@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02 16:34 UTC",
-  "total_companies": 3491,
+  "updated_at": "2026-12-02 21:03 UTC",
+  "total_companies": 3612,
   "companies": {
     "0x": {
       "name": "0x",
@@ -14652,11 +14652,11 @@
     },
     "nasdaq": {
       "name": "Nasdaq",
-      "career_url": "https://job-boards.greenhouse.io/nasdaq",
-      "ats": "Greenhouse",
+      "career_url": "https://nasdaq.wd1.myworkdayjobs.com/global_external_site",
+      "ats": "Workday",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-30",
-      "total_jobs_seen": 11
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 95
     },
     "nash": {
       "name": "Nash",
@@ -27929,6 +27929,974 @@
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "total_jobs_seen": 222
+    },
+    "t-mobile": {
+      "name": "T-Mobile",
+      "career_url": "https://tmobile.wd1.myworkdayjobs.com/external",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 303
+    },
+    "blackrock": {
+      "name": "BlackRock",
+      "career_url": "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 126
+    },
+    "lowes": {
+      "name": "Lowe's",
+      "career_url": "https://lowes.wd5.myworkdayjobs.com/lws_external_cs",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 88
+    },
+    "vanguard": {
+      "name": "Vanguard",
+      "career_url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 167
+    },
+    "fis": {
+      "name": "FIS",
+      "career_url": "https://fis.wd5.myworkdayjobs.com/searchjobs",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 172
+    },
+    "nordstrom": {
+      "name": "Nordstrom",
+      "career_url": "https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 21
+    },
+    "elevance-health": {
+      "name": "Elevance Health",
+      "career_url": "https://elevancehealth.wd1.myworkdayjobs.com/ant",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 29
+    },
+    "transunion": {
+      "name": "TransUnion",
+      "career_url": "https://transunion.wd5.myworkdayjobs.com/transunion",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 59
+    },
+    "huntington-national-bank": {
+      "name": "Huntington National Bank",
+      "career_url": "https://huntington.wd12.myworkdayjobs.com/hnbcareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 55
+    },
+    "raymond-james": {
+      "name": "Raymond James",
+      "career_url": "https://raymondjames.wd1.myworkdayjobs.com/raymondjamescareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 57
+    },
+    "nationwide-insurance": {
+      "name": "Nationwide Insurance",
+      "career_url": "https://nationwide.wd1.myworkdayjobs.com/nationwide_career",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 20
+    },
+    "samsung-research-america": {
+      "name": "Samsung Research America",
+      "career_url": "https://job-boards.greenhouse.io/samsungresearchamerica",
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 20
+    },
+    "michaels": {
+      "name": "Michaels",
+      "career_url": "https://michaels.wd5.myworkdayjobs.com/external",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 13
+    },
+    "highmark-health": {
+      "name": "Highmark Health",
+      "career_url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 67
+    },
+    "sabre": {
+      "name": "Sabre",
+      "career_url": "https://sabre.wd1.myworkdayjobs.com/sabrejobs",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 71
+    },
+    "guardian-life": {
+      "name": "Guardian Life",
+      "career_url": "https://guardianlife.wd5.myworkdayjobs.com/guardian-life-careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 44
+    },
+    "invesco": {
+      "name": "Invesco",
+      "career_url": "https://invesco.wd1.myworkdayjobs.com/ivz",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 52
+    },
+    "bjs-wholesale-club": {
+      "name": "BJ's Wholesale Club",
+      "career_url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/bjscareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 11
+    },
+    "servicetitan": {
+      "name": "ServiceTitan",
+      "career_url": "https://jobs.smartrecruiters.com/Servicetitan",
+      "ats": "SmartRecruiters",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 8
+    },
+    "solidigm": {
+      "name": "Solidigm",
+      "career_url": "https://jobs.smartrecruiters.com/Solidigm",
+      "ats": "SmartRecruiters",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 76
+    },
+    "flagstar-bank": {
+      "name": "Flagstar Bank",
+      "career_url": "https://flagstar.wd5.myworkdayjobs.com/flagstar",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 10
+    },
+    "ingram-micro": {
+      "name": "Ingram Micro",
+      "career_url": "https://ingrammicro.wd5.myworkdayjobs.com/ingrammicro",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 102
+    },
+    "rackspace": {
+      "name": "Rackspace",
+      "career_url": "https://rackspace.wd1.myworkdayjobs.com/external",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 35
+    },
+    "keybank": {
+      "name": "KeyBank",
+      "career_url": "https://keybank.wd5.myworkdayjobs.com/external_career_site",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 30
+    },
+    "8451°": {
+      "name": "84.51°",
+      "career_url": "https://job-boards.greenhouse.io/8451",
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 23
+    },
+    "deckers": {
+      "name": "Deckers",
+      "career_url": "https://deckers.wd5.myworkdayjobs.com/deckers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 25
+    },
+    "saks": {
+      "name": "Saks",
+      "career_url": "https://saks.wd1.myworkdayjobs.com/careers_at_saks",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 8
+    },
+    "first-national-bank-of-omaha": {
+      "name": "First National Bank Of Omaha",
+      "career_url": "https://firstnational.wd12.myworkdayjobs.com/fnbocareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 8
+    },
+    "aristocrat": {
+      "name": "Aristocrat Technologies",
+      "career_url": "https://aristocrat.wd3.myworkdayjobs.com/aristocratexternalcareerssite",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 105
+    },
+    "roche": {
+      "name": "Roche",
+      "career_url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 348
+    },
+    "nextgen-healthcare": {
+      "name": "NextGen Healthcare",
+      "career_url": "https://nextgen.wd5.myworkdayjobs.com/nextgen_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 15
+    },
+    "premera-blue-cross": {
+      "name": "Premera Blue Cross",
+      "career_url": "https://premera.wd5.myworkdayjobs.com/premera",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 7
+    },
+    "dexterity": {
+      "name": "Dexterity",
+      "career_url": "https://jobs.lever.co/dexterity",
+      "ats": "Lever",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 10
+    },
+    "carmax": {
+      "name": "CarMax",
+      "career_url": "https://carmax.wd1.myworkdayjobs.com/external",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 23
+    },
+    "novartis": {
+      "name": "Novartis",
+      "career_url": "https://novartis.wd3.myworkdayjobs.com/novartis_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 201
+    },
+    "philips": {
+      "name": "Philips",
+      "career_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 395
+    },
+    "prudential": {
+      "name": "Prudential",
+      "career_url": "https://prudential.wd3.myworkdayjobs.com/prudential",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 77
+    },
+    "electrolux": {
+      "name": "Electrolux",
+      "career_url": "https://electrolux.wd3.myworkdayjobs.com/electroluxcareersite",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 115
+    },
+    "sensata": {
+      "name": "Sensata Technologies",
+      "career_url": "https://sensata.wd1.myworkdayjobs.com/sensata-careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 81
+    },
+    "dicks-sporting-goods": {
+      "name": "Dick's Sporting Goods",
+      "career_url": "https://dickssportinggoods.wd1.myworkdayjobs.com/dsg",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 22
+    },
+    "lonza": {
+      "name": "Lonza",
+      "career_url": "https://lonza.wd3.myworkdayjobs.com/lonza_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 266
+    },
+    "pros": {
+      "name": "PROS",
+      "career_url": "https://pros.wd5.myworkdayjobs.com/pros_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 2
+    },
+    "air-products-&-chemicals": {
+      "name": "Air Products & Chemicals",
+      "career_url": "https://airproducts.wd5.myworkdayjobs.com/ap0001",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 220
+    },
+    "payjoy": {
+      "name": "PayJoy",
+      "career_url": "https://jobs.lever.co/payjoy",
+      "ats": "Lever",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 28
+    },
+    "werner-enterprises": {
+      "name": "Werner Enterprises",
+      "career_url": "https://werner.wd501.myworkdayjobs.com/werner",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 20
+    },
+    "sartorius": {
+      "name": "Sartorius",
+      "career_url": "https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 139
+    },
+    "bass-pro": {
+      "name": "Bass Pro",
+      "career_url": "https://basspro.wd1.myworkdayjobs.com/careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 37
+    },
+    "sleep-number": {
+      "name": "Sleep Number",
+      "career_url": "https://sleepnumber.wd5.myworkdayjobs.com/sleepnumber",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 7
+    },
+    "total-wine-&-more": {
+      "name": "Total Wine & More",
+      "career_url": "https://totalwine.wd1.myworkdayjobs.com/twm",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 8
+    },
+    "cambia-health": {
+      "name": "Cambia Health",
+      "career_url": "https://cambiahealth.wd504.myworkdayjobs.com/external",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 15
+    },
+    "wellsky": {
+      "name": "WellSky",
+      "career_url": "https://wellsky.wd1.myworkdayjobs.com/wellskycareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 8
+    },
+    "blockchaincom": {
+      "name": "Blockchain.com",
+      "career_url": "https://job-boards.greenhouse.io/blockchain",
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 37
+    },
+    "azenta": {
+      "name": "Azenta",
+      "career_url": "https://azenta.wd1.myworkdayjobs.com/azentajobs",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 29
+    },
+    "southwest-airlines": {
+      "name": "Southwest Airlines",
+      "career_url": "https://swa.wd1.myworkdayjobs.com/external",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 10
+    },
+    "wawa": {
+      "name": "Wawa",
+      "career_url": "https://wawa.wd1.myworkdayjobs.com/careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 8
+    },
+    "sunbelt-rentals": {
+      "name": "Sunbelt Rentals",
+      "career_url": "https://sunbeltrentals.wd1.myworkdayjobs.com/sbcareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 160
+    },
+    "brevan-howard": {
+      "name": "Brevan Howard",
+      "career_url": "https://brevanhoward.wd3.myworkdayjobs.com/bh_externalcareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 25
+    },
+    "adaptive-biotechnologies": {
+      "name": "Adaptive Biotechnologies",
+      "career_url": "https://job-boards.greenhouse.io/adaptivebiotechnologies",
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 18
+    },
+    "bridgestone": {
+      "name": "Bridgestone",
+      "career_url": "https://bridgestone.wd5.myworkdayjobs.com/wf_external_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 5
+    },
+    "parallel-wireless": {
+      "name": "Parallel Wireless",
+      "career_url": "https://jobs.lever.co/parallelwireless",
+      "ats": "Lever",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 56
+    },
+    "collectors-universe": {
+      "name": "Collectors Universe",
+      "career_url": "https://collectorsuniverse.wd1.myworkdayjobs.com/collectors",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 48
+    },
+    "kantar": {
+      "name": "Kantar",
+      "career_url": "https://kantar.wd3.myworkdayjobs.com/kantar",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 4
+    },
+    "flowserve": {
+      "name": "Flowserve",
+      "career_url": "https://flowserve.wd1.myworkdayjobs.com/applied",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 239
+    },
+    "revantage": {
+      "name": "Revantage",
+      "career_url": "https://revantage.wd1.myworkdayjobs.com/revantage",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 30
+    },
+    "freudenberg": {
+      "name": "Freudenberg",
+      "career_url": "https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 364
+    },
+    "transperfect": {
+      "name": "TransPerfect",
+      "career_url": "https://transperfect.wd5.myworkdayjobs.com/transperfect",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 39
+    },
+    "campbell-soup": {
+      "name": "Campbell Soup",
+      "career_url": "https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 55
+    },
+    "u-haul": {
+      "name": "U-Haul",
+      "career_url": "https://uhaul.wd1.myworkdayjobs.com/uhauljobs",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 25
+    },
+    "axcelis": {
+      "name": "Axcelis Technologies",
+      "career_url": "https://axcelis.wd1.myworkdayjobs.com/axcelis",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 74
+    },
+    "iron-mountain": {
+      "name": "Iron Mountain",
+      "career_url": "https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 46
+    },
+    "hover": {
+      "name": "Hover",
+      "career_url": "https://job-boards.greenhouse.io/hover",
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 12
+    },
+    "skechers": {
+      "name": "Skechers",
+      "career_url": "https://skechers.wd5.myworkdayjobs.com/one-career-site",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 23
+    },
+    "novanta": {
+      "name": "Novanta",
+      "career_url": "https://novanta.wd5.myworkdayjobs.com/novanta-careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 135
+    },
+    "lendbuzz": {
+      "name": "Lendbuzz",
+      "career_url": "https://jobs.lever.co/lendbuzz",
+      "ats": "Lever",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 54
+    },
+    "centric-software": {
+      "name": "Centric Software",
+      "career_url": "https://centricsoftware.wd501.myworkdayjobs.com/centric",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 49
+    },
+    "anchor-glass-container": {
+      "name": "Anchor Glass Container",
+      "career_url": "https://anchorglass.wd1.myworkdayjobs.com/careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 6
+    },
+    "brambles": {
+      "name": "Brambles",
+      "career_url": "https://brambles.wd5.myworkdayjobs.com/brambles_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 40
+    },
+    "navvis": {
+      "name": "NavVis",
+      "career_url": "https://job-boards.greenhouse.io/navvis",
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 25
+    },
+    "stord": {
+      "name": "Stord",
+      "career_url": "https://stord.wd503.myworkdayjobs.com/stord_external_career",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 59
+    },
+    "situsamc": {
+      "name": "SitusAMC",
+      "career_url": "https://situsamc.wd1.myworkdayjobs.com/situsamc",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 9
+    },
+    "liaison-international": {
+      "name": "Liaison International",
+      "career_url": "https://job-boards.greenhouse.io/liaisoninternational",
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 10
+    },
+    "lummus-technology": {
+      "name": "Lummus Technology",
+      "career_url": "https://lummustechnology.wd501.myworkdayjobs.com/lummustechnology",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 15
+    },
+    "prologis": {
+      "name": "Prologis",
+      "career_url": "https://prologis.wd5.myworkdayjobs.com/prologis_external_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 45
+    },
+    "zayo": {
+      "name": "Zayo",
+      "career_url": "https://zayo.wd1.myworkdayjobs.com/zayo_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 179
+    },
+    "topgolf-callaway-brands": {
+      "name": "Topgolf Callaway Brands",
+      "career_url": "https://topgolf.wd501.myworkdayjobs.com/topgolfcareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 15
+    },
+    "stepstone": {
+      "name": "StepStone Group",
+      "career_url": "https://job-boards.greenhouse.io/stepstone",
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 63
+    },
+    "white-cap-supply": {
+      "name": "White Cap Supply",
+      "career_url": "https://whitecap.wd1.myworkdayjobs.com/careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 29
+    },
+    "funding-circle": {
+      "name": "Funding Circle",
+      "career_url": "https://jobs.ashbyhq.com/fundingcircle",
+      "ats": "Ashby",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 22
+    },
+    "outsystems": {
+      "name": "OutSystems",
+      "career_url": "https://outsystems.wd503.myworkdayjobs.com/outsystems",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 36
+    },
+    "univision": {
+      "name": "Univision",
+      "career_url": "https://univision.wd1.myworkdayjobs.com/external",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 18
+    },
+    "drivetime": {
+      "name": "DriveTime",
+      "career_url": "https://drivetime.wd1.myworkdayjobs.com/drivetime",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 12
+    },
+    "neogen": {
+      "name": "Neogen",
+      "career_url": "https://neogen.wd5.myworkdayjobs.com/neogencareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 27
+    },
+    "meredith": {
+      "name": "Meredith",
+      "career_url": "https://meredith.wd5.myworkdayjobs.com/ext",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 13
+    },
+    "elanco-animal-health": {
+      "name": "Elanco Animal Health",
+      "career_url": "https://elanco.wd5.myworkdayjobs.com/external_career",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 90
+    },
+    "canadian-solar": {
+      "name": "Canadian Solar",
+      "career_url": "https://canadiansolar.wd5.myworkdayjobs.com/estorage",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 65
+    },
+    "merative": {
+      "name": "Merative",
+      "career_url": "https://merative.wd12.myworkdayjobs.com/external_career_site",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 8
+    },
+    "topcon-positioning-systems": {
+      "name": "Topcon Positioning Systems",
+      "career_url": "https://topcon.wd1.myworkdayjobs.com/topconpositioningcareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 26
+    },
+    "convergent-research": {
+      "name": "Convergent Research",
+      "career_url": "https://jobs.lever.co/convergentresearch",
+      "ats": "Lever",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 32
+    },
+    "ferguson-enterprises": {
+      "name": "Ferguson Enterprises",
+      "career_url": "https://ferguson.wd1.myworkdayjobs.com/ferguson_experienced",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 42
+    },
+    "xylem": {
+      "name": "Xylem",
+      "career_url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 240
+    },
+    "amcor-rigid-packaging": {
+      "name": "Amcor Rigid Packaging",
+      "career_url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 154
+    },
+    "link-logistics": {
+      "name": "Link Logistics",
+      "career_url": "https://linklogistics.wd5.myworkdayjobs.com/link",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 7
+    },
+    "solenis": {
+      "name": "Solenis",
+      "career_url": "https://solenis.wd1.myworkdayjobs.com/solenis",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 186
+    },
+    "cree": {
+      "name": "Cree",
+      "career_url": "https://cree.wd108.myworkdayjobs.com/ext",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 154
+    },
+    "nike": {
+      "name": "Nike",
+      "career_url": "https://nike.wd1.myworkdayjobs.com/nke",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 99
+    },
+    "hitachi-vantara": {
+      "name": "Hitachi Vantara",
+      "career_url": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 880
+    },
+    "rocket-companies": {
+      "name": "Rocket Companies",
+      "career_url": "https://rocket.wd5.myworkdayjobs.com/rocket_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 38
+    },
+    "aptiv": {
+      "name": "Aptiv",
+      "career_url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 328
+    },
+    "asurion": {
+      "name": "Asurion",
+      "career_url": "https://asurion.wd5.myworkdayjobs.com/asurioncareers_us",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 7
+    },
+    "medline": {
+      "name": "Medline",
+      "career_url": "https://medline.wd5.myworkdayjobs.com/medline",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 119
+    },
+    "stryker": {
+      "name": "Stryker",
+      "career_url": "https://stryker.wd1.myworkdayjobs.com/strykercareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 174
+    },
+    "empower-retirement": {
+      "name": "Empower Retirement",
+      "career_url": "https://empower.wd12.myworkdayjobs.com/empower",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 17
+    },
+    "beigene": {
+      "name": "BeiGene",
+      "career_url": "https://beigene.wd5.myworkdayjobs.com/beigene",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 66
+    },
+    "circle-internet-financial": {
+      "name": "Circle Internet Financial",
+      "career_url": "https://circle.wd1.myworkdayjobs.com/circle",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 41
+    },
+    "cardlytics": {
+      "name": "Cardlytics",
+      "career_url": "https://cardlytics.wd5.myworkdayjobs.com/cardlyticsexternalcareersite",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 2
+    },
+    "formfactor": {
+      "name": "FormFactor",
+      "career_url": "https://formfactor.wd1.myworkdayjobs.com/ffi-careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 46
+    },
+    "regal-rexnord": {
+      "name": "Regal Rexnord",
+      "career_url": "https://regalrexnord.wd1.myworkdayjobs.com/careers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 79
+    },
+    "health-catalyst": {
+      "name": "Health Catalyst",
+      "career_url": "https://healthcatalyst.wd5.myworkdayjobs.com/healthcatalystcareers",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 2
+    },
+    "newrez": {
+      "name": "Newrez",
+      "career_url": "https://newrez.wd1.myworkdayjobs.com/nrz",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 4
+    },
+    "baker-hughes": {
+      "name": "Baker Hughes",
+      "career_url": "https://bakerhughes.wd5.myworkdayjobs.com/bakerhughes",
+      "ats": "Workday",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 162
+    },
+    "logos": {
+      "name": "Logos",
+      "career_url": "https://job-boards.greenhouse.io/logos",
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "total_jobs_seen": 3
     }
   }
 }
