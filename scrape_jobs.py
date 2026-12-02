@@ -245,7 +245,6 @@ EXCLUDED_COMPANIES = [
     "us tech solutions",
     "tekfortune inc",
     "a-line staffing solutions",
-    "mondo",
     "reqroute",
     "system soft technologies",
     "jobsinpython",
@@ -263,7 +262,6 @@ EXCLUDED_COMPANIES = [
     "mastech",
     "trivine technology solutions llc",
     "addison group",
-    "engine",
     "acestack",
     "fintal partners",
     "revel it",
@@ -351,7 +349,6 @@ EXCLUDED_COMPANIES = [
     "issoft georgia",
     "redstream technology",
     "tek leaders inc",
-    "stic",
     "gsquared group",
     "vaspire technologies inc.",
     "1st-recruit llc, an e-verified company",
@@ -490,6 +487,56 @@ EXCLUDED_COMPANIES = [
     "Trinzic",
     "General Dynamics",
     "Sierra Nevada Corporation",
+    "SpaceX",
+    "Space X",
+    "Rocket Lab",
+    "Relativity Space",
+    "Blue Origin",
+    "Axiom Space",
+    "K2 Space",
+    "Varda Space",
+    "True Anomaly",
+    "Hadrian Automation",
+    "Shield AI",
+    "Epirus",
+    "CHAOS Industries",
+    "Mach Industries",
+    "Saronic",
+    "Skydio",
+    "Planet Labs",
+    "BlackSky",
+    "Capella Space",
+    "Astranis",
+    "Impulse Space",
+    "Muon Space",
+    "Stoke Space",
+    "Turion Space",
+    "Xona Space",
+    "Sierra Space",
+    "Katalyst Space",
+    "Logos Space",
+    "Momentus Space",
+    "Observable Space",
+    "Quantum Space",
+    "Scout Space",
+    "Advanced Space",
+    "Loft Orbital",
+    "Loft Federal",
+    "Parsons Corporation",
+    "Cubic",
+    "CGS Federal",
+    "Arsiem",
+    "Clearedge",
+    "Voyager Technologies",
+    "Alpha Financial Markets Consulting",
+    "Atlas Consulting",
+    "Copia Staffing Partners",
+    "Darwin Recruitment",
+    "Human Profiler",
+    "Intelligence Consulting Enterprise Solutions",
+    "Phoenix Business Consulting",
+    "SANS Consulting Services",
+    "Talent Edge Recruiting",
     "zenotis infotech",
     "tsr consulting"
 ]
@@ -497,7 +544,16 @@ _EXCLUDED_COMPANY_RE = re.compile(
     "|".join(re.escape(c) for c in EXCLUDED_COMPANIES), re.IGNORECASE
 )
 _EXCLUDED_COMPANY_ACRONYM_RE = re.compile(
-    r"\b(?:bah|ngc|gdit|snc)\b", re.IGNORECASE
+    r"\b(?:bah|ngc|gdit|snc|saic|kbr|pae|smx)\b", re.IGNORECASE
+)
+_EXCLUDED_COMPANY_EXACT_RE = re.compile(
+    r"^\s*(?:mondo|engine|stic)\s*$", re.IGNORECASE
+)
+_EXCLUDED_DEFENSE_SPACE_RE = re.compile(
+    r"\b(?:defense|defence|aerospace|federal\s+services|government\s+services|"
+    r"space\s+systems|space\s+technologies|space\s+industries|space\s+dynamics|"
+    r"space\s+access|space\s+kinetic|space\s+telescope|orbital|munition|armament|missile|tactical)\b",
+    re.IGNORECASE,
 )
 
 EXCLUDED_LOCATIONS = [
@@ -597,7 +653,10 @@ _EXCLUDED_LOCATION_RE = re.compile(
 
 def is_excluded_company(company: str) -> bool:
     return bool(company) and bool(
-        _EXCLUDED_COMPANY_RE.search(company) or _EXCLUDED_COMPANY_ACRONYM_RE.search(company)
+        _EXCLUDED_COMPANY_RE.search(company)
+        or _EXCLUDED_COMPANY_ACRONYM_RE.search(company)
+        or _EXCLUDED_COMPANY_EXACT_RE.search(company)
+        or _EXCLUDED_DEFENSE_SPACE_RE.search(company)
     )
 
 def is_excluded_location(location: str) -> bool:

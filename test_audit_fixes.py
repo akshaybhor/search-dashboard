@@ -25,9 +25,14 @@ class _FakeResponse:
 
 class TestAuditFixes(unittest.TestCase):
     def test_defense_acronyms_word_bounded(self):
-        for name in ("Bah", "Ngc", "Gdit", "Snc", "General Dynamics", "Sierra Nevada Corporation"):
+        for name in (
+            "Bah", "Ngc", "Gdit", "Snc", "SAIC", "KBR", "PAE", "SMX",
+            "General Dynamics", "Sierra Nevada Corporation",
+            "SpaceX", "Rocket Lab", "Agile Defense", "Terran Orbital Corporation",
+            "Mondo", "Engine", "STIC",
+        ):
             self.assertTrue(is_excluded_company(name), f"Expected excluded: {name}")
-        for safe in ("BahaCorp", "Syncro", "SingingBowl"):
+        for safe in ("BahaCorp", "Syncro", "SingingBowl", "Elastic", "Mondoo", "WP Engine", "Squarespace", "Cohesity"):
             self.assertFalse(is_excluded_company(safe), f"Unexpectedly excluded: {safe}")
 
     def test_foreign_cities_excluded(self):
