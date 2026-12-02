@@ -32,6 +32,10 @@
     --badge-ashby-bg: rgba(56, 189, 248, 0.12);
     --badge-icims: #818cf8;
     --badge-icims-bg: rgba(129, 140, 248, 0.12);
+    --badge-smartrecruiters: #22d3ee;
+    --badge-smartrecruiters-bg: rgba(34, 211, 238, 0.12);
+    --badge-rippling: #fb923c;
+    --badge-rippling-bg: rgba(251, 146, 60, 0.12);
     --badge-direct: #2dd4bf;
     --badge-direct-bg: rgba(45, 212, 191, 0.12);
   }
@@ -143,6 +147,8 @@
   .ats-lever { color: var(--badge-lever); background: var(--badge-lever-bg); border: 1px solid rgba(251, 191, 36, 0.25); }
   .ats-ashby { color: var(--badge-ashby); background: var(--badge-ashby-bg); border: 1px solid rgba(56, 189, 248, 0.25); }
   .ats-icims { color: var(--badge-icims); background: var(--badge-icims-bg); border: 1px solid rgba(129, 140, 248, 0.25); }
+  .ats-smartrecruiters { color: var(--badge-smartrecruiters); background: var(--badge-smartrecruiters-bg); border: 1px solid rgba(34, 211, 238, 0.25); }
+  .ats-rippling { color: var(--badge-rippling); background: var(--badge-rippling-bg); border: 1px solid rgba(251, 146, 60, 0.25); }
   .ats-direct { color: var(--badge-direct); background: var(--badge-direct-bg); border: 1px solid rgba(45, 212, 191, 0.25); }
   .ats-other { color: var(--muted); background: var(--pill-bg); border: 1px solid var(--line); }
 
@@ -213,6 +219,8 @@
       <option value="Greenhouse">Greenhouse</option>
       <option value="Lever">Lever</option>
       <option value="Ashby">Ashby</option>
+      <option value="SmartRecruiters">SmartRecruiters</option>
+      <option value="Rippling">Rippling</option>
       <option value="iCIMS">iCIMS</option>
       <option value="Direct">Direct / Custom</option>
     </select>
@@ -260,6 +268,8 @@ function getAtsClass(ats) {
   if (norm === 'greenhouse') return 'ats-greenhouse';
   if (norm === 'lever') return 'ats-lever';
   if (norm === 'ashby') return 'ats-ashby';
+  if (norm === 'smartrecruiters') return 'ats-smartrecruiters';
+  if (norm === 'rippling') return 'ats-rippling';
   if (norm === 'icims') return 'ats-icims';
   if (norm === 'direct' || norm === 'custom') return 'ats-direct';
   return 'ats-other';
