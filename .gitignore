@@ -9,16 +9,17 @@ candidate_profile.md
 candidate_profile.json
 applied_history.json
 run_local_triage.bat
+start_gui.bat
 resume.md
 resume.txt
 shortlist.*
 website_extrator/
 archive/
 auto_apply/
-*akshay*
-*kasturi*
-generate_akshay*
-generate_kasturi*
+scratch/
+generate_*_queue.py
+!generate_daily_queue.py
+candidate_*_profile.*
 
 # Sync service (sync/ deploys to Vercel from the CLI). GitHub Pages serves this
 # repo's root, so anything committed here is published — keep credentials and

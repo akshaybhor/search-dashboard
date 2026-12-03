@@ -3,12 +3,23 @@ name: Nightly Job Triage
 on:
   schedule:
     # Staggered at :47 (offset from :17 scrapers) + 06:47 UTC pre-auto-apply slot
-    - cron: "47 6 * * *"   # 6:47 AM UTC (1:47 AM EST — scores overnight jobs before 4:30 AM EST auto-apply)
-    - cron: "47 13 * * *"  # 1:47 PM UTC
-    - cron: "47 16 * * *"  # 4:47 PM UTC
-    - cron: "47 19 * * *"  # 7:47 PM UTC
-    - cron: "47 22 * * *"  # 10:47 PM UTC
-    - cron: "47 1 * * *"   # 1:47 AM UTC
+    - cron: "47 1 * * *"   # 8:47 PM EST
+    - cron: "47 3 * * *"   # 10:47 PM EST (after Nightly Tech Sweep)
+    - cron: "47 6 * * *"   # 1:47 AM EST (scores overnight jobs before 4:30 AM EST auto-apply)
+    - cron: "47 9 * * *"   # 4:47 AM EST (catches pre-sniper morning jobs)
+    - cron: "47 13 * * *"  # 8:47 AM EST
+    - cron: "47 16 * * *"  # 11:47 AM EST
+    - cron: "47 19 * * *"  # 2:47 PM EST
+    - cron: "47 22 * * *"  # 5:47 PM EST
+
+  # Automatically chain triage immediately after daytime & nightly scrapers commit new jobs!
+  workflow_run:
+    workflows:
+      - "LinkedIn MLE/DS Watcher"
+      - "ZipRecruiter + Google Watcher"
+      - "Nightly Tech & Direct ATS Sweep"
+    types:
+      - completed
 
   workflow_dispatch:
 

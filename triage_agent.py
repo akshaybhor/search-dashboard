@@ -14,6 +14,7 @@ role). The model backend is pluggable — see call_model():
 """
 
 import argparse
+import glob
 import json
 import os
 import re
@@ -350,38 +351,59 @@ def make_call_model(model: str, use_npu: bool = False, use_ai_server: bool = Fal
     Priority: AI Server > Local NPU > Gemini > Anthropic API > local claude CLI.
     """
     if use_ai_server:
+        server_url = (ai_server_url or os.environ.get("OLLAMA_BASE_URL", "http://192.168.0.133:11434/v1")).rstrip("/")
+        server_model = ai_server_model or "qwen2.5:7b"
+
         try:
             from openai import OpenAI
+            client = OpenAI(base_url=server_url, api_key="ollama")
+
+            def call_ai_server(static_prefix: str, job_prompt: str) -> str:
+                response = client.chat.completions.create(
+                    model=server_model,
+                    messages=[
+                        {"role": "system", "content": static_prefix},
+                        {"role": "user", "content": job_prompt}
+                    ],
+                    response_format={"type": "json_object"}
+                )
+                if response.usage:
+                    inp = getattr(response.usage, "prompt_tokens", 0)
+                    out = getattr(response.usage, "completion_tokens", 0)
+                    global_token_usage["input"] += inp
+                    global_token_usage["output"] += out
+                    global_token_usage["last_input"] = inp
+                    global_token_usage["last_output"] = out
+                return response.choices[0].message.content
         except ImportError:
-            print("❌ --ai-server requires the openai package. Run: pip install openai")
-            sys.exit(1)
+            endpoint = f"{server_url}/chat/completions"
 
-        server_url = ai_server_url or os.environ.get("OLLAMA_BASE_URL", "http://192.168.0.133:11434/v1")
-        server_model = ai_server_model or "qwen2.5:7b"
-        client = OpenAI(
-            base_url=server_url,
-            api_key="ollama"
-        )
-
-        def call_ai_server(static_prefix: str, job_prompt: str) -> str:
-            response = client.chat.completions.create(
-                model=server_model,
-                messages=[
-                    {"role": "system", "content": static_prefix},
-                    {"role": "user", "content": job_prompt}
-                ],
-                response_format={"type": "json_object"}
-            )
-
-            if response.usage:
-                inp = getattr(response.usage, "prompt_tokens", 0)
-                out = getattr(response.usage, "completion_tokens", 0)
+            def call_ai_server(static_prefix: str, job_prompt: str) -> str:
+                payload = json.dumps({
+                    "model": server_model,
+                    "messages": [
+                        {"role": "system", "content": static_prefix},
+                        {"role": "user", "content": job_prompt},
+                    ],
+                    "response_format": {"type": "json_object"},
+                    "stream": False,
+                }).encode("utf-8")
+                req = urllib.request.Request(
+                    endpoint,
+                    data=payload,
+                    headers={"Content-Type": "application/json", "Authorization": "Bearer ollama"},
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                usage = body.get("usage") or {}
+                inp = int(usage.get("prompt_tokens") or 0)
+                out = int(usage.get("completion_tokens") or 0)
                 global_token_usage["input"] += inp
                 global_token_usage["output"] += out
                 global_token_usage["last_input"] = inp
                 global_token_usage["last_output"] = out
-
-            return response.choices[0].message.content
+                return body["choices"][0]["message"]["content"]
 
         print(f"🧠 backend: Dedicated Ubuntu AI Server ({server_url} - {server_model})")
         return call_ai_server
@@ -648,12 +670,112 @@ def judge_score(static_prefix: str, job_prompt: str, verdict: dict,
 # Main loop
 # ---------------------------------------------------------------------------
 
+def _format_json_profile(p_path: str) -> str:
+    try:
+        with open(p_path, "r", encoding="utf-8") as f:
+            d = json.load(f)
+        pers = d.get("personal", {})
+        prefs = d.get("job_preferences", {})
+        edu = (d.get("education") or [{}])[0]
+        exp = (d.get("experience") or [{}])[0]
+        auth = d.get("work_authorization", {})
+        sk = d.get("skills", {})
+        if isinstance(sk, dict):
+            sk_flat = [x for lst in sk.values() if isinstance(lst, list) for x in lst]
+        elif isinstance(sk, list):
+            sk_flat = sk
+        else:
+            sk_flat = []
+
+        auth_line = auth.get("visa_status") or (
+            "Requires sponsorship" if auth.get("requires_sponsorship") else "Authorized to work"
+        )
+        return (
+            f"Candidate: {pers.get('full_name', '')}\n"
+            f"Target Roles: {', '.join(prefs.get('target_titles', []))}\n"
+            f"Total Experience: {prefs.get('years_of_experience_total', '')} years | "
+            f"Current: {exp.get('title', '')} at {exp.get('company', '')}\n"
+            f"Education: {edu.get('degree', '')} in {edu.get('field_of_study', '')} ({edu.get('institution', '')})\n"
+            f"Skills: {', '.join(sk_flat[:25])}\n"
+            f"Work Auth: {auth_line}"
+        )
+    except Exception:
+        return ""
+
+
+def _load_profile_with_fallback(profile_file: str | None = None) -> str:
+    explicit = profile_file or os.environ.get("CANDIDATE_PROFILE_FILE", "").strip()
+    if explicit and os.path.exists(explicit):
+        if explicit.lower().endswith(".json"):
+            rendered = _format_json_profile(explicit)
+            if rendered.strip():
+                return rendered
+        else:
+            with open(explicit, "r", encoding="utf-8") as f:
+                return f.read()
+
+    profile = _read_first("CANDIDATE_PROFILE", "candidate_profile.md")
+    if profile.strip():
+        return profile
+
+    # Generic local JSON fallback when running offline without CANDIDATE_PROFILE env var
+    local_candidates = [os.path.join(SCRIPT_DIR, "candidate_profile.json")]
+    local_candidates.extend(sorted(glob.glob(os.path.join(SCRIPT_DIR, "auto_apply", "candidates", "*_profile.json"))))
+    for p_path in local_candidates:
+        if os.path.exists(p_path):
+            rendered = _format_json_profile(p_path)
+            if rendered.strip():
+                return rendered
+    return ""
+
+
+def _job_ats_matches(job: dict, allowed_ats: set[str]) -> bool:
+    if not allowed_ats or "all" in allowed_ats:
+        return True
+    ats_val = (job.get("ats") or "").strip().lower()
+    url_val = f"{job.get('direct_url', '')} {job.get('url', '')}".lower()
+    if ats_val in allowed_ats:
+        return True
+    if "greenhouse" in allowed_ats and ("greenhouse.io" in url_val or "gh_jid=" in url_val):
+        return True
+    if "ashby" in allowed_ats and ("ashbyhq.com" in url_val or "ashby_jid=" in url_val):
+        return True
+    if "lever" in allowed_ats and "lever.co" in url_val:
+        return True
+    if "workday" in allowed_ats and "myworkdayjobs.com" in url_val:
+        return True
+    return False
+
+
+def _job_age_hours(job: dict, now_utc: datetime) -> float | None:
+    for field in ("first_seen", "scraped_at", "date_posted"):
+        raw = (job.get(field) or "").strip()
+        if not raw:
+            continue
+        if field == "date_posted" and "T" not in raw and ":" not in raw:
+            continue  # Skip coarse YYYY-MM-DD when strict hour window is requested
+        try:
+            dt = datetime.fromisoformat(raw.replace(" ", "T").replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return (now_utc - dt).total_seconds() / 3600.0
+        except Exception:
+            continue
+    return None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Score scraped roles against your profile.")
     ap.add_argument("--limit", type=int, default=50, help="max roles to score this run")
     ap.add_argument("--no-jd", action="store_true", help="skip JD fetches (metadata only)")
     ap.add_argument("--since", type=int, default=0,
                     help="only roles first_seen in the last N days (0 = all unscored)")
+    ap.add_argument("--max-hours", type=float, default=0,
+                    help="only roles first_seen/scraped in the last N hours (0 = no hour limit)")
+    ap.add_argument("--ats", nargs="+", default=["all"],
+                    help="only score matching ATS portals (e.g. greenhouse ashby lever)")
+    ap.add_argument("--profile-file", default=None,
+                    help="optional path to candidate profile (.md or .json)")
     ap.add_argument("--model", default=DEFAULT_MODEL, help="model id for the API path")
     ap.add_argument("--local-npu", action="store_true", help="run on local AMD NPU via FastFlowLM")
     ap.add_argument("--ai-server", action="store_true", help="run on remote dedicated AI server (Ollama qwen2.5:3b)")
@@ -670,7 +792,7 @@ def main() -> int:
                     help="only judge scores >= this (default 50; cost knob)")
     args = ap.parse_args()
 
-    profile = _read_first("CANDIDATE_PROFILE", "candidate_profile.md")
+    profile = _load_profile_with_fallback(args.profile_file)
     if not profile.strip():
         print("❌ No candidate profile: set $CANDIDATE_PROFILE or create "
               "candidate_profile.md next to this script.")
@@ -684,32 +806,48 @@ def main() -> int:
         print("Nothing to triage — no jobs found.")
         return 0
 
+    now_utc = datetime.now(timezone.utc)
     if args.since > 0:
-        cutoff = (datetime.now(timezone.utc) - timedelta(days=args.since)).isoformat()
+        cutoff = (now_utc - timedelta(days=args.since)).isoformat()
         jobs = [j for j in jobs if j.get("first_seen", "9999") >= cutoff]
 
     data = load_scores()
     scores = data["scores"]
+    allowed_ats = {tok.strip().lower() for a in args.ats for tok in a.replace(",", " ").split() if tok.strip()}
+
     # A stored "error" verdict is a failed call, not a judgment — retry it.
     unscored = [
         j for j in jobs
         if j.get("url")
         and (j["url"] not in scores
              or scores[j["url"]].get("verdict") == "error")
+        and _job_ats_matches(j, allowed_ats)
     ]
-    unscored.sort(key=lambda j: j.get("date_posted") or "", reverse=True)  # freshest first
+    if args.max_hours and args.max_hours > 0:
+        unscored = [
+            j for j in unscored
+            if (age_h := _job_age_hours(j, now_utc)) is not None and age_h <= args.max_hours
+        ]
+
+    # Sort freshest scraped/first_seen first, prioritizing direct fast ATS (Greenhouse/Ashby/Lever)
+    def _triage_sort_key(j: dict):
+        ts = j.get("first_seen") or j.get("scraped_at") or j.get("date_posted") or ""
+        is_fast_ats = 1 if _job_ats_matches(j, {"greenhouse", "ashby", "lever"}) else 0
+        return (ts[:13], is_fast_ats, ts)
+
+    unscored.sort(key=_triage_sort_key, reverse=True)
 
     if args.dry_run:
         print(f"unscored = {len(unscored)} of {len(jobs)} in {source} "
               f"({len(scores)} already scored)")
         for j in unscored[:10]:
-            print(f"  - {j.get('title')} @ {j.get('company')} [{j.get('ats')}]")
+            print(f"  - {j.get('title')} @ {j.get('company')} [{j.get('ats')}] ({j.get('first_seen', '')})")
         return 0
 
     # Prune scores for roles that aged out of all_jobs.json. Guarded: never
     # prune against the fallback snapshots or an empty master — one bad scrape
     # run must not wipe the score history.
-    if source == "all_jobs.json" and jobs:
+    if source == "all_jobs.json" and jobs and args.since == 0 and args.max_hours == 0 and "all" in allowed_ats:
         live = {j["url"] for j in jobs if j.get("url")}
         stale = [u for u in scores if u not in live]
         if stale:

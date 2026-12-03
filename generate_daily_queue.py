@@ -111,25 +111,114 @@ def parse_timestamp(ts_str: str) -> datetime | None:
     return None
 
 
+def _job_timestamp(job: dict, strict_hours: bool = False) -> datetime | None:
+    """Returns best freshness timestamp (first_seen -> scraped_at -> timestamped date_posted)."""
+    for field in ("first_seen", "scraped_at"):
+        fs = parse_timestamp(job.get(field, ""))
+        if fs:
+            return fs
+    dp_raw = str(job.get("date_posted") or "").strip()
+    if dp_raw:
+        if strict_hours and "T" not in dp_raw and ":" not in dp_raw:
+            return None  # Date-only YYYY-MM-DD is too coarse for a <=12h Sniper window
+        dp = parse_timestamp(dp_raw)
+        if dp:
+            return dp
+    return None
+
+
+def compute_age_and_priority(first_seen_str: str, fit_score: int, now_utc: datetime = None) -> tuple[float, int, int, bool]:
+    """
+    Computes (age_hours, freshness_bonus, composite_score, is_sniper_hot).
+    Boosts fresh postings so <6h & <12h jobs always outrank 40h+ stale postings.
+    """
+    now = now_utc or datetime.now(timezone.utc)
+    dt = parse_timestamp(first_seen_str)
+    if dt:
+        age_hours = max(0.0, round((now - dt).total_seconds() / 3600.0, 2))
+    else:
+        age_hours = 999.0
+
+    if age_hours <= 6.0:
+        freshness_bonus = 15
+    elif age_hours <= 12.0:
+        freshness_bonus = 8
+    elif age_hours <= 24.0:
+        freshness_bonus = 3
+    else:
+        freshness_bonus = 0
+
+    is_sniper_hot = (age_hours <= 6.0) and (fit_score >= 75 or fit_score == 0)
+    composite_score = int(fit_score) + freshness_bonus
+    return age_hours, freshness_bonus, composite_score, is_sniper_hot
+
+
+def _fresh_priority_sort_key(item: dict) -> tuple:
+    return (
+        1 if item.get("is_sniper_hot") else 0,
+        item.get("composite_score", item.get("score", 0)),
+        -float(item.get("age_hours", 999.0)),
+        item.get("score", 0),
+    )
+
+
 def is_recent(job: dict, max_hours: int = 48) -> bool:
     """Checks if job was first seen, scraped, or posted within the lookback window."""
+    if max_hours <= 0:
+        return True
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(hours=max_hours)
+    strict_hours = max_hours <= 12
 
     for field in ("first_seen", "scraped_at"):
         fs = parse_timestamp(job.get(field, ""))
         if fs and fs >= cutoff:
             return True
 
-    dp = parse_timestamp(job.get("date_posted", ""))
-    if dp and dp >= (cutoff - timedelta(days=1)):  # 1-day grace period for date_posted resolution
-        return True
+    dp_raw = str(job.get("date_posted") or "").strip()
+    if dp_raw:
+        if strict_hours and "T" not in dp_raw and ":" not in dp_raw:
+            return False
+        dp = parse_timestamp(dp_raw)
+        if dp:
+            grace = timedelta(hours=0) if strict_hours else timedelta(days=1)
+            if dp >= (cutoff - grace):
+                return True
 
     return False
 
 
-def build_daily_queue(min_score: int = 50, max_hours: int = 48) -> dict:
-    """Extracts, scores, and categorizes eligible jobs across Greenhouse, Ashby, and Workday."""
+def is_eligible_daily_job(title: str, location: str, direct_url: str) -> bool:
+    """Excludes internships, co-ops, German gender-tag titles, and non-US locations/URLs."""
+    title_low = (title or "").lower()
+    loc_low = (location or "").lower()
+    u_low = (direct_url or "").lower()
+    if re.search(r"\bintern\b|\binternship\b|\bco-?op\b|\bco\s+op\b|\(m/w/d\)|\(f/m/d\)|\(w/m/d\)", title_low):
+        return False
+    if any(nu in loc_low for nu in [
+        "united kingdom", "london", "germany", "berlin", "munich", "india", "bengaluru", "bangalore",
+        "pune", "noida", "hyderabad", "chennai", "mumbai", "gurgaon", "gurugram", "delhi", "canada",
+        "toronto", "vancouver", "montreal", "australia", "sydney", "singapore", "poland", "warsaw",
+        "krakow", "ireland", "dublin", "amsterdam", "netherlands", "france", "paris", "romania", "bucharest",
+        "saudi arabia", "khobar", "riyadh", "jeddah", "uae", "dubai", "abu dhabi", "qatar", "doha",
+        "egypt", "cairo", "mexico", "ciudad de mexico", "ciudad de méxico", "mexico city", "monterrey",
+        "guadalajara", "colombia", "bogota", "bogotá", "argentina", "buenos aires", "chile", "santiago",
+        "peru", "lima", "brazil", "sao paulo", "são paulo", "costa rica"
+    ]):
+        return False
+    if re.search(
+        r"\b(canada|toronto|vancouver|montreal|london|uk|romania|bucharest|india|noida|bangalore|bengaluru|"
+        r"hyderabad|pune|mumbai|delhi|gurgaon|gurugram|chennai|singapore|poland|warsaw|krakow|germany|berlin|"
+        r"munich|australia|sydney|dublin|ireland|amsterdam|netherlands|paris|france|saudi|khobar|riyadh|jeddah|"
+        r"dubai|qatar|doha|cairo|mexico|monterrey|guadalajara|bogota|santiago|buenos-aires)\b",
+        u_low,
+    ):
+        return False
+    return True
+
+
+def build_daily_queue(min_score: int = 50, max_hours: int = 48, allowed_ats: set[str] = None) -> dict:
+    """Extracts, scores, and categorizes eligible jobs with freshness-weighted priority."""
     if not os.path.exists(ALL_JOBS_PATH):
         raise FileNotFoundError(f"Missing {ALL_JOBS_PATH}")
 
@@ -145,6 +234,9 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48) -> dict:
                 scores = sc_data.get("scores", {}) if isinstance(sc_data, dict) else {}
         except Exception as e:
             print(f"⚠️ Warning loading scores.json: {e}")
+
+    now_utc = datetime.now(timezone.utc)
+    allowed = {a.lower() for a in allowed_ats} if allowed_ats and "all" not in allowed_ats else None
 
     greenhouse_jobs = []
     ashby_jobs = []
@@ -162,6 +254,11 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48) -> dict:
 
         direct_url, ats = get_effective_direct_url(job)
         if not direct_url or not ats:
+            continue
+        if allowed and ats.lower() not in allowed:
+            continue
+
+        if not is_eligible_daily_job(job.get("title") or "", job.get("location") or "", direct_url):
             continue
 
         if not is_recent(job, max_hours=max_hours):
@@ -184,15 +281,23 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48) -> dict:
             continue
         seen_urls.add(direct_url)
 
+        first_seen_val = job.get("first_seen", "") or job.get("scraped_at", "")
+        ts_ref = first_seen_val or job.get("date_posted", "")
+        age_hours, freshness_bonus, composite_score, is_sniper_hot = compute_age_and_priority(ts_ref, fit_score, now_utc)
+
         item = {
             "company": job.get("company", "").strip(),
             "title": job.get("title", "").strip(),
             "location": job.get("location", "").strip(),
             "score": fit_score,
+            "freshness_bonus": freshness_bonus,
+            "composite_score": composite_score,
+            "age_hours": age_hours,
+            "is_sniper_hot": is_sniper_hot,
             "verdict": score_info.get("verdict", "strong" if fit_score >= 80 else "good"),
             "ats": ats,
             "date_posted": job.get("date_posted", ""),
-            "first_seen": job.get("first_seen", "") or job.get("scraped_at", ""),
+            "first_seen": first_seen_val,
             "url": direct_url,
             "source_url": url,
         }
@@ -212,22 +317,16 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48) -> dict:
         elif ats == "Universal":
             universal_jobs.append(item)
 
-    greenhouse_jobs.sort(key=lambda x: x["score"], reverse=True)
-    ashby_jobs.sort(key=lambda x: x["score"], reverse=True)
-    workday_jobs.sort(key=lambda x: x["score"], reverse=True)
-    lever_jobs.sort(key=lambda x: x["score"], reverse=True)
-    smartrecruiters_jobs.sort(key=lambda x: x["score"], reverse=True)
-    rippling_jobs.sort(key=lambda x: x["score"], reverse=True)
-    universal_jobs.sort(key=lambda x: x["score"], reverse=True)
+    for grp in (greenhouse_jobs, ashby_jobs, workday_jobs, lever_jobs, smartrecruiters_jobs, rippling_jobs, universal_jobs):
+        grp.sort(key=_fresh_priority_sort_key, reverse=True)
+
     all_eligible = sorted(
         greenhouse_jobs + ashby_jobs + workday_jobs + lever_jobs + smartrecruiters_jobs + rippling_jobs + universal_jobs,
-        key=lambda x: x["score"],
+        key=_fresh_priority_sort_key,
         reverse=True,
     )
 
-    now_utc = datetime.now(timezone.utc)
-    # Calculate EST offset approx (UTC - 5 / UTC - 4)
-    now_est_str = now_utc.astimezone(timezone(timedelta(hours=-4))).strftime("%Y-%m-%d %I:%M %p EDT")
+    now_est_str = now_utc.astimezone(timezone(timedelta(hours=-5))).strftime("%Y-%m-%d %I:%M %p EST")
 
     return {
         "generated_at": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -259,6 +358,9 @@ def main():
     parser = argparse.ArgumentParser(description="Generate Daily Application Queue")
     parser.add_argument("--min-score", type=int, default=50, help="Minimum fit score (default: 50)")
     parser.add_argument("--lookback", type=int, default=48, help="Lookback window in hours (default: 48)")
+    parser.add_argument("--ats", nargs="+", default=["all"], help="ATS platforms to include (default: all)")
+    parser.add_argument("--out-json", default=None, help="Optional custom output JSON path (e.g. Daily/sniper_queue.json)")
+    parser.add_argument("--out-txt", default=None, help="Optional custom output TXT path")
     parser.add_argument("--skip-enrich", action="store_true", help="Skip running resolve_ats enrichment before building queue")
     parser.add_argument("--skip-liveness", action="store_true", help="Skip rapid HTTP liveness verification")
     args = parser.parse_args()
@@ -271,23 +373,20 @@ def main():
             print(f"⚠️ Warning running ATS resolver enrichment: {e}")
 
     os.makedirs(DAILY_DIR, exist_ok=True)
-    queue = build_daily_queue(min_score=args.min_score, max_hours=args.lookback)
+    allowed_ats = {tok.strip().lower() for a in args.ats for tok in a.replace(",", " ").split() if tok.strip()}
+    queue = build_daily_queue(min_score=args.min_score, max_hours=args.lookback, allowed_ats=allowed_ats)
 
     if not args.skip_liveness:
         try:
             from auto_apply.core.liveness_filter import filter_live_jobs
             print("🔍 [Pre-Apply] Running rapid HTTP liveness verification on candidate queues...")
-            queue["greenhouse"] = filter_live_jobs(queue.get("greenhouse", []))
-            queue["ashby"] = filter_live_jobs(queue.get("ashby", []))
-            queue["workday"] = filter_live_jobs(queue.get("workday", []))
-            queue["lever"] = filter_live_jobs(queue.get("lever", []))
-            queue["smartrecruiters"] = filter_live_jobs(queue.get("smartrecruiters", []))
-            queue["rippling"] = filter_live_jobs(queue.get("rippling", []))
-            queue["universal"] = filter_live_jobs(queue.get("universal", []))
+            for k in ("greenhouse", "ashby", "workday", "lever", "smartrecruiters", "rippling", "universal"):
+                if queue.get(k):
+                    queue[k] = filter_live_jobs(queue[k])
 
             all_eligible = sorted(
                 queue["greenhouse"] + queue["ashby"] + queue["workday"] + queue["lever"] + queue["smartrecruiters"] + queue["rippling"] + queue["universal"],
-                key=lambda x: x["score"],
+                key=_fresh_priority_sort_key,
                 reverse=True,
             )
             queue["all"] = all_eligible
@@ -304,31 +403,37 @@ def main():
         except Exception as e:
             print(f"⚠️ Warning running liveness verification: {e}")
 
-    with open(QUEUE_JSON_PATH, "w", encoding="utf-8") as f:
+    out_json = os.path.abspath(args.out_json) if args.out_json else QUEUE_JSON_PATH
+    out_txt = os.path.abspath(args.out_txt) if args.out_txt else QUEUE_TXT_PATH
+    os.makedirs(os.path.dirname(out_json), exist_ok=True)
+    os.makedirs(os.path.dirname(out_txt), exist_ok=True)
+
+    with open(out_json, "w", encoding="utf-8") as f:
         json.dump(queue, f, indent=2)
 
-    with open(QUEUE_TXT_PATH, "w", encoding="utf-8") as f:
+    with open(out_txt, "w", encoding="utf-8") as f:
         for item in queue.get("all", []):
             f.write(f"{item['url']}\n")
 
-    # Also write dedicated Workday queue files
-    workday_only = {
-        "generated_at": queue["generated_at"],
-        "date_est": queue["date_est"],
-        "min_score": queue["min_score"],
-        "lookback_hours": queue["lookback_hours"],
-        "total": len(queue.get("workday", [])),
-        "workday": queue.get("workday", []),
-    }
-    with open(WORKDAY_QUEUE_JSON_PATH, "w", encoding="utf-8") as f:
-        json.dump(workday_only, f, indent=2)
+    # Only write dedicated Workday queue files when building the default daily queue
+    if not args.out_json:
+        workday_only = {
+            "generated_at": queue["generated_at"],
+            "date_est": queue["date_est"],
+            "min_score": queue["min_score"],
+            "lookback_hours": queue["lookback_hours"],
+            "total": len(queue.get("workday", [])),
+            "workday": queue.get("workday", []),
+        }
+        with open(WORKDAY_QUEUE_JSON_PATH, "w", encoding="utf-8") as f:
+            json.dump(workday_only, f, indent=2)
 
-    with open(WORKDAY_QUEUE_TXT_PATH, "w", encoding="utf-8") as f:
-        for item in queue.get("workday", []):
-            f.write(f"{item['url']}\n")
+        with open(WORKDAY_QUEUE_TXT_PATH, "w", encoding="utf-8") as f:
+            for item in queue.get("workday", []):
+                f.write(f"{item['url']}\n")
 
-    print(f"✅ Daily Queue successfully generated in '{DAILY_DIR}':")
-    print(f"   • Total Eligible Roles (Score >={args.min_score}): {queue['summary']['total']}")
+    print(f"✅ Daily Queue successfully generated in '{os.path.dirname(out_json)}':")
+    print(f"   • Total Eligible Roles (Score >={args.min_score}, Lookback {args.lookback}h): {queue['summary']['total']}")
     print(f"     - Greenhouse:      {queue['summary']['greenhouse_count']}")
     print(f"     - Ashby:           {queue['summary']['ashby_count']}")
     print(f"     - Workday:         {queue['summary']['workday_count']}")
@@ -336,7 +441,7 @@ def main():
     print(f"     - SmartRecruiters: {queue['summary']['smartrecruiters_count']}")
     print(f"     - Rippling:        {queue['summary']['rippling_count']}")
     print(f"     - Universal:       {queue['summary']['universal_count']}")
-    print(f"   • Files created: {QUEUE_JSON_PATH}, {QUEUE_TXT_PATH}, {WORKDAY_QUEUE_JSON_PATH}, {WORKDAY_QUEUE_TXT_PATH}")
+    print(f"   • Files created: {out_json}, {out_txt}")
 
 
 if __name__ == "__main__":
