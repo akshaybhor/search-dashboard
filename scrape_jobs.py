@@ -538,16 +538,22 @@ EXCLUDED_COMPANIES = [
     "SANS Consulting Services",
     "Talent Edge Recruiting",
     "zenotis infotech",
-    "tsr consulting"
+    "tsr consulting",
+    "sierraspace",
+    "dark wolf",
+    "antenna research",
+    "flagler health",
+    "kaizen technologies",
+    "groundswell",
 ]
 _EXCLUDED_COMPANY_RE = re.compile(
     "|".join(re.escape(c) for c in EXCLUDED_COMPANIES), re.IGNORECASE
 )
 _EXCLUDED_COMPANY_ACRONYM_RE = re.compile(
-    r"\b(?:bah|ngc|gdit|snc|saic|kbr|pae|smx)\b", re.IGNORECASE
+    r"\b(?:bah|ngc|gdit|snc|saic|kbr|pae|smx|v2x)\b", re.IGNORECASE
 )
 _EXCLUDED_COMPANY_EXACT_RE = re.compile(
-    r"^\s*(?:mondo|engine|stic)\s*$", re.IGNORECASE
+    r"^\s*(?:mondo|engine|stic|draper)\s*$", re.IGNORECASE
 )
 _EXCLUDED_DEFENSE_SPACE_RE = re.compile(
     r"\b(?:defense|defence|aerospace|federal\s+services|government\s+services|"
@@ -646,6 +652,14 @@ EXCLUDED_LOCATIONS = [
     "Ramat Gan",
     "Herzliya",
     "Petah Tikva",
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Toronto",
+    "Montreal",
+    "London",
+    "Dublin",
+    "Tel Aviv",
 ]
 _EXCLUDED_LOCATION_RE = re.compile(
     r'\b(?:' + "|".join(re.escape(c) for c in EXCLUDED_LOCATIONS) + r'|uk|korea)\b|\b-\s*IN\b|---IN', re.IGNORECASE
