@@ -213,10 +213,60 @@ def check_workday_board(career_url: str, job_title: str) -> tuple[str, str]:
     return "", ""
 
 
+_WD_ROBOTS_SKIP = {
+    "wday", "robots.txt", "sitemap", "sitemap.xml", "assets", "static",
+    "cdn", "api", "login", "logout", "error", "health", "refreshfacet",
+    "talentcommunity",
+}
+
+
+def discover_workday_sites_from_robots(netloc: str, timeout: float = 2.5) -> tuple[bool, list[str]]:
+    """
+    Fetches https://{netloc}/robots.txt in a single lightweight GET to confirm
+    whether a Workday tenant lives on this shard and extract its exact site_id(s)
+    (e.g., GEICO_External, NVIDIAExternalCareerSite, Global_Careers).
+    Returns (shard_alive, discovered_sites).
+    """
+    if not netloc:
+        return False, []
+    url = f"https://{netloc}/robots.txt"
+    req = urllib.request.Request(url, headers={**HEADERS, "Accept": "text/plain,*/*"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as res:
+            if res.getcode() != 200:
+                return False, []
+            text = res.read().decode("utf-8", errors="ignore")
+    except urllib.error.HTTPError as e:
+        # 404/422/400 means tenant is not on this Workday shard
+        if e.code in (400, 404, 410, 422):
+            return False, []
+        return True, []
+    except Exception:
+        return False, []
+
+    if not text or "<html" in text[:300].lower():
+        return False, []
+
+    sites = []
+    # Match Sitemap: https://tenant.wdX.myworkdayjobs.com/(en-US/)?SiteName/...
+    for m in re.finditer(r"Sitemap:\s*https?://[^/\s]+/(?:[a-z]{2}-[A-Z]{2}/)?([^/\s?#]+)", text, re.IGNORECASE):
+        cand = m.group(1).strip().strip("/")
+        if cand and cand.lower() not in _WD_ROBOTS_SKIP and not re.match(r"^[a-z]{2}-[A-Z]{2}$", cand) and cand not in sites:
+            sites.append(cand)
+    # Match Allow: /(en-US/)?SiteName
+    for m in re.finditer(r"Allow:\s*/(?:[a-z]{2}-[A-Z]{2}/)?([^/\s$*?]+)", text, re.IGNORECASE):
+        cand = m.group(1).strip().strip("/")
+        if cand and cand.lower() not in _WD_ROBOTS_SKIP and not re.match(r"^[a-z]{2}-[A-Z]{2}$", cand) and cand not in sites:
+            sites.append(cand)
+
+    return True, sites
+
+
 def probe_workday_board(slug: str, job_title: str) -> tuple[str, str, str, str]:
     """
     Ban-safe, self-contained Workday CXS tenant prober.
-    Tests candidate clusters and site names using HTTP 422 pruning.
+    Uses /robots.txt to confirm the shard and discover custom site_ids in 1 GET,
+    falling back to common site names with HTTP 422 pruning.
     Returns (direct_job_url, matched_title, root_portal_url, winning_slug).
     """
     if not slug:
@@ -233,8 +283,8 @@ def probe_workday_board(slug: str, job_title: str) -> tuple[str, str, str, str]:
     }
     body = json.dumps({"appliedFacets": {}, "limit": 10, "offset": 0, "searchText": search_str}).encode("utf-8")
 
-    candidate_clusters = ["wd1", "wd5", "wd3", "wd12"]
-    site_names = [
+    candidate_clusters = ["wd1", "wd5", "wd3", "wd12", "wd108"]
+    default_site_names = [
         "External",
         "Careers",
         "careers",
@@ -249,9 +299,19 @@ def probe_workday_board(slug: str, job_title: str) -> tuple[str, str, str, str]:
     ]
 
     for cluster in candidate_clusters:
-        cluster_confirmed = False
+        netloc = f"{slug}.{cluster}.myworkdayjobs.com"
+        shard_alive, robots_sites = discover_workday_sites_from_robots(netloc)
+        if not shard_alive:
+            continue
+
+        # Prioritize exact site_ids discovered from /robots.txt before fallback guesses
+        site_names = list(robots_sites)
+        for s in default_site_names:
+            if s not in site_names:
+                site_names.append(s)
+
+        cluster_confirmed = bool(robots_sites)
         for site in site_names:
-            netloc = f"{slug}.{cluster}.myworkdayjobs.com"
             cxs_url = f"https://{netloc}/wday/cxs/{slug}/{site}/jobs"
             base_url = f"https://{netloc}/{site}"
 
@@ -369,10 +429,157 @@ def check_rippling_board(slug: str) -> list[dict]:
     return []
 
 
-def resolve_direct_ats(company_name: str, job_title: str, comp_dir: dict = None) -> tuple[str, str, str]:
+def check_smartrecruiters_board(slug: str) -> list[dict]:
+    """Queries SmartRecruiters public posting API for a company slug."""
+    if not slug:
+        return []
+    url = f"https://api.smartrecruiters.com/v1/companies/{urllib.parse.quote(slug)}/postings?limit=100"
+    req = urllib.request.Request(url, headers=HEADERS)
+    try:
+        with urllib.request.urlopen(req, timeout=3.0) as res:
+            data = json.loads(res.read().decode("utf-8"))
+            items = data.get("content", [])
+            if not isinstance(items, list):
+                return []
+            formatted = []
+            for it in items:
+                jid = it.get("id")
+                title = (it.get("name") or "").strip()
+                if jid and title:
+                    formatted.append({
+                        "title": title,
+                        "jobUrl": f"https://jobs.smartrecruiters.com/{slug}/{jid}",
+                    })
+            return formatted
+    except Exception:
+        return []
+
+
+def parse_ats_url(raw_url: str) -> tuple[str, str, str, str]:
+    """
+    Parses a resolved external apply URL into (direct_url, ats_platform, root_career_url, winning_slug).
+    Supports Greenhouse, Ashby, Lever, Workday, SmartRecruiters, and Rippling.
+    """
+    if not raw_url:
+        return "", "", "", ""
+    u = raw_url.strip()
+    parsed = urllib.parse.urlparse(u)
+    host = (parsed.netloc or "").lower()
+    path = parsed.path or ""
+    parts = [p for p in path.strip("/").split("/") if p]
+
+    # 1. Greenhouse
+    if "greenhouse.io" in host:
+        if parts and parts[0].lower() not in ("embed", "jobs"):
+            slug = parts[0]
+            root = f"https://job-boards.greenhouse.io/{slug}"
+            return u, "Greenhouse", root, slug
+        qs = urllib.parse.parse_qs(parsed.query)
+        if "for" in qs and qs["for"]:
+            slug = qs["for"][0]
+            root = f"https://job-boards.greenhouse.io/{slug}"
+            return u, "Greenhouse", root, slug
+
+    # 2. Ashby
+    if "jobs.ashbyhq.com" in host and parts:
+        slug = parts[0]
+        root = f"https://jobs.ashbyhq.com/{slug}"
+        return u, "Ashby", root, slug
+
+    # 3. Lever
+    if "jobs.lever.co" in host and parts:
+        slug = parts[0]
+        root = f"https://jobs.lever.co/{slug}"
+        return u, "Lever", root, slug
+
+    # 4. Workday
+    if "myworkdayjobs.com" in host:
+        tenant = host.split(".")[0]
+        # Path is typically /(en-US/)?{site}/job/... or /(en-US/)?{site}/details/...
+        clean_parts = [p for p in parts if not re.match(r"^[a-z]{2}-[A-Z]{2}$", p)]
+        site = clean_parts[0] if clean_parts and clean_parts[0].lower() not in ("job", "details") else "External"
+        root = f"https://{host}/{site}"
+        return u, "Workday", root, tenant
+
+    # 5. SmartRecruiters
+    if "smartrecruiters.com" in host and parts:
+        slug = parts[0]
+        if slug.lower() not in ("postings", "jobs", "careers"):
+            root = f"https://careers.smartrecruiters.com/{slug}"
+            return u, "SmartRecruiters", root, slug
+
+    # 6. Rippling
+    if "ats.rippling.com" in host and parts:
+        slug = parts[0]
+        root = f"https://ats.rippling.com/{slug}/jobs"
+        return u, "Rippling", root, slug
+
+    return "", "", "", ""
+
+
+def unwrap_linkedin_apply_url(linkedin_url: str, timeout: float = 4.0) -> tuple[str, str, str, str]:
+    """
+    Fetches LinkedIn's public guest job posting endpoint for a LinkedIn job URL,
+    extracts the embedded external applyUrl (code#applyUrl), unwraps LinkedIn's
+    redirect wrapper, and returns (direct_url, ats_platform, root_career_url, winning_slug).
+    Returns ("", "", "", "") for Easy Apply jobs or non-supported external URLs.
+    """
+    if not linkedin_url or "linkedin.com" not in linkedin_url.lower():
+        return "", "", "", ""
+
+    m = re.search(r"(?:/view/(?:[^/?#]*-)?|currentJobId=)(\d{8,})", linkedin_url)
+    if not m:
+        return "", "", "", ""
+    job_id = m.group(1)
+
+    guest_url = f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{job_id}"
+    req = urllib.request.Request(
+        guest_url,
+        headers={
+            "User-Agent": HEADERS["User-Agent"],
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as res:
+            html = res.read().decode("utf-8", errors="ignore")
+    except Exception:
+        return "", "", "", ""
+
+    # LinkedIn embeds the real external URL inside <code id="applyUrl" style="display: none"><!--"https://..."--></code>
+    apply_match = re.search(r'id=["\']applyUrl["\'][^>]*><!--\s*"([^"]+)"\s*-->', html)
+    if not apply_match:
+        return "", "", "", ""
+
+    raw_apply = apply_match.group(1).strip()
+    # Unwrap https://www.linkedin.com/redir/redirect?url=<encoded>&...
+    parsed_redir = urllib.parse.urlparse(raw_apply)
+    if "linkedin.com" in (parsed_redir.netloc or "").lower():
+        qs = urllib.parse.parse_qs(parsed_redir.query)
+        if "url" in qs and qs["url"]:
+            raw_apply = urllib.parse.unquote(qs["url"][0])
+        elif "/externalapply/" in parsed_redir.path.lower():
+            # Follow redirect once without downloading full body
+            try:
+                r2 = urllib.request.Request(raw_apply, headers={"User-Agent": HEADERS["User-Agent"]}, method="HEAD")
+                with urllib.request.urlopen(r2, timeout=timeout) as res2:
+                    raw_apply = res2.geturl()
+            except Exception:
+                return "", "", "", ""
+
+    # Strip tracking query params for cleaner canonical URL (keep gh_jid/ashby_jid if present)
+    return parse_ats_url(raw_apply)
+
+
+def resolve_direct_ats(company_name: str, job_title: str, comp_dir: dict = None, job_url: str = "") -> tuple[str, str, str]:
     """
     Attempts to discover direct ATS application link for a company and title.
-    Checks Workday, Greenhouse, Ashby, Lever, and Rippling.
+    Checks:
+      0. Direct LinkedIn applyUrl unwrapping (zero slug guessing when job_url is LinkedIn)
+      1. Known company portal in companies.json (Workday, Greenhouse, Ashby, Lever, SmartRecruiters, Rippling)
+      2. Candidate slug probes across Greenhouse, Ashby, Lever, SmartRecruiters, Rippling
+      3. Dynamic Workday tenant auto-prober (/robots.txt + CXS)
     Returns (direct_url, ats_platform, root_career_url).
     """
     if not company_name or is_excluded_company(company_name):
@@ -426,6 +633,15 @@ def resolve_direct_ats(company_name: str, job_title: str, comp_dir: dict = None)
                     return best.get("hostedUrl", ""), "Lever", career_url
             fallback_board = ("Lever", career_url, comp_key)
 
+        elif ats == "SmartRecruiters" and career_url:
+            slug = career_url.rstrip("/").split("/")[-1]
+            sr_jobs = check_smartrecruiters_board(slug)
+            if sr_jobs:
+                best = max(sr_jobs, key=lambda j: title_similarity(job_title, j.get("title", "")), default=None)
+                if best and title_similarity(job_title, best.get("title", "")) >= 0.35:
+                    return best.get("jobUrl", ""), "SmartRecruiters", career_url
+            fallback_board = ("SmartRecruiters", career_url, comp_key)
+
         elif ats == "Rippling" and career_url:
             parts = [p for p in career_url.strip("/").split("/") if p and p != "jobs"]
             slug = parts[-1] if parts else ""
@@ -436,13 +652,6 @@ def resolve_direct_ats(company_name: str, job_title: str, comp_dir: dict = None)
                     return best.get("jobUrl", ""), "Rippling", career_url
             fallback_board = ("Rippling", career_url, comp_key)
 
-    # 2. Second priority: candidate slug probe across Greenhouse, Ashby, Lever, Rippling
-    slugs = slugify_company(company_name)
-    if not slugs:
-        if fallback_board:
-            return "", fallback_board[0], fallback_board[1]
-        return "", "", ""
-
     def _maybe_record(root_u: str, ats_name: str, winning_slug: str = ""):
         if root_u and ats_name:
             record_company(company_name, root_u, ats_hint=ats_name, directory_data=comp_dir, force_override=True)
@@ -450,6 +659,20 @@ def resolve_direct_ats(company_name: str, job_title: str, comp_dir: dict = None)
             existing_companies[comp_key] = {"name": company_name, "career_url": root_u, "ats": ats_name}
         if winning_slug:
             record_company_alias(company_name, winning_slug)
+
+    # 1.5. Direct LinkedIn applyUrl unwrapping (zero slug guessing when job_url is LinkedIn)
+    if job_url and "linkedin.com" in job_url.lower():
+        li_direct, li_ats, li_root, li_slug = unwrap_linkedin_apply_url(job_url)
+        if li_direct and li_ats:
+            _maybe_record(li_root, li_ats, li_slug)
+            return li_direct, li_ats, li_root
+
+    # 2. Second priority: candidate slug probe across Greenhouse, Ashby, Lever, SmartRecruiters, Rippling
+    slugs = slugify_company(company_name)
+    if not slugs:
+        if fallback_board:
+            return "", fallback_board[0], fallback_board[1]
+        return "", "", ""
 
     for slug in slugs:
         # Try Greenhouse
@@ -515,6 +738,27 @@ def resolve_direct_ats(company_name: str, job_title: str, comp_dir: dict = None)
             if not fallback_board:
                 fallback_board = ("Lever", root, slug)
 
+        # Try SmartRecruiters
+        sr_jobs = check_smartrecruiters_board(slug)
+        if sr_jobs:
+            root = f"https://careers.smartrecruiters.com/{slug}"
+            best_match = None
+            best_score = 0.0
+            for j in sr_jobs:
+                score = title_similarity(job_title, j.get("title", ""))
+                if score > best_score:
+                    best_score = score
+                    best_match = j
+            if best_match and best_score >= 0.35:
+                _maybe_record(root, "SmartRecruiters", slug)
+                return (
+                    best_match.get("jobUrl", ""),
+                    "SmartRecruiters",
+                    root,
+                )
+            if not fallback_board:
+                fallback_board = ("SmartRecruiters", root, slug)
+
         # Try Rippling
         rip_jobs = check_rippling_board(slug)
         if rip_jobs:
@@ -557,7 +801,7 @@ def resolve_direct_ats(company_name: str, job_title: str, comp_dir: dict = None)
 
 def enrich_jobs(all_jobs_path: str = None, max_known: int = 150, max_unknown: int = 25) -> int:
     """
-    Enriches all_jobs.json with direct ATS application URLs (Workday, Greenhouse, Ashby, Lever, Rippling).
+    Enriches all_jobs.json with direct ATS application URLs (Workday, Greenhouse, Ashby, Lever, SmartRecruiters, Rippling).
     Prioritizes recent jobs from known ATS employers (NVIDIA, Salesforce, Adobe, Capital One, etc.)
     for instant linking, and remembers probed portals so old unmatched jobs never block new scrapes.
     """
@@ -576,7 +820,7 @@ def enrich_jobs(all_jobs_path: str = None, max_known: int = 150, max_unknown: in
     prune_excluded_companies(comp_dir)
     existing_companies = comp_dir.get("companies", {})
 
-    print(f"[ATS Resolver] Scanning jobs for direct ATS linking (Workday, Greenhouse, Ashby, Lever)...", flush=True)
+    print(f"[ATS Resolver] Scanning jobs for direct ATS linking (Workday, Greenhouse, Ashby, Lever, SmartRecruiters)...", flush=True)
 
     # Separate candidates: known companies (fast direct match) vs unknown companies (slug probes)
     known_candidates = []
@@ -605,6 +849,8 @@ def enrich_jobs(all_jobs_path: str = None, max_known: int = 150, max_unknown: in
                 detected = "Ashby"
             elif "lever.co" in u_low:
                 detected = "Lever"
+            elif "smartrecruiters.com" in u_low:
+                detected = "SmartRecruiters"
             if detected:
                 j["direct_url"] = url
                 j["ats"] = detected
@@ -619,7 +865,7 @@ def enrich_jobs(all_jobs_path: str = None, max_known: int = 150, max_unknown: in
             comp_entry = existing_companies[comp_key]
             ats_plat = comp_entry.get("ats", "")
             portal_url = comp_entry.get("career_url", "")
-            if ats_plat in ("Workday", "Greenhouse", "Lever", "Ashby") and portal_url:
+            if ats_plat in ("Workday", "Greenhouse", "Lever", "Ashby", "SmartRecruiters") and portal_url:
                 # Skip if already probed against this exact portal URL
                 if j.get("ats_probed_portal") == portal_url:
                     continue
@@ -660,7 +906,7 @@ def enrich_jobs(all_jobs_path: str = None, max_known: int = 150, max_unknown: in
         comp_key = normalize_company_key(c_name)
         portal_url = existing_companies.get(comp_key, {}).get("career_url", "")
 
-        direct_url, ats_plat, root_url = resolve_direct_ats(c_name, title, comp_dir=comp_dir)
+        direct_url, ats_plat, root_url = resolve_direct_ats(c_name, title, comp_dir=comp_dir, job_url=j.get("url", ""))
         j["ats_probed_portal"] = portal_url
         probed += 1
 
@@ -684,7 +930,7 @@ def enrich_jobs(all_jobs_path: str = None, max_known: int = 150, max_unknown: in
             title = j.get("title", "").strip()
             comp_key = normalize_company_key(c_name)
 
-            direct_url, ats_plat, root_url = resolve_direct_ats(c_name, title, comp_dir=comp_dir)
+            direct_url, ats_plat, root_url = resolve_direct_ats(c_name, title, comp_dir=comp_dir, job_url=j.get("url", ""))
             j["ats_probed_unknown"] = True
             probed += 1
 

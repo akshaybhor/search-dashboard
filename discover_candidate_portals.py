@@ -55,7 +55,10 @@ from resolve_ats import (
     check_greenhouse_board,
     check_ashby_board,
     check_lever_board,
+    check_smartrecruiters_board,
     check_rippling_board,
+    discover_workday_sites_from_robots,
+    unwrap_linkedin_apply_url,
     title_similarity,
 )
 from audit_workday_portals import test_workday_endpoint
@@ -148,22 +151,34 @@ def harvest_candidates(max_days: int = 14) -> list[dict]:
                 "key": c_key,
                 "job_count": 0,
                 "sample_titles": [],
+                "sample_urls": [],
             }
         counts[c_key]["job_count"] += 1
         t = (j.get("title") or "").strip()
         if t and len(counts[c_key]["sample_titles"]) < 3 and t not in counts[c_key]["sample_titles"]:
             counts[c_key]["sample_titles"].append(t)
+        u = (j.get("url") or "").strip()
+        if u and "linkedin.com" in u.lower() and len(counts[c_key]["sample_urls"]) < 2 and u not in counts[c_key]["sample_urls"]:
+            counts[c_key]["sample_urls"].append(u)
 
     sorted_candidates = sorted(counts.values(), key=lambda x: x["job_count"], reverse=True)
     return sorted_candidates
 
 
-def probe_company_portals(company_name: str, job_count: int = 1) -> tuple[str, str, int]:
+def probe_company_portals(company_name: str, job_count: int = 1, sample_urls: list[str] = None) -> tuple[str, str, int]:
     """
     Attempts to discover genuine ATS career portal for a company.
-    Checks fast ATS platforms first, then Workday clusters if job_count >= 2.
+    0. Unwraps LinkedIn external applyUrl directly when available (zero slug guessing).
+    1. Checks fast ATS platforms (Greenhouse, Ashby, Lever, SmartRecruiters, Rippling).
+    2. Checks Workday clusters via /robots.txt site_id discovery if job_count >= 2.
     Returns (ats_platform, root_career_url, total_jobs).
     """
+    # 0. Direct LinkedIn applyUrl unwrapping (catches non-obvious slugs immediately)
+    for li_url in (sample_urls or [])[:2]:
+        li_direct, li_ats, li_root, _ = unwrap_linkedin_apply_url(li_url)
+        if li_ats and li_root:
+            return li_ats, li_root, max(job_count, 1)
+
     slugs = slugify_company(company_name)
     if not slugs:
         return "", "", 0
@@ -176,7 +191,7 @@ def probe_company_portals(company_name: str, job_count: int = 1) -> tuple[str, s
         if cand not in expanded_slugs and len(cand) <= 30:
             expanded_slugs.append(cand)
 
-    # 1. Fast ATS probes: Greenhouse, Ashby, Lever, Rippling
+    # 1. Fast ATS probes: Greenhouse, Ashby, Lever, SmartRecruiters, Rippling
     t_clean = re.sub(r"[^a-zA-Z0-9]", "", company_name.lower())
 
     for slug in expanded_slugs[:5]:
@@ -206,18 +221,23 @@ def probe_company_portals(company_name: str, job_count: int = 1) -> tuple[str, s
         if lever_jobs and len(lever_jobs) > 0:
             return "Lever", f"https://jobs.lever.co/{slug}", len(lever_jobs)
 
+        # SmartRecruiters
+        sr_jobs = check_smartrecruiters_board(slug)
+        if sr_jobs and len(sr_jobs) > 0:
+            return "SmartRecruiters", f"https://careers.smartrecruiters.com/{slug}", len(sr_jobs)
+
         # Rippling
         rip_jobs = check_rippling_board(slug)
         if rip_jobs and len(rip_jobs) > 0:
             return "Rippling", f"https://ats.rippling.com/{slug}/jobs", len(rip_jobs)
 
-    # 2. Workday Probes (Only for companies with >= 2 tech jobs or enterprise footprint)
+    # 2. Workday Probes via /robots.txt site_id discovery (Only for companies with >= 2 tech jobs)
     if job_count >= 2:
         clusters = ["wd1", "wd5", "wd12", "wd3", "wd108"]
         candidate_tenants = expanded_slugs[:2]
-        
+
         for tenant in candidate_tenants:
-            workday_sites = [
+            default_sites = [
                 "External",
                 "Careers",
                 "External_Careers",
@@ -225,14 +245,18 @@ def probe_company_portals(company_name: str, job_count: int = 1) -> tuple[str, s
                 "Search",
             ]
             for s in expanded_slugs[:3]:
-                if s not in workday_sites:
-                    workday_sites.append(s)
+                if s not in default_sites:
+                    default_sites.append(s)
                 c_site = f"{s}_Careers"
-                if c_site not in workday_sites:
-                    workday_sites.append(c_site)
+                if c_site not in default_sites:
+                    default_sites.append(c_site)
 
             for cl in clusters:
                 netloc = f"{tenant}.{cl}.myworkdayjobs.com"
+                shard_alive, robots_sites = discover_workday_sites_from_robots(netloc)
+                if not shard_alive:
+                    continue
+                workday_sites = list(robots_sites) + [s for s in default_sites if s not in robots_sites]
                 for site in workday_sites:
                     is_valid, total, sample = test_workday_endpoint(netloc, tenant, site)
                     if is_valid and total > 0:
@@ -270,7 +294,7 @@ def run_discovery(limit: int = 30, max_workers: int = 8) -> dict:
         name = cand["company"]
         c_key = cand["key"]
         cnt = cand["job_count"]
-        ats, root_url, total = probe_company_portals(name, job_count=cnt)
+        ats, root_url, total = probe_company_portals(name, job_count=cnt, sample_urls=cand.get("sample_urls"))
         return cand, ats, root_url, total
 
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
