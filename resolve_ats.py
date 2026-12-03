@@ -172,11 +172,18 @@ def check_workday_board(career_url: str, job_title: str) -> tuple[str, str]:
     parsed = urllib.parse.urlparse(career_url)
     netloc = parsed.netloc.lower()
     path = parsed.path.strip("/")
-    parts = path.split("/")
-    site = parts[0] if parts and parts[0] else "careers"
-    tenant = netloc.split(".")[0]
-    cxs_url = f"https://{netloc}/wday/cxs/{tenant}/{site}/jobs"
-    base_url = f"https://{netloc}/{site}"
+    clean_p = re.sub(r"^[a-zA-Z]{2}(?:-[a-zA-Z]{2})?/", "", path)
+    m_rec = re.match(r"^recruiting/([^/]+)/([^/]+)", clean_p, re.IGNORECASE)
+    if "myworkdaysite.com" in netloc and m_rec:
+        tenant, site = m_rec.group(1), m_rec.group(2)
+        cxs_url = f"https://{netloc}/wday/cxs/{tenant}/{site}/jobs"
+        base_url = f"https://{netloc}/recruiting/{tenant}/{site}"
+    else:
+        parts = clean_p.split("/")
+        site = parts[0] if parts and parts[0] else "careers"
+        tenant = netloc.split(".")[0]
+        cxs_url = f"https://{netloc}/wday/cxs/{tenant}/{site}/jobs"
+        base_url = f"https://{netloc}/{site}"
 
     # Clean punctuation and generic seniority prefixes to formulate effective search text
     clean_term = re.sub(r"[\(\)\[\],\-–—/]", " ", job_title)
@@ -492,11 +499,14 @@ def parse_ats_url(raw_url: str) -> tuple[str, str, str, str]:
         root = f"https://jobs.lever.co/{slug}"
         return u, "Lever", root, slug
 
-    # 4. Workday
-    if "myworkdayjobs.com" in host:
-        tenant = host.split(".")[0]
-        # Path is typically /(en-US/)?{site}/job/... or /(en-US/)?{site}/details/...
+    # 4. Workday (myworkdayjobs.com, myworkdaysite.com/recruiting/<tenant>/<site>, .myworkday.com)
+    if "myworkdayjobs.com" in host or "myworkdaysite.com" in host or ".myworkday.com" in host:
         clean_parts = [p for p in parts if not re.match(r"^[a-z]{2}-[A-Z]{2}$", p)]
+        if "myworkdaysite.com" in host and len(clean_parts) >= 3 and clean_parts[0].lower() == "recruiting":
+            tenant, site = clean_parts[1], clean_parts[2]
+            root = f"https://{host}/recruiting/{tenant}/{site}"
+            return u, "Workday", root, tenant.lower()
+        tenant = host.split(".")[0]
         site = clean_parts[0] if clean_parts and clean_parts[0].lower() not in ("job", "details") else "External"
         root = f"https://{host}/{site}"
         return u, "Workday", root, tenant
@@ -841,7 +851,7 @@ def enrich_jobs(all_jobs_path: str = None, max_known: int = 150, max_unknown: in
         if not existing_direct and url:
             u_low = url.lower()
             detected = ""
-            if "myworkdayjobs.com" in u_low and "/job/" in u_low:
+            if ("myworkdayjobs.com" in u_low or "myworkdaysite.com" in u_low or ".myworkday.com" in u_low) and "/job/" in u_low:
                 detected = "Workday"
             elif "greenhouse.io" in u_low or "gh_jid=" in u_low:
                 detected = "Greenhouse"

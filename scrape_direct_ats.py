@@ -418,11 +418,18 @@ def probe_workday_company(company_name: str, career_url: str, max_lookback_hours
         cxs_url = career_url
         base_url = f"https://{netloc}/{m.group(2)}"
     else:
-        parts = path.split("/")
-        site = parts[0] if parts and parts[0] else "careers"
-        tenant = netloc.split(".")[0]
-        cxs_url = f"https://{netloc}/wday/cxs/{tenant}/{site}/jobs"
-        base_url = f"https://{netloc}/{site}"
+        clean_p = re.sub(r"^[a-zA-Z]{2}(?:-[a-zA-Z]{2})?/", "", path)
+        m_rec = re.match(r"^recruiting/([^/]+)/([^/]+)", clean_p, re.IGNORECASE)
+        if "myworkdaysite.com" in netloc and m_rec:
+            tenant, site = m_rec.group(1), m_rec.group(2)
+            cxs_url = f"https://{netloc}/wday/cxs/{tenant}/{site}/jobs"
+            base_url = f"https://{netloc}/recruiting/{tenant}/{site}"
+        else:
+            parts = clean_p.split("/")
+            site = parts[0] if parts and parts[0] else "careers"
+            tenant = netloc.split(".")[0]
+            cxs_url = f"https://{netloc}/wday/cxs/{tenant}/{site}/jobs"
+            base_url = f"https://{netloc}/{site}"
 
     terms = WORKDAY_SEARCH_TERMS
     seen: dict[str, dict] = {}

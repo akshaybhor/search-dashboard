@@ -41,12 +41,13 @@ def extract_career_root_url(url: str, fallback_ats: str = None) -> tuple[str, st
     if "indeed.com" in netloc:
         return "", ""
 
-    # 1. Workday (e.g., https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/...)
-    if "myworkdayjobs.com" in netloc:
-        # Path format usually: /[lang/]<tenant_or_site>[/job/...]
-        # Strip language prefix like /en-US/ or /en/
+    # 1. Workday (myworkdayjobs.com, myworkdaysite.com/recruiting/<tenant>/<site>, .myworkday.com)
+    if "myworkdayjobs.com" in netloc or "myworkdaysite.com" in netloc or ".myworkday.com" in netloc:
         clean_path = re.sub(r"^/[a-zA-Z]{2}(-[a-zA-Z]{2})?/", "/", path)
-        # Match tenant or career site name before /job or end
+        m_rec = re.match(r"^/recruiting/([^/]+)/([^/]+)", clean_path, re.IGNORECASE)
+        if "myworkdaysite.com" in netloc and m_rec:
+            root = f"https://{netloc}/recruiting/{m_rec.group(1)}/{m_rec.group(2)}"
+            return root, "Workday"
         m = re.match(r"^/([^/]+)", clean_path)
         site_name = m.group(1) if m else ""
         if site_name and site_name.lower() not in ("job", "jobs"):

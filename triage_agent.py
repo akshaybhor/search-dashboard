@@ -742,7 +742,7 @@ def _job_ats_matches(job: dict, allowed_ats: set[str]) -> bool:
         return True
     if "lever" in allowed_ats and "lever.co" in url_val:
         return True
-    if "workday" in allowed_ats and "myworkdayjobs.com" in url_val:
+    if "workday" in allowed_ats and ("myworkdayjobs.com" in url_val or "myworkdaysite.com" in url_val or ".myworkday.com" in url_val):
         return True
     return False
 

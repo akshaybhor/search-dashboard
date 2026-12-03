@@ -52,7 +52,7 @@ def get_effective_direct_url(job: dict) -> tuple[str, str]:
             return candidate, "Greenhouse"
         if "ashbyhq.com" in c_low or "ashby_jid=" in c_low:
             return candidate, "Ashby"
-        if "myworkdayjobs.com" in c_low and "/job/" in c_low:
+        if ("myworkdayjobs.com" in c_low or "myworkdaysite.com" in c_low or ".myworkday.com" in c_low) and "/job/" in c_low:
             return candidate, "Workday"
         if "lever.co" in c_low or "jobs.lever.co" in c_low:
             return candidate, "Lever"
@@ -65,7 +65,7 @@ def get_effective_direct_url(job: dict) -> tuple[str, str]:
         return u, "Greenhouse"
     if "ashby" in ats_field and "jobs.ashbyhq.com" in u:
         return u, "Ashby"
-    if "workday" in ats_field and "myworkdayjobs.com" in u.lower() and "/job/" in u.lower():
+    if "workday" in ats_field and ("myworkdayjobs.com" in u.lower() or "myworkdaysite.com" in u.lower() or ".myworkday.com" in u.lower()) and "/job/" in u.lower():
         return u, "Workday"
     if "lever" in ats_field and "lever.co" in u.lower():
         return u, "Lever"
