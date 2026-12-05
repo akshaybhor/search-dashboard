@@ -197,7 +197,8 @@ def is_eligible_daily_job(title: str, location: str, direct_url: str) -> bool:
         return False
     if any(nu in loc_low for nu in [
         "united kingdom", "london", "germany", "berlin", "munich", "india", "bengaluru", "bangalore",
-        "pune", "noida", "hyderabad", "chennai", "mumbai", "gurgaon", "gurugram", "delhi", "canada",
+        "pune", "noida", "hyderabad", "chennai", "mumbai", "gurgaon", "gurugram", "delhi",
+        "trivandrum", "thiruvananthapuram", "kochi", "coimbatore", "kolkata", "ahmedabad", "canada",
         "toronto", "vancouver", "montreal", "australia", "sydney", "singapore", "poland", "warsaw",
         "krakow", "ireland", "dublin", "amsterdam", "netherlands", "france", "paris", "romania", "bucharest",
         "saudi arabia", "khobar", "riyadh", "jeddah", "uae", "dubai", "abu dhabi", "qatar", "doha",
@@ -208,11 +209,12 @@ def is_eligible_daily_job(title: str, location: str, direct_url: str) -> bool:
         return False
     if re.search(
         r"\b(canada|toronto|vancouver|montreal|london|uk|romania|bucharest|india|noida|bangalore|bengaluru|"
-        r"hyderabad|pune|mumbai|delhi|gurgaon|gurugram|chennai|singapore|poland|warsaw|krakow|germany|berlin|"
+        r"hyderabad|pune|mumbai|delhi|gurgaon|gurugram|chennai|trivandrum|thiruvananthapuram|kochi|coimbatore|"
+        r"kolkata|ahmedabad|singapore|poland|warsaw|krakow|germany|berlin|"
         r"munich|australia|sydney|dublin|ireland|amsterdam|netherlands|paris|france|saudi|khobar|riyadh|jeddah|"
         r"dubai|qatar|doha|cairo|mexico|monterrey|guadalajara|bogota|santiago|buenos-aires)\b",
         u_low,
-    ):
+    ) or "/job/in-" in u_low:
         return False
     return True
 
