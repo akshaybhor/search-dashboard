@@ -216,22 +216,37 @@ def merge_companies(theirs: str, ours: str) -> str:
             continue
 
         if not t_c:
-            merged_comps[k] = o_c
+            merged_entry = dict(o_c)
         elif not o_c:
-            merged_comps[k] = t_c
+            merged_entry = dict(t_c)
         else:
             merged_entry = dict(t_c)
             merged_entry.update(o_c)
-            merged_entry["first_seen"] = min(t_c.get("first_seen", "9999"), o_c.get("first_seen", "9999"))
-            merged_entry["last_seen"] = max(t_c.get("last_seen", ""), o_c.get("last_seen", ""))
+            merged_entry["last_seen"] = max(t_c.get("last_seen", "") or "", o_c.get("last_seen", "") or "")
+            valid_first = [
+                fs for fs in (t_c.get("first_seen"), o_c.get("first_seen"))
+                if isinstance(fs, str) and fs.strip() and not fs.strip().startswith("9999")
+            ]
+            merged_entry["first_seen"] = (
+                min(valid_first)
+                if valid_first
+                else (merged_entry.get("last_seen") or datetime.now(timezone.utc).strftime("%Y-%m-%d"))
+            )
             merged_entry["total_jobs_seen"] = max(t_c.get("total_jobs_seen", 1), o_c.get("total_jobs_seen", 1))
-            if t_c.get("ats") in ("Workday", "Greenhouse", "Lever", "Ashby", "iCIMS"):
+            preferred_ats = ("Workday", "Greenhouse", "Lever", "Ashby", "iCIMS", "SmartRecruiters", "Rippling")
+            if t_c.get("ats") in preferred_ats:
                 merged_entry["ats"] = t_c["ats"]
                 merged_entry["career_url"] = t_c["career_url"]
-            elif o_c.get("ats") in ("Workday", "Greenhouse", "Lever", "Ashby", "iCIMS"):
+            elif o_c.get("ats") in preferred_ats:
                 merged_entry["ats"] = o_c["ats"]
                 merged_entry["career_url"] = o_c["career_url"]
-            merged_comps[k] = merged_entry
+
+        # Sanitize any legacy '9999' sentinel on single-sided entries too
+        if isinstance(merged_entry, dict):
+            fs_val = str(merged_entry.get("first_seen") or "").strip()
+            if not fs_val or fs_val.startswith("9999"):
+                merged_entry["first_seen"] = merged_entry.get("last_seen") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        merged_comps[k] = merged_entry
 
     stamps = [d.get("updated_at") for d in (theirs_data, ours_data) if d.get("updated_at")]
     updated_at = max(stamps) if stamps else datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
