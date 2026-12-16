@@ -586,6 +586,91 @@ def probe_smartrecruiters_company(company_name: str, slug: str, max_lookback_hou
     return jobs
 
 
+def probe_rippling_company(company_name: str, slug: str, max_lookback_hours: int = 48) -> list[dict]:
+    """Scrapes fresh US matching engineering roles from a company's Rippling ATS public JSON API."""
+    if not slug:
+        return []
+
+    list_url = f"https://api.rippling.com/platform/api/ats/v1/board/{urllib.parse.quote(slug)}/jobs"
+    req = urllib.request.Request(list_url, headers=HEADERS)
+    try:
+        with urllib.request.urlopen(req, timeout=12) as res:
+            postings = json.loads(res.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            print(f"    [Rippling error: {slug}] {e}")
+        return []
+    except Exception as e:
+        print(f"    [Rippling error: {slug}] {e}")
+        return []
+
+    if not isinstance(postings, list) or not postings:
+        return []
+
+    jobs = []
+    for item in postings:
+        if not isinstance(item, dict):
+            continue
+        title = (item.get("name") or "").strip()
+        if not title or not is_mle_role(title) or EXCLUDED_SENIORITY_RE.search(title):
+            continue
+        if EXCLUDED_CLEARANCE_RE.search(title) or is_dealbreaker_role(title, ""):
+            continue
+
+        wl = item.get("workLocation") or {}
+        location = (wl.get("label") if isinstance(wl, dict) else str(wl or "")).strip() or "United States"
+        if is_excluded_location(location):
+            continue
+
+        job_uuid = (item.get("uuid") or "").strip()
+        apply_url = (item.get("url") or "").strip()
+        if not apply_url and job_uuid:
+            apply_url = f"https://ats.rippling.com/{slug}/jobs/{job_uuid}"
+        if not apply_url:
+            continue
+
+        # Fetch detail JSON only for matching US-tech roles to enforce exact createdOn freshness & description filters
+        pub_dt = None
+        if job_uuid:
+            detail_url = f"{list_url}/{urllib.parse.quote(job_uuid)}"
+            try:
+                d_req = urllib.request.Request(detail_url, headers=HEADERS)
+                with urllib.request.urlopen(d_req, timeout=10) as d_res:
+                    detail = json.loads(d_res.read().decode("utf-8"))
+                if isinstance(detail, dict):
+                    if detail.get("activeJobApplication") is False or detail.get("unlistedFromSearch") is True:
+                        continue
+                    pub_dt = parse_iso_or_epoch_to_dt(detail.get("createdOn"))
+                    raw_desc = detail.get("description") or ""
+                    if isinstance(raw_desc, dict):
+                        raw_desc = " ".join(str(v) for v in raw_desc.values() if isinstance(v, str))
+                    plain_desc = re.sub(r"<[^>]+>", " ", str(raw_desc))
+                    if plain_desc and (EXCLUDED_CLEARANCE_RE.search(plain_desc) or is_dealbreaker_role(title, plain_desc)):
+                        continue
+            except Exception:
+                pass
+
+        if max_lookback_hours > 0 and (not pub_dt or not is_job_fresh(pub_dt, max_lookback_hours)):
+            continue
+
+        date_posted = pub_dt.strftime("%Y-%m-%d") if pub_dt else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        is_remote = bool("remote" in location.lower() or "remote" in title.lower())
+
+        jobs.append({
+            "company": company_name,
+            "title": title,
+            "location": location,
+            "url": apply_url,
+            "date_posted": date_posted,
+            "ats": "Rippling",
+            "remote": is_remote,
+            "direct_url": apply_url,
+            "source": "direct_ats",
+        })
+
+    return jobs
+
+
 def _probe_company_task(item: dict, lookback_hours: int) -> tuple[str, str, list[dict]]:
     """Helper to probe an individual company across its detected ATS platform."""
     c_name = item["name"]
@@ -604,6 +689,8 @@ def _probe_company_task(item: dict, lookback_hours: int) -> tuple[str, str, list
             found = probe_workday_company(c_name, career_url, max_lookback_hours=lookback_hours)
         elif ats == "SmartRecruiters":
             found = probe_smartrecruiters_company(c_name, slug, max_lookback_hours=lookback_hours)
+        elif ats == "Rippling":
+            found = probe_rippling_company(c_name, slug, max_lookback_hours=lookback_hours)
     except Exception as e:
         pass
     return c_name, ats, found
@@ -612,7 +699,7 @@ def _probe_company_task(item: dict, lookback_hours: int) -> tuple[str, str, list
 def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> list[dict]:
     """
     Scans cataloged companies from companies.json, fetches fresh roles via direct APIs,
-    and merges them into all_jobs.json. Supports Greenhouse, Ashby, Lever, Workday, and SmartRecruiters.
+    and merges them into all_jobs.json. Supports Greenhouse, Ashby, Lever, Workday, SmartRecruiters, and Rippling.
     Uses ThreadPoolExecutor across 15 parallel workers for high throughput.
     If max_companies <= 0, scans all eligible companies in the directory.
     """
@@ -624,7 +711,7 @@ def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> 
         print("[Direct ATS] No companies found in companies.json.")
         return []
 
-    # Select candidate companies that use Greenhouse, Ashby, Lever, Workday, or SmartRecruiters
+    # Select candidate companies that use Greenhouse, Ashby, Lever, Workday, SmartRecruiters, or Rippling
     target_list = []
     for key, c in companies.items():
         c_name = c.get("name", key)
@@ -634,8 +721,14 @@ def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> 
         career_url = (c.get("career_url") or "").strip()
         if not career_url:
             continue
-        if ats in ("Greenhouse", "Ashby", "Lever", "Workday", "SmartRecruiters"):
-            slug = career_url.rstrip("/").split("/")[-1] if ats != "Workday" else ""
+        if ats in ("Greenhouse", "Ashby", "Lever", "Workday", "SmartRecruiters", "Rippling"):
+            if ats == "Workday":
+                slug = ""
+            elif ats == "Rippling":
+                m_rip = re.search(r"ats\.rippling\.com/([^/?#]+)", career_url, re.IGNORECASE)
+                slug = m_rip.group(1) if m_rip else ""
+            else:
+                slug = career_url.rstrip("/").split("/")[-1]
             target_list.append({
                 "name": c_name,
                 "ats": ats,
