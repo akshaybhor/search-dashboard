@@ -188,31 +188,111 @@ def is_recent(job: dict, max_hours: int = 48) -> bool:
     return False
 
 
-def is_eligible_daily_job(title: str, location: str, direct_url: str) -> bool:
-    """Excludes internships, co-ops, German gender-tag titles, and non-US locations/URLs."""
+def is_eligible_daily_job(title: str, location: str, direct_url: str, company: str = "") -> bool:
+    """
+    Filters daily SWE / AI-ML / Backend / Data application queue:
+    - Excludes internships, co-ops, German gender tags, and non-US locations/URLs/foreign-HQ boards.
+    - Excludes over-senior/executive roles (Staff/Principal/Architect/Director/Manager/VP/Lead).
+    - Excludes US-citizenship / security-clearance / municipal traps.
+    - Excludes pure Ops / DevOps / SRE / Cloud Ops / Network / Pre-Sales / Hardware / Build-Systems noise,
+      while keeping 100% of SWE (I/II/Mid/Senior), Backend, Full-Stack, AI/ML, LLM/Agents,
+      Computer Vision, Data Engineer/Platform, C++/Distributed Systems, and Robotics SWE tracks.
+    """
     title_low = (title or "").lower()
     loc_low = (location or "").lower()
     u_low = (direct_url or "").lower()
+    comp_low = (company or "").lower()
+
+    # 1. Internships, co-ops, and German gender-tag titles
     if re.search(r"\bintern\b|\binternship\b|\bco-?op\b|\bco\s+op\b|\(m/w/d\)|\(f/m/d\)|\(w/m/d\)", title_low):
         return False
+
+    # 2. Over-senior / executive titles (keep SWE I / II / Mid / Senior)
+    if re.search(
+        r"\b(staff|principal|architect|distinguished|fellow|director|manager|head of|vp|vice president|chief|lead)\b",
+        title_low,
+    ):
+        return False
+    # Catch Workday URL slugs that reveal hidden Architect / GPU Driver requisitions
+    if any(slug in u_low for slug in ["gpu-driver", "-architect_", "-architect/"]):
+        return False
+
+    # 3. Pure Ops / DevOps / SRE / Pre-Sales / Hardware / Build-Systems / Support / QA noise
+    if re.search(
+        r"\b(devops|devsecops|site reliability|sre|solutions architect|sales engineer|pre-?sales|"
+        r"field engineer|support engineer|technical support|customer engineer|hyperscaler|cloud titans|"
+        r"datacenter network(?:ing)?|data center network(?:ing)?|network engineer|gpu driver|silicon|fpga|asic|"
+        r"firmware|hardware engineer|qa engineer|quality assurance|sdet|test engineer|"
+        r"build platforms?|build systems?)\b",
+        title_low,
+    ):
+        return False
+
+    # Pure Cloud / Infrastructure / Platform roles (keep when clearly AI/ML/Data/LLM/Backend/SWE)
+    if re.search(
+        r"\b(cloud engineer|aws cloud|azure cloud|gcp cloud|infrastructure engineer|platform engineer)\b",
+        title_low,
+    ) and not re.search(
+        r"\b(ai|ml|machine learning|llm|inference|data|backend|full[\s-]?stack|software|distributed|vision|robotics)\b",
+        title_low,
+    ):
+        return False
+
+    # 4. US-citizenship / security-clearance / federal / municipal traps
+    if re.search(
+        r"\b(ts/sci|ts-sci|top secret|secret clearance|security clearance|active clearance|"
+        r"clearance required|polygraph|dod|federal|govcloud|public sector)\b",
+        title_low,
+    ):
+        return False
+    if any(
+        blocked in comp_low or blocked in u_low
+        for blocked in [
+            "metrostar", "morse corp", "morsecorp", "city of new york", "cityofnewyork",
+            "booz allen", "leidos", "peraton", "general dynamics", "raytheon",
+            "lockheed martin", "northrop grumman", "l3harris", "bae systems",
+        ]
+    ):
+        return False
+
+    # 5. Foreign-HQ slip-throughs (boards that omit country in the location field)
+    if any(
+        fq in comp_low or fq in u_low
+        for fq in ["bjakcareer", "/bjak", "bjak."]
+    ):
+        return False
+
+    # 6. Non-US locations and international URLs
     if any(nu in loc_low for nu in [
         "united kingdom", "london", "germany", "berlin", "munich", "india", "bengaluru", "bangalore",
         "pune", "noida", "hyderabad", "chennai", "mumbai", "gurgaon", "gurugram", "delhi",
         "trivandrum", "thiruvananthapuram", "kochi", "coimbatore", "kolkata", "ahmedabad", "canada",
-        "toronto", "vancouver", "montreal", "australia", "sydney", "singapore", "poland", "warsaw",
-        "krakow", "ireland", "dublin", "amsterdam", "netherlands", "france", "paris", "romania", "bucharest",
-        "saudi arabia", "khobar", "riyadh", "jeddah", "uae", "dubai", "abu dhabi", "qatar", "doha",
-        "egypt", "cairo", "mexico", "ciudad de mexico", "ciudad de méxico", "mexico city", "monterrey",
-        "guadalajara", "colombia", "bogota", "bogotá", "argentina", "buenos aires", "chile", "santiago",
-        "peru", "lima", "brazil", "sao paulo", "são paulo", "costa rica"
+        "toronto", "vancouver", "montreal", "australia", "sydney", "melbourne", "singapore", "poland",
+        "warsaw", "krakow", "ireland", "dublin", "amsterdam", "netherlands", "france", "paris",
+        "romania", "bucharest", "saudi arabia", "khobar", "riyadh", "jeddah", "uae", "dubai",
+        "abu dhabi", "qatar", "doha", "egypt", "cairo", "mexico", "ciudad de mexico",
+        "ciudad de méxico", "mexico city", "monterrey", "guadalajara", "colombia", "bogota", "bogotá",
+        "argentina", "buenos aires", "chile", "santiago", "peru", "lima", "brazil", "sao paulo",
+        "são paulo", "costa rica", "malaysia", "kuala lumpur", "selangor", "petaling jaya",
+        "philippines", "manila", "vietnam", "ho chi minh", "hanoi", "indonesia", "jakarta",
+        "thailand", "bangkok", "taiwan", "taipei", "japan", "tokyo", "south korea", "seoul",
+        "china", "beijing", "shanghai", "hong kong", "israel", "tel aviv", "spain", "madrid",
+        "barcelona", "italy", "milan", "rome", "portugal", "lisbon", "sweden", "stockholm",
+        "norway", "oslo", "denmark", "copenhagen", "finland", "helsinki", "switzerland", "zurich",
+        "austria", "vienna", "belgium", "brussels", "czech", "prague", "hungary", "budapest",
+        "greece", "athens", "turkey", "istanbul", "south africa", "cape town", "johannesburg",
+        "new zealand", "auckland", "wellington", "remote - emea", "remote - apac", "remote - latam",
+        "remote (uk)", "remote (eu)", "remote - europe", "remote - canada", "remote - india",
     ]):
         return False
     if re.search(
         r"\b(canada|toronto|vancouver|montreal|london|uk|romania|bucharest|india|noida|bangalore|bengaluru|"
         r"hyderabad|pune|mumbai|delhi|gurgaon|gurugram|chennai|trivandrum|thiruvananthapuram|kochi|coimbatore|"
         r"kolkata|ahmedabad|singapore|poland|warsaw|krakow|germany|berlin|"
-        r"munich|australia|sydney|dublin|ireland|amsterdam|netherlands|paris|france|saudi|khobar|riyadh|jeddah|"
-        r"dubai|qatar|doha|cairo|mexico|monterrey|guadalajara|bogota|santiago|buenos-aires)\b",
+        r"munich|australia|sydney|melbourne|dublin|ireland|amsterdam|netherlands|paris|france|saudi|khobar|riyadh|jeddah|"
+        r"dubai|qatar|doha|cairo|mexico|monterrey|guadalajara|bogota|santiago|buenos-aires|"
+        r"malaysia|kuala-lumpur|philippines|manila|vietnam|jakarta|bangkok|tokyo|seoul|tel-aviv|"
+        r"madrid|barcelona|stockholm|zurich|prague|athens|auckland)\b",
         u_low,
     ) or "/job/in-" in u_low:
         return False
@@ -260,7 +340,12 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48, allowed_ats: set
         if allowed and ats.lower() not in allowed:
             continue
 
-        if not is_eligible_daily_job(job.get("title") or "", job.get("location") or "", direct_url):
+        if not is_eligible_daily_job(
+            job.get("title") or "",
+            job.get("location") or "",
+            direct_url,
+            job.get("company") or "",
+        ):
             continue
 
         if not is_recent(job, max_hours=max_hours):
