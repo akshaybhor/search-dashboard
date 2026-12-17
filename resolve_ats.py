@@ -462,10 +462,57 @@ def check_smartrecruiters_board(slug: str) -> list[dict]:
         return []
 
 
+def check_oracle_hcm_board(career_url: str, job_title: str = "") -> list[dict]:
+    """
+    Queries an Oracle Cloud HCM portal's public REST API (`recruitingCEJobRequisitions`)
+    for active jobs matching `job_title` (or latest 25 if no keyword).
+    """
+    parsed = urllib.parse.urlparse((career_url or "").strip())
+    if "oraclecloud.com" not in parsed.netloc.lower():
+        return []
+    m_site = re.search(r"/hcmUI/CandidateExperience/[^/]+/sites/([^/?#]+)", parsed.path, re.IGNORECASE)
+    if not m_site:
+        return []
+    host = f"{parsed.scheme or 'https'}://{parsed.netloc}"
+    site = m_site.group(1)
+
+    kw_part = ""
+    clean_kw = re.sub(r"[^a-zA-Z0-9\s]+", " ", (job_title or "")).strip()
+    if clean_kw:
+        # Use up to 4 significant words for focused Oracle REST search
+        words = [w for w in clean_kw.split() if len(w) > 1][:4]
+        if words:
+            kw_part = f",keyword=%22{urllib.parse.quote(' '.join(words))}%22"
+
+    url = (
+        f"{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
+        f"?onlyData=true&expand=requisitionList.secondaryLocations"
+        f"&finder=findReqs;siteNumber={urllib.parse.quote(site)}{kw_part},limit=25,sortBy=POSTING_DATES_DESC"
+    )
+    req = urllib.request.Request(url, headers=HEADERS)
+    try:
+        with urllib.request.urlopen(req, timeout=5.0) as res:
+            data = json.loads(res.read().decode("utf-8", errors="replace"))
+        items = data.get("items") or []
+        reqs = items[0].get("requisitionList") or [] if items else []
+        formatted = []
+        for r in reqs:
+            rid = str(r.get("Id") or "").strip()
+            title = (r.get("Title") or "").strip()
+            if rid and title:
+                formatted.append({
+                    "title": title,
+                    "jobUrl": f"{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{rid}",
+                })
+        return formatted
+    except Exception:
+        return []
+
+
 def parse_ats_url(raw_url: str) -> tuple[str, str, str, str]:
     """
     Parses a resolved external apply URL into (direct_url, ats_platform, root_career_url, winning_slug).
-    Supports Greenhouse, Ashby, Lever, Workday, SmartRecruiters, and Rippling.
+    Supports Greenhouse, Ashby, Lever, Workday, SmartRecruiters, Rippling, and OracleHCM.
     """
     if not raw_url:
         return "", "", "", ""
@@ -586,15 +633,33 @@ def unwrap_linkedin_apply_url(linkedin_url: str, timeout: float = 4.0) -> tuple[
                 return "", "", "", ""
 
     # Strip tracking query params for cleaner canonical URL (keep gh_jid/ashby_jid if present)
-    return parse_ats_url(raw_apply)
+    parsed_res = parse_ats_url(raw_apply)
+    if parsed_res[0]:
+        return parsed_res
+
+    # 1-hop redirect follow for branded corporate career links (e.g. careers.company.com -> *.oraclecloud.com / myworkdayjobs.com)
+    if raw_apply.startswith("http") and "linkedin.com" not in raw_apply.lower():
+        try:
+            r3 = urllib.request.Request(
+                raw_apply,
+                headers={"User-Agent": HEADERS["User-Agent"]},
+                method="HEAD",
+            )
+            with urllib.request.urlopen(r3, timeout=min(timeout, 3.5)) as res3:
+                final_u = res3.geturl() or ""
+            if final_u and final_u != raw_apply:
+                return parse_ats_url(final_u)
+        except Exception:
+            pass
+    return "", "", "", ""
 
 
 def resolve_direct_ats(company_name: str, job_title: str, comp_dir: dict = None, job_url: str = "") -> tuple[str, str, str]:
     """
     Attempts to discover direct ATS application link for a company and title.
     Checks:
-      0. Direct LinkedIn applyUrl unwrapping (zero slug guessing when job_url is LinkedIn)
-      1. Known company portal in companies.json (Workday, Greenhouse, Ashby, Lever, SmartRecruiters, Rippling)
+      0. Direct LinkedIn applyUrl unwrapping (with 1-hop vanity redirect follow)
+      1. Known company portal in companies.json (Workday, Greenhouse, Ashby, Lever, SmartRecruiters, Rippling, OracleHCM)
       2. Candidate slug probes across Greenhouse, Ashby, Lever, SmartRecruiters, Rippling
       3. Dynamic Workday tenant auto-prober (/robots.txt + CXS)
     Returns (direct_url, ats_platform, root_career_url).
@@ -668,6 +733,14 @@ def resolve_direct_ats(company_name: str, job_title: str, comp_dir: dict = None,
                 if best and title_similarity(job_title, best.get("title", "")) >= 0.35:
                     return best.get("jobUrl", ""), "Rippling", career_url
             fallback_board = ("Rippling", career_url, comp_key)
+
+        elif ats == "OracleHCM" and career_url:
+            oh_jobs = check_oracle_hcm_board(career_url, job_title)
+            if oh_jobs:
+                best = max(oh_jobs, key=lambda j: title_similarity(job_title, j.get("title", "")), default=None)
+                if best and title_similarity(job_title, best.get("title", "")) >= 0.35:
+                    return best.get("jobUrl", ""), "OracleHCM", career_url
+            fallback_board = ("OracleHCM", career_url, comp_key)
 
     def _maybe_record(root_u: str, ats_name: str, winning_slug: str = ""):
         if root_u and ats_name:
@@ -886,7 +959,7 @@ def enrich_jobs(all_jobs_path: str = None, max_known: int = 150, max_unknown: in
             comp_entry = existing_companies[comp_key]
             ats_plat = comp_entry.get("ats", "")
             portal_url = comp_entry.get("career_url", "")
-            if ats_plat in ("Workday", "Greenhouse", "Lever", "Ashby", "SmartRecruiters") and portal_url:
+            if ats_plat in ("Workday", "Greenhouse", "Lever", "Ashby", "SmartRecruiters", "Rippling", "OracleHCM") and portal_url:
                 # Skip if already probed against this exact portal URL
                 if j.get("ats_probed_portal") == portal_url:
                     continue

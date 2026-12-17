@@ -106,7 +106,15 @@ def extract_career_root_url(url: str, fallback_ats: str = None) -> tuple[str, st
         root = f"https://ats.rippling.com/{slug}/jobs" if slug else f"https://{netloc}"
         return root, "Rippling"
 
-    # 9. Generic / Custom Career Portals (e.g., careers.bloomberg.com, join.jfrog.com)
+    # 9. Oracle Cloud HCM (e.g., https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/344195)
+    #    Preserves exact (host, site) pair — supports regional pods (fa.us2/ocs/em5/ca3/ap1) AND vanity hosts (jpmc.fa.oraclecloud.com).
+    if "oraclecloud.com" in netloc and "/hcmui/candidateexperience/" in path.lower():
+        m_site = re.search(r"/hcmUI/CandidateExperience/[^/]+/sites/([^/?#]+)", path, re.IGNORECASE)
+        site = m_site.group(1) if m_site else "CX"
+        root = f"https://{netloc}/hcmUI/CandidateExperience/en/sites/{site}/jobs"
+        return root, "OracleHCM"
+
+    # 10. Generic / Custom Career Portals (e.g., careers.bloomberg.com, join.jfrog.com)
     ats_detected = fallback_ats or "Direct"
     if "careers." in netloc or "jobs." in netloc or "join." in netloc:
         # Return base scheme + netloc (e.g. https://careers.bloomberg.com)
@@ -210,9 +218,10 @@ def record_company(
         existing["total_jobs_seen"] = existing.get("total_jobs_seen", 1) + 1
         existing["last_seen"] = max(existing.get("last_seen", now_date), now_date)
         # Upgrade URL if force_override is requested, or if existing was just generic domain root and new is a specific ATS
+        specific_ats = ("Workday", "Greenhouse", "Lever", "Ashby", "iCIMS", "Rippling", "OracleHCM")
         if force_override or (
-            detected_ats in ("Workday", "Greenhouse", "Lever", "Ashby", "iCIMS")
-            and existing.get("ats") not in ("Workday", "Greenhouse", "Lever", "Ashby", "iCIMS")
+            detected_ats in specific_ats
+            and existing.get("ats") not in specific_ats
         ):
             existing["career_url"] = root_url
             existing["ats"] = detected_ats
