@@ -1,1324 +1,992 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-17 13:54 UTC*
+*Last updated: 2026-12-17 17:04 UTC*
 
-**330 new role(s)** since last run · 335 total in last 5h
+**247 new role(s)** since last run · 361 total in last 5h
 
-### [Software Development Engineer in Test (SDET)](https://www.linkedin.com/jobs/view/4331937103/) — Medpace
+### [CTIO-AI Engineer-Sr Associate](https://www.linkedin.com/jobs/view/4470212388/) — PwC
 - 📍 **Location:** Cincinnati, OH
 - 🕒 **Posted:** 2026-12-17
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503490430/) — Deloitte
+### [Snowflake Administrator/Platform Engineer](https://www.linkedin.com/jobs/view/4501038427/) — OpTech
 - 📍 **Location:** Cincinnati, OH
 - 🕒 **Posted:** 2026-12-17
 
-### [Data Engineer Intern - Spring 2027](https://www.linkedin.com/jobs/view/4451463450/) — Medpace
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476485286/) — EY
 - 📍 **Location:** Cincinnati, OH
 - 🕒 **Posted:** 2026-12-17
 
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495270378/) — Deloitte
+### [Senior Manager Data Engineering and MLOps](https://www.linkedin.com/jobs/view/4479231013/) — Valvoline Global Operations
 - 📍 **Location:** Cincinnati, OH
 - 🕒 **Posted:** 2026-12-17
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4501674556/) — Virtusa
+### [Data Engineer (W2 Contract only/ No 3rd Parties)](https://www.linkedin.com/jobs/view/4500150746/) — CBTS
+- 📍 **Location:** Cincinnati, OH
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Data Engineer - TP4](https://www.linkedin.com/jobs/view/4503711358/) — EPITEC
+- 📍 **Location:** Cincinnati, OH
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476471901/) — EY
 - 📍 **Location:** Hartford, CT
 - 🕒 **Posted:** 2026-12-17
 
-### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4479248022/) — Bio-Techne
-- 📍 **Location:** Wallingford, CT
+### [Software Engineer III](https://www.linkedin.com/jobs/view/4451528889/) — Flexjet
+- 📍 **Location:** Cleveland, OH
 - 🕒 **Posted:** 2026-12-17
 
-### [Embedded Software Development Engineer (Senior Level)](https://www.linkedin.com/jobs/view/4503465240/) — CS GROUP - USA
-- 📍 **Location:** East Hartford, CT
-- 🕒 **Posted:** 2026-12-17
-
-### [Business Operations Software Engineer 2027 Co-op](https://www.linkedin.com/jobs/view/4486312821/) — Sunlife
-- 📍 **Location:** Greater Hartford
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503493370/) — Deloitte
-- 📍 **Location:** Hartford, CT
-- 🕒 **Posted:** 2026-12-17
-
-### [System and Software Engineer (MBSE / SysML) – Aerospace](https://www.linkedin.com/jobs/view/4503462313/) — CS GROUP - USA
-- 📍 **Location:** East Hartford, CT
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4501681211/) — Virtusa
-- 📍 **Location:** Hartford, CT
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4501673591/) — Virtusa
-- 📍 **Location:** Hartford, CT
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer II - Java, Officer](https://www.linkedin.com/jobs/view/4498210785/) — State Street
-- 📍 **Location:** Burlington, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Core Infrastructure (C++)](https://www.linkedin.com/jobs/view/4468179285/) — Oracle
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer - Normalization Platform](https://www.linkedin.com/jobs/view/4476628593/) — Truveta
-- 📍 **Location:** Greater Seattle Area
-- 🕒 **Posted:** 2026-12-17
-
-### [(USA) Senior, Software Engineer](https://www.linkedin.com/jobs/view/4476641978/) — Walmart Data Ventures
-- 📍 **Location:** Bentonville, AR
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Core Infrastructure](https://www.linkedin.com/jobs/view/4485584658/) — Oracle
-- 📍 **Location:** Nashville, TN
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer: Backend](https://www.linkedin.com/jobs/view/4470236507/) — Rogo
+### [Senior Backend Engineer](https://www.linkedin.com/jobs/view/4366340432/) — Uniswap
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-17
 
-### [Software Development Engineer II](https://www.linkedin.com/jobs/view/4493462807/) — CarGurus
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4503459830/) — Foundation Health
-- 📍 **Location:** Orlando, FL
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4502373927/) — Jack
+### [Senior Backend Engineer](https://www.linkedin.com/jobs/view/4358550738/) — Nash
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-17
 
-### [Systems Engineer III](https://www.linkedin.com/jobs/view/4478135874/) — AERMOR
-- 📍 **Location:** Virginia Beach, VA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Systems Engineer](https://www.linkedin.com/jobs/view/4478561729/) — TTM Technologies
-- 📍 **Location:** Farmingdale, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [IT AWS Cloud Systems Engineer](https://www.linkedin.com/jobs/view/4453460106/) — PSA BDP
-- 📍 **Location:** Houston, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer - Infrastructure](https://www.linkedin.com/jobs/view/4495258120/) — U.S. Bank
-- 📍 **Location:** St Paul, MN
-- 🕒 **Posted:** 2026-12-17
-
-### [AWS Cloud Infrastructure Engineer](https://www.linkedin.com/jobs/view/4479080390/) — ECS
-- 📍 **Location:** Fairfax, VA
-- 🕒 **Posted:** 2026-12-17
-
-### [Infrastructure Engineer, Cloud (Platform)](https://www.linkedin.com/jobs/view/4487710661/) — Northwood
-- 📍 **Location:** Torrance, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Core Infrastructure Engineer](https://www.linkedin.com/jobs/view/4476406994/) — Oracle
-- 📍 **Location:** Nashville, TN
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Platform Engineer – AV Cloud Engineering](https://www.linkedin.com/jobs/view/4384379649/) — General Motors
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Enterprise Platform](https://www.linkedin.com/jobs/view/4494995613/) — Discord
+### [Software Engineer](https://www.linkedin.com/jobs/view/4502426279/) — Jack
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-17
 
-### [Senior Platform Engineer – AV Cloud Engineering](https://www.linkedin.com/jobs/view/4384380620/) — General Motors
-- 📍 **Location:** Sunnyvale, CA
+### [Sr. Backend Developer, AWS](https://www.linkedin.com/jobs/view/4469926431/) — Tactacam
+- 📍 **Location:** Billings, MT
 - 🕒 **Posted:** 2026-12-17
 
-### [Senior Software Development Engineer (US Federal)](https://www.linkedin.com/jobs/view/4458075233/) — Workday
-- 📍 **Location:** Reston, VA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer: Platform](https://www.linkedin.com/jobs/view/4470243368/) — Rogo
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Core Infrastructure Engineer](https://www.linkedin.com/jobs/view/4485583677/) — Oracle
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Databricks Engineer - Data Engineer III](https://www.linkedin.com/jobs/view/4487719599/) — Deloitte
-- 📍 **Location:** Washington, DC
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495265432/) — Deloitte
-- 📍 **Location:** Miami, FL
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Engineer - Remote](https://www.linkedin.com/jobs/view/4503465981/) — Optum
-- 📍 **Location:** Eden Prairie, MN
-- 🕒 **Posted:** 2026-12-17
-
-### [ETL Data Engineer - Multiple Levels (Cleared)](https://www.linkedin.com/jobs/view/4416959866/) — Noblis
-- 📍 **Location:** Chantilly, VA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503464420/) — First Tech Federal Credit Union
-- 📍 **Location:** Hillsboro, OR
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503482758/) — Deloitte
-- 📍 **Location:** Salt Lake City Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503494320/) — Deloitte
-- 📍 **Location:** Boise, ID
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Data Engineer](https://www.linkedin.com/jobs/view/4501640991/) — National Grid
-- 📍 **Location:** Syracuse, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4501681762/) — Netrolynx AI
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Machine Learning](https://www.linkedin.com/jobs/view/4476475593/) — DoorDash
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Machine Learning Engineer](https://www.linkedin.com/jobs/view/4456784011/) — 6sense
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Machine Learning](https://www.linkedin.com/jobs/view/4476472788/) — DoorDash
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4411546281/) — Q2
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Machine Learning Engineer Graduate (E-Commerce) - 2027 Start](https://www.linkedin.com/jobs/view/4449534864/) — TikTok USDS Joint Venture
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, ML Infrastructure (MDX)](https://www.linkedin.com/jobs/view/4477016810/) — DoorDash
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, ML Infrastructure (MDX)](https://www.linkedin.com/jobs/view/4477020570/) — DoorDash
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Engineer](https://www.linkedin.com/jobs/view/4494942370/) — Manulife
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Engineer II](https://www.linkedin.com/jobs/view/4468766625/) — Kansas City National Security Campus
-- 📍 **Location:** Kansas City, MO
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Machine Learning Engineer](https://www.linkedin.com/jobs/view/4494927441/) — Axial Search
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-17
-
-### [Camera Vision Software Engineer](https://www.linkedin.com/jobs/view/4476466874/) — Brooks Automation
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Machine Learning / Computer Vision Engineer](https://www.linkedin.com/jobs/view/4434690210/) — Eka Robotics
-- 📍 **Location:** Cambridge, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Machine Learning / Computer Vision Engineer](https://www.linkedin.com/jobs/view/4464545142/) — Eka Robotics
-- 📍 **Location:** Greater Boston
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Machine Learning Engineer, Perception](https://www.linkedin.com/jobs/view/4477019701/) — PlusAI
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Software Engineer](https://www.linkedin.com/jobs/view/4461286424/) — General Motors
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Infrastructure, Core](https://www.linkedin.com/jobs/view/4469440620/) — Google
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Infrastructure, Core](https://www.linkedin.com/jobs/view/4451143242/) — Google
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Backend Engineer, IAM](https://www.linkedin.com/jobs/view/4442743276/) — Reddit, Inc.
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Web, Government Products](https://www.linkedin.com/jobs/view/4493451900/) — Robinhood
-- 📍 **Location:** Menlo Park, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Backend Engineer ((Python / Go)](https://www.linkedin.com/jobs/view/4424253078/) — RAPIDFORT
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Systems Engineer, Energy Storage](https://www.linkedin.com/jobs/view/4479260452/) — Redwood Materials
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Robotics Systems Engineer](https://www.linkedin.com/jobs/view/4486550490/) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Infrastructure Systems Engineer](https://www.linkedin.com/jobs/view/4415022230/) — Together AI
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer (C++, OOD/OOP, Linux)](https://www.linkedin.com/jobs/view/4411540228/) — KLA
-- 📍 **Location:** Milpitas, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr.Flight Software Engineer](https://www.linkedin.com/jobs/view/4487560543/) — Intuitive Machines
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4501670987/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, C++ (Onboard Platform)](https://www.linkedin.com/jobs/view/4486525706/) — Applied Intuition
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Embedded Software Engineer](https://www.linkedin.com/jobs/view/4411538284/) — KLA
-- 📍 **Location:** Milpitas, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Systems and Infrastructure](https://www.linkedin.com/jobs/view/4493801817/) — Meta
-- 📍 **Location:** Menlo Park, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Simulation Engine](https://www.linkedin.com/jobs/view/4414932882/) — General Motors
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Core Infrastructure Engineer](https://www.linkedin.com/jobs/view/4485595191/) — Oracle
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Spark Platform](https://www.linkedin.com/jobs/view/4476498687/) — DoorDash
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Developer Experience Engineer-AI Infrastructure Operations](https://www.linkedin.com/jobs/view/4487050423/) — Nscale
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer - Cloud Platform](https://www.linkedin.com/jobs/view/4495268136/) — Guidewire Software
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [P2 SRE and Platform Engineer - Sana Search (US Federal)](https://www.linkedin.com/jobs/view/4485580660/) — Workday
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Infrastructure Engineer, Agentic DevSecOps](https://www.linkedin.com/jobs/view/4476607191/) — Distyl
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495255818/) — Deloitte
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495265435/) — Deloitte
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Data Engineering](https://www.linkedin.com/jobs/view/4476499700/) — DoorDash
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Data Engineering](https://www.linkedin.com/jobs/view/4476617082/) — DoorDash
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4495001269/) — Discord
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer, Product Analytics](https://www.linkedin.com/jobs/view/4120824557/) — Meta
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4388139561/) — Baseten
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Development Engineer](https://www.linkedin.com/jobs/view/4493203711/) — Zscaler
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503497047/) — Deloitte
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503489435/) — Deloitte
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Engineer (New Grad, 2027)](https://www.linkedin.com/jobs/view/4495256726/) — Scout AI
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Applied AI Engineer](https://www.linkedin.com/jobs/view/4478840625/) — Abby Care
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Applied AI Engineer](https://www.linkedin.com/jobs/view/4478848216/) — Abby Care
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Builder - Senior Software Engineer, AI](https://www.linkedin.com/jobs/view/4450568423/) — Reevo
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Machine Learning](https://www.linkedin.com/jobs/view/4476472789/) — DoorDash
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4502416459/) — Digital Waffle
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer III, AI/ML GenAI](https://www.linkedin.com/jobs/view/4502370391/) — Google
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Machine Learning Engineer - Gen SWE](https://www.linkedin.com/jobs/view/4478111673/) — Waymo
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, AI/ML, Google Cloud](https://www.linkedin.com/jobs/view/4477587740/) — Google
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Development Engineer - Document Intelligence](https://www.linkedin.com/jobs/view/4484694280/) — Workday
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior AI-Centric Release & Automation Software Engineer](https://www.linkedin.com/jobs/view/4461297235/) — General Motors
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Machine Learning Engineer - Mapping](https://www.linkedin.com/jobs/view/4468197917/) — General Motors
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Machine Learning Engineer - Mapping](https://www.linkedin.com/jobs/view/4468502447/) — General Motors
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Backend Engineering](https://www.linkedin.com/jobs/view/4043199101/) — Maven Clinic
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer III - AI Native Development](https://www.linkedin.com/jobs/view/4470916143/) — JPMorganChase
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Web, Government Products](https://www.linkedin.com/jobs/view/4493451899/) — Robinhood
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer (Senior)](https://www.linkedin.com/jobs/view/4365532856/) — Candid Health
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer - Crypto](https://www.linkedin.com/jobs/view/4494636795/) — Alpaca
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Developer - Python, AWS & AI Platform](https://www.linkedin.com/jobs/view/4468544966/) — JPMorganChase
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer: Financial Data](https://www.linkedin.com/jobs/view/4470226867/) — Rogo
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Systems Engineer II](https://www.linkedin.com/jobs/view/4478563679/) — TTM Technologies
-- 📍 **Location:** Farmingdale, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Trading Systems Engineer](https://www.linkedin.com/jobs/view/4404784661/) — Hudson River Trading
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Linux Systems Engineer (Patching & Vulnerability Management) , AVP](https://www.linkedin.com/jobs/view/4500080822/) — State Street
-- 📍 **Location:** Secaucus, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Systems Engineer, IT Infrastructure](https://www.linkedin.com/jobs/view/4451899982/) — Cross River
-- 📍 **Location:** Fort Lee, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Platform Engineer - AI Guardrails (OpenShift)](https://www.linkedin.com/jobs/view/4487573321/) — Bank of America
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Systems Engineer II - Salesforce (multiple positions avail.)](https://www.linkedin.com/jobs/view/4434409995/) — Columbia Bank Northeast
-- 📍 **Location:** Fair Lawn, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Systems and Infrastructure](https://www.linkedin.com/jobs/view/4493809535/) — Meta
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Platform Engineer - AI Observability & Governance (OpenShift)](https://www.linkedin.com/jobs/view/4487570423/) — Bank of America
-- 📍 **Location:** Pennington, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer - C++](https://www.linkedin.com/jobs/view/4477005165/) — Optiver
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Ads Capacity Management (Technical Leadership)](https://www.linkedin.com/jobs/view/4501685171/) — Meta
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Lead Software Engineer Cloud Platforms](https://www.linkedin.com/jobs/view/4487297662/) — JPMorganChase
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer, Cloud Platforms](https://www.linkedin.com/jobs/view/4479249769/) — JPMorganChase
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Network/Cloud Infrastructure Security Engineer](https://www.linkedin.com/jobs/view/4494650653/) — CFGI
-- 📍 **Location:** Stamford, CT
-- 🕒 **Posted:** 2026-12-17
-
-### [Infrastructure Engineer, Agentic DevSecOps](https://www.linkedin.com/jobs/view/4476606224/) — Distyl
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [DevOps Officer, Technology / Engineering](https://www.linkedin.com/jobs/view/4503479605/) — State Street
-- 📍 **Location:** Princeton, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Spark Platform](https://www.linkedin.com/jobs/view/4476613170/) — DoorDash
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer-Go / Kubernetes / AWS](https://www.linkedin.com/jobs/view/4470462292/) — JPMorganChase
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Developer Experience Engineer-AI Infrastructure Operations](https://www.linkedin.com/jobs/view/4487052860/) — Nscale
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [AI and DevOps Engineer – Human Capital](https://www.linkedin.com/jobs/view/4487252632/) — The D. E. Shaw Group
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Backend Engineer, AutoScaling & Balancing, NG-SIEM (Hybrid)](https://www.linkedin.com/jobs/view/4484679081/) — CrowdStrike
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495267398/) — Deloitte
-- 📍 **Location:** Stamford, CT
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495253892/) — Deloitte
-- 📍 **Location:** Morristown, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Engineer - AI Strategy](https://www.linkedin.com/jobs/view/4501699203/) — TBG | The Bachrach Group
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Data Platform](https://www.linkedin.com/jobs/view/4476601681/) — DoorDash
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)](https://www.linkedin.com/jobs/view/4493441093/) — Cloudflare
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503484593/) — Deloitte
-- 📍 **Location:** Stamford, CT
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503477865/) — Deloitte
-- 📍 **Location:** Morristown, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [New Grad AI Engineer](https://www.linkedin.com/jobs/view/4461293821/) — Nuvo
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Machine Learning Engineer II](https://www.linkedin.com/jobs/view/4451959652/) — Kensho Technologies
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [SAP AI Engineer III](https://www.linkedin.com/jobs/view/4487706963/) — Deloitte
-- 📍 **Location:** Morristown, NJ
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer & Scientist / Researcher, Spread Products AI/ML & Quantitative Pricing](https://www.linkedin.com/jobs/view/4503470675/) — Wells Fargo
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior ML Infrastructure Engineer](https://www.linkedin.com/jobs/view/4494674158/) — Tennr
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, AI](https://www.linkedin.com/jobs/view/4503493266/) — RapidSOS
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Production Systems Engineer, AI Systems](https://www.linkedin.com/jobs/view/2148455052/) — Meta
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Trading Systems Engineer](https://www.linkedin.com/jobs/view/4404774726/) — Hudson River Trading
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Systems and Infrastructure](https://www.linkedin.com/jobs/view/4493807671/) — Meta
-- 📍 **Location:** Bellevue, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Infrastructure Engineer (OpenStack Ironic Specialist)](https://www.linkedin.com/jobs/view/4494686134/) — Nscale
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Software Engineer  - Core Platform (Hybrid)](https://www.linkedin.com/jobs/view/4451030938/) — CrowdStrike
-- 📍 **Location:** Redmond, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Infrastructure, Google Cloud Platforms](https://www.linkedin.com/jobs/view/4460952906/) — Google
-- 📍 **Location:** Kirkland, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Software Engineer - Sensor, macOS (Remote)](https://www.linkedin.com/jobs/view/4484658967/) — CrowdStrike
-- 📍 **Location:** Redmond, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Systems and Infrastructure](https://www.linkedin.com/jobs/view/4493814353/) — Meta
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Systems and Infrastructure](https://www.linkedin.com/jobs/view/4493814355/) — Meta
-- 📍 **Location:** Redmond, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Distributed Databases](https://www.linkedin.com/jobs/view/4476499541/) — Cloudflare
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Software Engineer II - Sensor, Linux Guardian (Hybrid)](https://www.linkedin.com/jobs/view/4484662941/) — CrowdStrike
-- 📍 **Location:** Redmond, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Spark Platform](https://www.linkedin.com/jobs/view/4476613171/) — DoorDash
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Developer Experience Engineer-AI Infrastructure Operations](https://www.linkedin.com/jobs/view/4487041743/) — Nscale
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, ML Infrastructure (MDX)](https://www.linkedin.com/jobs/view/4477016809/) — DoorDash
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495256754/) — Deloitte
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503484608/) — Deloitte
-- 📍 **Location:** Bellevue, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Data Engineering](https://www.linkedin.com/jobs/view/4476616108/) — DoorDash
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer, Product Analytics](https://www.linkedin.com/jobs/view/4120822741/) — Meta
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Data Platform](https://www.linkedin.com/jobs/view/4476601679/) — DoorDash
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4493434589/) — UST
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Software Engineer, Video Intelligence](https://www.linkedin.com/jobs/view/4422206882/) — NRG Energy
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Software Engineer II - Sensor, Linux Guardian (Hybrid)](https://www.linkedin.com/jobs/view/4484677156/) — CrowdStrike
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Software Engineer - Sensor, macOS (Remote)](https://www.linkedin.com/jobs/view/4484674272/) — CrowdStrike
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Distributed Databases](https://www.linkedin.com/jobs/view/4476602485/) — Cloudflare
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Security Software Engineer - Security Operations](https://www.linkedin.com/jobs/view/4395715591/) — General Motors
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer , Core Infrastructure - AI](https://www.linkedin.com/jobs/view/4476408869/) — Oracle
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer (Storage)](https://www.linkedin.com/jobs/view/4501681746/) — Mirantis
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4493447473/) — webAI
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Systems Engineer, DNS](https://www.linkedin.com/jobs/view/4476606266/) — Cloudflare
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Production Systems Engineer, AI Systems](https://www.linkedin.com/jobs/view/4469306084/) — Meta
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Production Systems Engineer, Fleet AI Systems](https://www.linkedin.com/jobs/view/4476644667/) — Meta
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Core Infrastructure Engineer](https://www.linkedin.com/jobs/view/4485055629/) — Oracle
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Systems Engineer - Developer Tooling](https://www.linkedin.com/jobs/view/4476050185/) — Cloudflare
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Infrastructure and Platform Engineer - Sr](https://www.linkedin.com/jobs/view/4494935273/) — Qualcomm
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [name: 5G-Advanced Wireless Software Engineer (Forward Deployment Engineer Team)](https://www.linkedin.com/jobs/view/4501671730/) — SS Software Solutions, LLC
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Embedded Systems Engineer](https://www.linkedin.com/jobs/view/4493439841/) — webAI
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Core Infrastructure Engineer](https://www.linkedin.com/jobs/view/4476499319/) — Oracle
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer - Platform](https://www.linkedin.com/jobs/view/4434050007/) — General Motors
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, AI & Infrastructure Planning](https://www.linkedin.com/jobs/view/4485582414/) — Cloudflare
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495253894/) — Deloitte
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Engineer – Sustaining Engineering Group (SEG)](https://www.linkedin.com/jobs/view/4495222162/) — TrendAI
-- 📍 **Location:** Austin, Texas Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior AI Engineer I](https://www.linkedin.com/jobs/view/4495215425/) — RWE
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior GenAI Application Engineer](https://www.linkedin.com/jobs/view/4501683736/) — Roboyo
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Machine Learning Engineer - Mapping](https://www.linkedin.com/jobs/view/4468509325/) — General Motors
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Engineer, Customer Success](https://www.linkedin.com/jobs/view/4487274710/) — Samsara
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer (AI/ML) Intern](https://www.linkedin.com/jobs/view/4484613453/) — KLA
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Machine Learning Engineer Intern](https://www.linkedin.com/jobs/view/4494971346/) — Neuralink
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer III, Infrastructure, Google Cloud Platforms](https://www.linkedin.com/jobs/view/4495015311/) — Google
-- 📍 **Location:** Cambridge, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Graphics Software Engineer, Senior](https://www.linkedin.com/jobs/view/4478100815/) — Qualcomm
-- 📍 **Location:** Boxborough, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4494975496/) — CivilGrid
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4494972622/) — CivilGrid
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Onboarding](https://www.linkedin.com/jobs/view/4487091316/) — Toast
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Power Systems Engineer](https://www.linkedin.com/jobs/view/4468589023/) — Blue Water Autonomy Inc.
-- 📍 **Location:** Lexington, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Systems Engineer 3](https://www.linkedin.com/jobs/view/4487017625/) — Onto Innovation
-- 📍 **Location:** Wilmington, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Robotics Software Engineer](https://www.linkedin.com/jobs/view/4434689286/) — Eka Robotics
-- 📍 **Location:** Cambridge, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Computational Scientist / Software Engineer - Feature Scale Process Simulation](https://www.linkedin.com/jobs/view/4469062570/) — Lam Research
-- 📍 **Location:** Waltham, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4495211643/) — STR
-- 📍 **Location:** Greater Boston
-- 🕒 **Posted:** 2026-12-17
-
-### [Network/Cloud Infrastructure Security Engineer](https://www.linkedin.com/jobs/view/4494644777/) — CFGI
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4485510125/) — Suffolk Construction
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior DevSecOps Engineer](https://www.linkedin.com/jobs/view/4483761215/) — STR
-- 📍 **Location:** Woburn, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495261565/) — Deloitte
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503490418/) — Deloitte
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503467316/) — First Tech Federal Credit Union
-- 📍 **Location:** Marlborough, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Engineer, Marketplace - Onsite in Framingham, MA](https://www.linkedin.com/jobs/view/4494687440/) — Staples
-- 📍 **Location:** Framingham, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4477922415/) — Xometry
-- 📍 **Location:** Waltham, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Engineer - AIT](https://www.linkedin.com/jobs/view/4503484226/) — Boston Children's Hospital
-- 📍 **Location:** Westwood, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503458551/) — First Tech Federal Credit Union
-- 📍 **Location:** Chelmsford, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, AI](https://www.linkedin.com/jobs/view/4503496045/) — RapidSOS
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Applied AI](https://www.linkedin.com/jobs/view/4494954909/) — Klaviyo
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, AI Systems](https://www.linkedin.com/jobs/view/4503458712/) — Aptima
-- 📍 **Location:** Woburn, MA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer - Product](https://www.linkedin.com/jobs/view/4392161396/) — Atticus
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Interoperability](https://www.linkedin.com/jobs/view/4366235583/) — Axle Health
-- 📍 **Location:** Santa Monica, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer (Embedded)](https://www.linkedin.com/jobs/view/4415108720/) — Freeform
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer - Web](https://www.linkedin.com/jobs/view/4405419179/) — Paramount+
-- 📍 **Location:** Burbank, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Power Electronics Software Engineer](https://www.linkedin.com/jobs/view/4469063898/) — Rivian
-- 📍 **Location:** Torrance, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Engineer, Customer Success](https://www.linkedin.com/jobs/view/4487279515/) — Samsara
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Spacecraft Systems Engineer - Fault Management – $25K Sign On Bonus](https://www.linkedin.com/jobs/view/4494690380/) — CesiumAstro
-- 📍 **Location:** El Segundo, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Spacecraft Systems Engineer – Flight Software - $25K Sign On Bonus](https://www.linkedin.com/jobs/view/4494691329/) — CesiumAstro
-- 📍 **Location:** El Segundo, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Platform Engineer](https://www.linkedin.com/jobs/view/4480702637/) — Arrowhead Pharmaceuticals
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [DevOps / Automation Engineer](https://www.linkedin.com/jobs/view/4494970336/) — ACCO Engineered Systems
-- 📍 **Location:** Pasadena, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Manager, Software Engineering, Platform Engineering](https://www.linkedin.com/jobs/view/4493495162/) — Circle
-- 📍 **Location:** Los Angeles Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4502355452/) — KniTT
-- 📍 **Location:** Culver City, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4502352795/) — KniTT
-- 📍 **Location:** Culver City, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Platform Engineer](https://www.linkedin.com/jobs/view/4494699992/) — Artefact
-- 📍 **Location:** Casablanca Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer (Azure | Databricks)](https://www.linkedin.com/jobs/view/4501687053/) — Planck Technologies
-- 📍 **Location:** Lisbon Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Databricks Engineer - Data Engineer III](https://www.linkedin.com/jobs/view/4487714768/) — Deloitte
-- 📍 **Location:** Baltimore, MD
-- 🕒 **Posted:** 2026-12-17
-
-### [Omnichannel Data Engineer](https://www.linkedin.com/jobs/view/4494617876/) — Viatris
-- 📍 **Location:** Greater Funchal Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Omnichannel Data Engineer](https://www.linkedin.com/jobs/view/4494626529/) — Viatris
-- 📍 **Location:** Kalisz Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [[Hà Nội] Tuyển AI / Machine Learning Engineer | Level Middle up | Thưởng năm tới 4 tháng lương | Định hướng Leader](https://www.linkedin.com/jobs/view/4502364227/) — Hyperlogy Corporation
-- 📍 **Location:** Hanoi Capital Region
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Investigations & Cases](https://www.linkedin.com/jobs/view/4503478583/) — Todyl
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, AI](https://www.linkedin.com/jobs/view/4503495054/) — RapidSOS
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Development Engineer, FlyDelta Mobile](https://www.linkedin.com/jobs/view/4494971035/) — Delta Air Lines
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer II](https://www.linkedin.com/jobs/view/4458543764/) — Waystar
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Software Developer](https://www.linkedin.com/jobs/view/4476065887/) — McGuireWoods LLP
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4462070878/) — OneTrust
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Open Software Systems Engineer](https://www.linkedin.com/jobs/view/4473267952/) — STR
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Site Reliability Engineer](https://www.linkedin.com/jobs/view/4469986745/) — Camunda
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Infrastructure Engineer – Solr - Local Candidates Only](https://www.linkedin.com/jobs/view/4501684304/) — Shiro Technologies LLC
-- 📍 **Location:** Alpharetta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Azure AI Platform Engineer](https://www.linkedin.com/jobs/view/4486063451/) — Velosio
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Network/Cloud Infrastructure Security Engineer](https://www.linkedin.com/jobs/view/4494652567/) — CFGI
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Tableau Platform Engineer](https://www.linkedin.com/jobs/view/4480522392/) — Resmed
-- 📍 **Location:** Peachtree Corners, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Cloud Engineer](https://www.linkedin.com/jobs/view/4478145798/) — Mohawk Industries
-- 📍 **Location:** Kennesaw, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Ops / DevOps Engineer](https://www.linkedin.com/jobs/view/4503706119/) — NTT DATA North America
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Manager, Software Engineering, Platform Engineering](https://www.linkedin.com/jobs/view/4493483646/) — Circle
-- 📍 **Location:** Atlanta Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495252918/) — Deloitte
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503488531/) — Deloitte
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer - Local Candidates Only](https://www.linkedin.com/jobs/view/4501671760/) — Shiro Technologies LLC
-- 📍 **Location:** Alpharetta, GA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Search Security Engineering](https://www.linkedin.com/jobs/view/4486375176/) — Google
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer - e-commerce Search Platform](https://www.linkedin.com/jobs/view/4493472141/) — lululemon
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Backend Software Engineer, Applied AI](https://www.linkedin.com/jobs/view/4493816356/) — Meta
-- 📍 **Location:** Bellevue, WA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4496228594/) — KPA
-- 📍 **Location:** Westminster, CO
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Investigations & Cases](https://www.linkedin.com/jobs/view/4503475780/) — Todyl
-- 📍 **Location:** Denver, CO
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Software Developer - JAVA](https://www.linkedin.com/jobs/view/4337384610/) — SitusAMC
-- 📍 **Location:** Denver, CO
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Fullstack Software Engineer - Ecommerce](https://www.linkedin.com/jobs/view/4465150270/) — EchoStar Corporation
-- 📍 **Location:** Denver, CO
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Embedded Software Engineer](https://www.linkedin.com/jobs/view/4461056552/) — CesiumAstro
-- 📍 **Location:** Denver Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4484647943/) — Empower
-- 📍 **Location:** Greenwood Village, CO
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Systems Engineer](https://www.linkedin.com/jobs/view/4461016835/) — CesiumAstro
-- 📍 **Location:** Denver Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Communication Systems Engineer](https://www.linkedin.com/jobs/view/4461035653/) — CesiumAstro
-- 📍 **Location:** Denver Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Trading Systems Engineer](https://www.linkedin.com/jobs/view/4404792391/) — Hudson River Trading
-- 📍 **Location:** Boulder, CO
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead DevOps Engineer](https://www.linkedin.com/jobs/view/4441677021/) — STR
-- 📍 **Location:** Denver, CO
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495268376/) — Deloitte
-- 📍 **Location:** Denver, CO
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Manager, Automation Platform Engineering](https://www.linkedin.com/jobs/view/4468036027/) — EchoStar Corporation
-- 📍 **Location:** Littleton, CO
-- 🕒 **Posted:** 2026-12-17
-
-### [Java Full Stack Developer-Software Engineer II](https://www.linkedin.com/jobs/view/4470203844/) — Deloitte
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer III - Agentic Data Quality Platform](https://www.linkedin.com/jobs/view/4494611688/) — JPMorganChase
-- 📍 **Location:** Plano, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr. Software Engineer](https://www.linkedin.com/jobs/view/4502379128/) — Care.com
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Lead Software Engineer- Java Back End, AWS](https://www.linkedin.com/jobs/view/4468504126/) — JPMorganChase
-- 📍 **Location:** Plano, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4501673600/) — Virtusa
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4468138585/) — Kobie
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Platform Engineer - AI Observability & Governance (OpenShift)](https://www.linkedin.com/jobs/view/4487565617/) — Bank of America
-- 📍 **Location:** Plano, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Client Platform Engineer - Hybrid](https://www.linkedin.com/jobs/view/4487298617/) — Caris Life Sciences
-- 📍 **Location:** Irving, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Platform Engineer - AWS MWAA](https://www.linkedin.com/jobs/view/4483696750/) — Toyota North America
-- 📍 **Location:** Plano, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [(USA) Senior, Software Engineer](https://www.linkedin.com/jobs/view/4476631167/) — VIZIO
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495257806/) — Deloitte
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503486520/) — Deloitte
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4501679483/) — SwankTek Inc.
-- 📍 **Location:** Irving, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Engineer](https://www.linkedin.com/jobs/view/4469990432/) — Brunswick Group
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Engineering Support Engineer - Databricks & PySpark](https://www.linkedin.com/jobs/view/4487073502/) — NTT DATA North America
-- 📍 **Location:** Addison, TX
-- 🕒 **Posted:** 2026-12-17
-
-### [Graphics Software Engineer, Senior](https://www.linkedin.com/jobs/view/4478109415/) — Qualcomm
+### [Systems Engineer I](https://www.linkedin.com/jobs/view/4494979923/) — Innoflight
 - 📍 **Location:** San Diego, CA
 - 🕒 **Posted:** 2026-12-17
 
-### [Senior Engineer, AI Engineering (R5450)](https://www.linkedin.com/jobs/view/4495206948/) — Shield
-- 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer II](https://www.linkedin.com/jobs/view/4469049991/) — FairSquare
-- 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [IT Software Developer, Senior](https://www.linkedin.com/jobs/view/4478108449/) — Qualcomm
-- 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4391932771/) — STR
-- 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Platform Engineer](https://www.linkedin.com/jobs/view/4480704545/) — Arrowhead Pharmaceuticals
-- 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495264452/) — Deloitte
-- 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer 3](https://www.linkedin.com/jobs/view/4494691014/) — Onto Innovation
-- 📍 **Location:** Hillsboro, OR
-- 🕒 **Posted:** 2026-12-17
-
-### [Systems Engineer](https://www.linkedin.com/jobs/view/4411538295/) — KLA
-- 📍 **Location:** Hillsboro, OR
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4493401785/) — NetApp
-- 📍 **Location:** Morrisville, NC
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4487084502/) — Pendo.io
-- 📍 **Location:** Raleigh, NC
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4468128894/) — Kobie
-- 📍 **Location:** Raleigh, NC
-- 🕒 **Posted:** 2026-12-17
-
-### [Performance Software Engineer](https://www.linkedin.com/jobs/view/4493401789/) — NetApp
-- 📍 **Location:** Morrisville, NC
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503488516/) — Deloitte
-- 📍 **Location:** Raleigh, NC
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, Frontend](https://www.linkedin.com/jobs/view/4459277902/) — Circle
-- 📍 **Location:** Salt Lake City Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead AI Engineer](https://www.linkedin.com/jobs/view/4478156197/) — Safety Mojo
-- 📍 **Location:** Sandy, UT
-- 🕒 **Posted:** 2026-12-17
-
-### [Manager, Software Engineering, Platform Engineering](https://www.linkedin.com/jobs/view/4493481690/) — Circle
-- 📍 **Location:** Salt Lake City Metropolitan Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Engineer II, Software Engineering- .NET MAUI](https://www.linkedin.com/jobs/view/4294675341/) — ASM
-- 📍 **Location:** Greater Phoenix Area
-- 🕒 **Posted:** 2026-12-17
-
-### [Field Software Engineer](https://www.linkedin.com/jobs/view/4478724229/) — ASM
-- 📍 **Location:** Chandler, AZ
-- 🕒 **Posted:** 2026-12-17
-
-### [Fullstack Software Engineer](https://www.linkedin.com/jobs/view/4460944619/) — TSMC
+### [Systems Engineer II Linux / Dev Ops](https://www.linkedin.com/jobs/view/4489749578/) — Valleywise Health
 - 📍 **Location:** Phoenix, AZ
 - 🕒 **Posted:** 2026-12-17
 
-### [Advanced Software Engineer](https://www.linkedin.com/jobs/view/4501684939/) — Moseley Technical Services, Inc.
+### [Regional Senior Software Engineer, CUDA](https://www.linkedin.com/jobs/view/4441332620/) — Trace3
+- 📍 **Location:** Colorado Springs, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer ( Embedded Software/Firmware Development | Embedded Image Processing )](https://www.linkedin.com/jobs/view/4476495210/) — KLA
+- 📍 **Location:** Ann Arbor, MI
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer - Cloud Development - R116](https://www.linkedin.com/jobs/view/4468923461/) — Expedition Technology
+- 📍 **Location:** Herndon, VA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Cloud Engineer](https://www.linkedin.com/jobs/view/4480408222/) — World Wide Technology
+- 📍 **Location:** Chantilly, VA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Cloud Platform Infrastructure Engineer](https://www.linkedin.com/jobs/view/4502422670/) — Optomi
+- 📍 **Location:** Round Rock, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Cloud Platform Engineer](https://www.linkedin.com/jobs/view/4503740273/) — Brown & Brown
+- 📍 **Location:** Plano, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead Cloud Engineer](https://www.linkedin.com/jobs/view/4476463459/) — Claritev
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Dev Ops Platform Engineer](https://www.linkedin.com/jobs/view/4493435740/) — Humana
+- 📍 **Location:** Louisville, KY
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Cloud Agents](https://www.linkedin.com/jobs/view/4424661267/) — OpenAI
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer I](https://www.linkedin.com/jobs/view/4503721875/) — CLEAR
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4479046974/) — Alchemy
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer, II](https://www.linkedin.com/jobs/view/4503709762/) — LPL Financial
+- 📍 **Location:** Fort Mill, SC
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer I](https://www.linkedin.com/jobs/view/4502428122/) — Emonics LLC
+- 📍 **Location:** Columbus, OH
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4502433477/) — AARATECH
+- 📍 **Location:** Dallas-Fort Worth Metroplex
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4502434472/) — AARATECH
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4503247249/) — CareATC
+- 📍 **Location:** Tulsa, OK
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4442769638/) — Edgewater Federal Solutions, Inc.
+- 📍 **Location:** Albuquerque, NM
+- 🕒 **Posted:** 2026-12-17
+
+### [Enterprise Systems Engineer](https://www.linkedin.com/jobs/view/4502016057/) — UT Health San Antonio
+- 📍 **Location:** San Antonio, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Applied AI Engineer](https://www.linkedin.com/jobs/view/4494868876/) — Nevis
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Machine Learning Engineer, Monetization AI/ML](https://www.linkedin.com/jobs/view/4468190167/) — OpenAI
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer](https://www.linkedin.com/jobs/view/4502000628/) — The Brixton Group
+- 📍 **Location:** Tampa, FL
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://www.linkedin.com/jobs/view/4470954405/) — Capital One
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer 5 (AI Foundations, LLM Core and Agentic AI)](https://www.linkedin.com/jobs/view/4470442519/) — Capital One
+- 📍 **Location:** Cambridge, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Machine Learning Engineer 4 (Python, AWS, SQL, GenAI) (Enterprise Platforms Technology)](https://www.linkedin.com/jobs/view/4470601639/) — Capital One
+- 📍 **Location:** Richmond, VA
+- 🕒 **Posted:** 2026-12-17
+
+### [Machine Learning Engineer - Voice](https://www.linkedin.com/jobs/view/3955622226/) — Speak
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr Machine Learning Engineer](https://www.linkedin.com/jobs/view/4499261747/) — Underdog: Verified engineers. Interview-ready. Searching confidentially. And companies apply to you
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4502406755/) — Digital Waffle
+- 📍 **Location:** New York, United States
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Machine Learning Engineer](https://www.linkedin.com/jobs/view/4501686991/) — FanDuel
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior MLOps Engineer](https://www.linkedin.com/jobs/view/4495266373/) — Stellantis
+- 📍 **Location:** Auburn Hills, MI
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Machine Learning Infrastructure Engineer, Matchmaking](https://www.linkedin.com/jobs/view/4486308638/) — Roblox
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior ML Platform Engineer (Autonomous Driving)](https://www.linkedin.com/jobs/view/4408564045/) — 42dot
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [3D Computer Vision Engineer (Scan-to-BIM)](https://www.linkedin.com/jobs/view/4503706826/) — Robotic Imaging, Inc.
+- 📍 **Location:** Miami, FL
+- 🕒 **Posted:** 2026-12-17
+
+### [Robotics Software Engineer, Perception](https://www.linkedin.com/jobs/view/4449807918/) — Hadrian
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Backend Software Engineer - Workplace Products](https://www.linkedin.com/jobs/view/4406690460/) — Verkada
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Full Stack Software Engineer – CAD Infrastructure Team](https://www.linkedin.com/jobs/view/4502431899/) — Qualcomm
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer (Backend)](https://www.linkedin.com/jobs/view/4468143647/) — Joby Aviation
+- 📍 **Location:** San Carlos, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer - Customer Lifecycle](https://www.linkedin.com/jobs/view/4460204070/) — Atoms
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Backend](https://www.linkedin.com/jobs/view/4491155477/) — Motive
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - Payments Foundation](https://www.linkedin.com/jobs/view/4486541873/) — Roblox
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [GPU Systems Infrastructure Engineer](https://www.linkedin.com/jobs/view/4457251463/) — Blue Signal Search
+- 📍 **Location:** Fremont, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Production Systems Engineer, AI Systems](https://www.linkedin.com/jobs/view/4476615939/) — Meta
+- 📍 **Location:** Menlo Park, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Systems Engineer III - (E3) | Optics](https://www.linkedin.com/jobs/view/4493451266/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead EDA Software Engineer (C++, Characterization)](https://www.linkedin.com/jobs/view/4414701698/) — Cadence
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, Video Rendering](https://www.linkedin.com/jobs/view/4478173825/) — Roblox
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - Backend & Cloud Infrastructure](https://www.linkedin.com/jobs/view/4470200477/) — Rubrik
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Infrastructure Software Engineer, Enterprise GenAI](https://www.linkedin.com/jobs/view/4377094948/) — Scale
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Network Devops Terraform Engineer](https://www.linkedin.com/jobs/view/4501693760/) — Zensar Technologies
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Partner 20, Senior IT & AI Platform Engineer, San Francisco/Menlo Park](https://www.linkedin.com/jobs/view/4479705824/) — Andreessen Horowitz
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer III - Cloud Platform](https://www.linkedin.com/jobs/view/4495268137/) — Guidewire Software
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior AI Platform Engineer](https://www.linkedin.com/jobs/view/4469938130/) — MaintainX
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4492780389/) — Gallup
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Data Platform](https://www.linkedin.com/jobs/view/4394204415/) — Whatnot
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer (SE / Sr SE)](https://www.linkedin.com/jobs/view/4449882322/) — PlusAI
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://www.linkedin.com/jobs/view/4470959157/) — Capital One
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer 4 (AI Foundations, LLM Core and Agentic AI)](https://www.linkedin.com/jobs/view/4470450023/) — Capital One
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Applied AI Engineer](https://www.linkedin.com/jobs/view/4487515459/) — Fuse Energy
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Applied ML (Discovery, Recommendation & Search)](https://www.linkedin.com/jobs/view/4344683557/) — Character.ai
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer - AI](https://www.linkedin.com/jobs/view/4382801666/) — Promise
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, AI/ML GenAI, Search](https://www.linkedin.com/jobs/view/4494953455/) — Google
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Machine Learning Engineer, Implicit Signals](https://www.linkedin.com/jobs/view/4478192027/) — OpenAI
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://www.linkedin.com/jobs/view/4470938855/) — Capital One
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4502418961/) — Digital Waffle
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead, AI Engineering](https://www.linkedin.com/jobs/view/4468597358/) — Scout Motors Inc.
+- 📍 **Location:** Fremont, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, Content Understanding](https://www.linkedin.com/jobs/view/4486303970/) — Roblox
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4487551351/) — SentiLink
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - In Person](https://www.linkedin.com/jobs/view/4503701791/) — Alteva RCM
+- 📍 **Location:** Queens, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - In Person](https://www.linkedin.com/jobs/view/4503499826/) — Alteva RCM
+- 📍 **Location:** Ridgefield Park, NJ
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Data Platform](https://www.linkedin.com/jobs/view/4393892454/) — Whatnot
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Foundations](https://www.linkedin.com/jobs/view/4503736224/) — Hera
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Systems Engineer](https://www.linkedin.com/jobs/view/4477006995/) — Leonardo DRS
+- 📍 **Location:** Danbury, CT
+- 🕒 **Posted:** 2026-12-17
+
+### [Site Reliability Engineer, Fleet Health & Delivery](https://www.linkedin.com/jobs/view/4503722650/) — Mistral
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Systems Engineer](https://www.linkedin.com/jobs/view/4487551530/) — Lewis Brisbois
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Graduate Software Engineer (DV Commodities)](https://www.linkedin.com/jobs/view/4451616486/) — DV Trading LLC
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Infrastructure Software Engineer, Enterprise GenAI](https://www.linkedin.com/jobs/view/4377109255/) — Scale
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Dev Ops Platform Engineer](https://www.linkedin.com/jobs/view/4493443436/) — Humana
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Machine Learning Infrastructure Engineer](https://www.linkedin.com/jobs/view/4487558376/) — Schrödinger
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead DevOps Engineer (AWS)](https://www.linkedin.com/jobs/view/4503499593/) — New York Technology Partners
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr. DevOps Engineer](https://www.linkedin.com/jobs/view/4503718261/) — Alteva RCM
+- 📍 **Location:** Queens, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, ARC Team](https://www.linkedin.com/jobs/view/4386576488/) — Scale
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4503497051/) — Deloitte
+- 📍 **Location:** Jericho, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4503478775/) — Deloitte
+- 📍 **Location:** Jersey City, NJ
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4479046975/) — Alchemy
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4423387831/) — David Yurman
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead Data Engineer](https://www.linkedin.com/jobs/view/4491881212/) — Lawrence Harvey
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Azure Databricks Data Engineer Weehawken, NJ](https://www.linkedin.com/jobs/view/4501682963/) — BURGEON IT SERVICES
+- 📍 **Location:** Weehawken, NJ
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer 4 (AI Foundations, LLM Core and Agentic AI)](https://www.linkedin.com/jobs/view/4470434808/) — Capital One
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer - Senior Associate - Commercial Technology & Innovation](https://www.linkedin.com/jobs/view/4455538456/) — PwC
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Agentic AI Engineer - Manager](https://www.linkedin.com/jobs/view/4479458816/) — EY
+- 📍 **Location:** Hoboken, NJ
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4502429530/) — Intelletec
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4487539855/) — SentiLink
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4503705940/) — Microsoft
+- 📍 **Location:** Redmond, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [District Systems Engineer](https://www.linkedin.com/jobs/view/4459552922/) — Palo Alto Networks
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer 2 - Engineering Systems](https://www.linkedin.com/jobs/view/4503711704/) — Microsoft
+- 📍 **Location:** Redmond, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer Security](https://www.linkedin.com/jobs/view/4503719384/) — Microsoft
+- 📍 **Location:** Redmond, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4503708769/) — Microsoft
+- 📍 **Location:** Redmond, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476484315/) — EY
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4494661157/) — Microsoft
+- 📍 **Location:** Redmond, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - Applied Data](https://www.linkedin.com/jobs/view/4479712869/) — Moloco
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4358985605/) — Valorem Reply
+- 📍 **Location:** Bellevue, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4414660527/) — Metropolis Technologies
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4477959800/) — Arm
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4487281783/) — Microsoft
+- 📍 **Location:** Redmond, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Manager, Software Engineering - Agentic AI Platforms](https://www.linkedin.com/jobs/view/4469918530/) — LVT (LiveView Technologies)
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4487555108/) — SentiLink
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, Frontend](https://www.linkedin.com/jobs/view/4459296324/) — Circle
+- 📍 **Location:** Austin, Texas Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr. Software Engineer – Sustaining Engineering Group (SEG)](https://www.linkedin.com/jobs/view/4495209622/) — TrendAI
+- 📍 **Location:** Austin, Texas Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Developer, Scaled Ops AI Acceleration Team](https://www.linkedin.com/jobs/view/4493808617/) — Meta
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Site Reliability Engineer, Fleet Health & Delivery](https://www.linkedin.com/jobs/view/4503733295/) — Mistral
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Silicon Systems Engineer](https://www.linkedin.com/jobs/view/4486346170/) — Atom Computing
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr. Systems Engineer (Dedicated)](https://www.linkedin.com/jobs/view/4448394393/) — Atlas Technica
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Wireless Software Engineer (5G-Advanced) - TX/CA/WA](https://www.linkedin.com/jobs/view/4501194282/) — Client of Maven Companies Inc.
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Embedded Software Engineer](https://www.linkedin.com/jobs/view/4494669602/) — Symbotic
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [5G-Advanced Wireless Software Engineer](https://www.linkedin.com/jobs/view/4501695615/) — SARACA
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Data Engineer - Austin, TX](https://www.linkedin.com/jobs/view/4479244766/) — TrendAI
+- 📍 **Location:** Austin, Texas Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Big Data Engineer](https://www.linkedin.com/jobs/view/4502435371/) — Galaxy i technologies Inc
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Agentic AI Engineer - Manager](https://www.linkedin.com/jobs/view/4479466557/) — EY
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Solutions Architect — Enterprise AI Infrastructure](https://www.linkedin.com/jobs/view/4501694162/) — Mirantis
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Site Reliability Engineer](https://www.linkedin.com/jobs/view/4469996385/) — Camunda
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Infrastructure Engineer – Windows & Endpoint Engineering](https://www.linkedin.com/jobs/view/4499754630/) — JMD Technologies Inc.
+- 📍 **Location:** Marlborough, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Embedded Software Engineer](https://www.linkedin.com/jobs/view/4501697586/) — Boston Engineering
+- 📍 **Location:** Waltham, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Applied ML](https://www.linkedin.com/jobs/view/4468910001/) — Fabri
+- 📍 **Location:** Billerica, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Dev Ops Platform Engineer](https://www.linkedin.com/jobs/view/4493429948/) — Humana
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Cloud Engineer & Security Analyst](https://www.linkedin.com/jobs/view/4503710499/) — Franklin Fitch
+- 📍 **Location:** Mansfield, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476485285/) — EY
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Data Engineer / Data Architect – Snowflake](https://www.linkedin.com/jobs/view/4502430529/) — Excelon Solutions
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Systems Engineer](https://www.linkedin.com/jobs/view/4498259146/) — MACOM
+- 📍 **Location:** Lowell, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Atlas Controls Reliability, Data Engineer](https://www.linkedin.com/jobs/view/4479094611/) — Boston Dynamics
+- 📍 **Location:** Waltham, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer 5 ((AI Foundations, LLM Core and Agentic AI)](https://www.linkedin.com/jobs/view/4470441625/) — Capital One
+- 📍 **Location:** Cambridge, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Agentic AI Engineer - Manager](https://www.linkedin.com/jobs/view/4479459754/) — EY
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Python Developer](https://www.linkedin.com/jobs/view/4502105817/) — ATC
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer 4 (MLX, Agentic AI, Gen AI platform Services)](https://www.linkedin.com/jobs/view/4470938856/) — Capital One
+- 📍 **Location:** Cambridge, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4487556031/) — SentiLink
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer III](https://www.linkedin.com/jobs/view/4501696990/) — Astrana Health
+- 📍 **Location:** Alhambra, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Spacecraft Systems Engineer](https://www.linkedin.com/jobs/view/4494693181/) — CesiumAstro
+- 📍 **Location:** El Segundo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Space Vehicle Systems Engineer - Strategic SATCOM](https://www.linkedin.com/jobs/view/4503707367/) — Stellar Solutions
+- 📍 **Location:** El Segundo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Systems Engineer Space Systems Development](https://www.linkedin.com/jobs/view/4503716124/) — Stellar Solutions
+- 📍 **Location:** El Segundo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Flight Software Engineer](https://www.linkedin.com/jobs/view/4474991339/) — EVONA
+- 📍 **Location:** El Segundo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Spacecraft Systems Engineer – Flight Software](https://www.linkedin.com/jobs/view/4494688396/) — CesiumAstro
+- 📍 **Location:** El Segundo, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476482423/) — EY
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4492804318/) — Prudent Technologies and Consulting, Inc.
+- 📍 **Location:** Glendale, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [SRE Data Engineer](https://www.linkedin.com/jobs/view/4500296505/) — Stand8 Technology Consulting
+- 📍 **Location:** Los Angeles County, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Full Stack AI Engineer/ Architect](https://www.linkedin.com/jobs/view/4502449038/) — Prudent Technologies and Consulting, Inc.
+- 📍 **Location:** Torrance, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Full Stack AI Engineer/Architect ( 4923 )](https://www.linkedin.com/jobs/view/4503715861/) — Sharp Decisions
+- 📍 **Location:** Torrance, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Java Software Engineer (Open Remote/ Hybrid) - English Fluent](https://www.linkedin.com/jobs/view/4502409831/) — VMO
+- 📍 **Location:** Hanoi Capital Region
+- 🕒 **Posted:** 2026-12-17
+
+### [Platform Engineer](https://www.linkedin.com/jobs/view/4495207675/) — Artefact
+- 📍 **Location:** Casablanca Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - Cloud Platform](https://www.linkedin.com/jobs/view/4486053998/) — Wise
+- 📍 **Location:** Tallinn, Harjumaa, Estonia
+- 🕒 **Posted:** 2026-12-17
+
+### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4503731254/) — Affinity
+- 📍 **Location:** Lisbon Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer (Agentic AI & LangGraph)](https://www.linkedin.com/jobs/view/4500388988/) — Astek Vietnam
+- 📍 **Location:** Hanoi Capital Region
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4493471165/) — DBI Consultants
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4502423437/) — Nexorant LLC
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior AI Engineer (Onsite)](https://www.linkedin.com/jobs/view/4502439179/) — Zapcom Group Inc
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Dev Ops Platform Engineer](https://www.linkedin.com/jobs/view/4493442475/) — Humana
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer](https://www.linkedin.com/jobs/view/4501617263/) — Visionaire Partners
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476491118/) — EY
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-17
+
+### [Agentic AI Engineer - Manager](https://www.linkedin.com/jobs/view/4479454992/) — EY
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4503705647/) — 3i Infotech Ltd.
+- 📍 **Location:** Alpharetta, GA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Power Systems Engineer, Resource Integration](https://www.linkedin.com/jobs/view/4471198747/) — DNV
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Systems](https://www.linkedin.com/jobs/view/4493811419/) — Meta
+- 📍 **Location:** Redmond, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - Fullstack](https://www.linkedin.com/jobs/view/4468137771/) — CesiumAstro
+- 📍 **Location:** Denver Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Embedded Software Engineer](https://www.linkedin.com/jobs/view/4502429981/) — Qualcomm
+- 📍 **Location:** Boulder, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Systems Engineer](https://www.linkedin.com/jobs/view/4503495861/) — Stellar Solutions
+- 📍 **Location:** Littleton, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Systems Engineer](https://www.linkedin.com/jobs/view/4461030672/) — CesiumAstro
+- 📍 **Location:** Denver Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [RF Satellite Systems Engineer](https://www.linkedin.com/jobs/view/4503495862/) — Stellar Solutions
+- 📍 **Location:** Boulder, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Embedded Software Engineer - Spacecraft](https://www.linkedin.com/jobs/view/4461015852/) — CesiumAstro
+- 📍 **Location:** Denver Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Platform Engineer](https://www.linkedin.com/jobs/view/4501992130/) — Stand8 Technology Consulting
+- 📍 **Location:** Englewood, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineer](https://www.linkedin.com/jobs/view/4495828000/) — Stand8 Technology Consulting
+- 📍 **Location:** Englewood, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead Data Platform Engineer – Databricks](https://www.linkedin.com/jobs/view/4494030684/) — Red Oak Technologies
+- 📍 **Location:** Golden, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Semantic Data Engineer](https://www.linkedin.com/jobs/view/4487048543/) — Prologis
+- 📍 **Location:** Denver, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Platform Engineering Manager – Governance & Quality](https://www.linkedin.com/jobs/view/4492861205/) — Red Oak Technologies
+- 📍 **Location:** Golden, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - Full Stack](https://www.linkedin.com/jobs/view/4478159192/) — Tanium
+- 📍 **Location:** Addison, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Salesforce](https://www.linkedin.com/jobs/view/4493497319/) — Humana
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Big Data Software Engineer](https://www.linkedin.com/jobs/view/4493497322/) — Humana
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Python Developer](https://www.linkedin.com/jobs/view/4502423897/) — Ampstek
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineer - Golang](https://www.linkedin.com/jobs/view/4502439479/) — Precision Technologies
+- 📍 **Location:** Irving, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Systems Engineer Protections and Controls III](https://www.linkedin.com/jobs/view/4470646896/) — Rosendin
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Power Systems Engineer, Resource Integration](https://www.linkedin.com/jobs/view/4471192861/) — DNV
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Dev Ops Platform Engineer](https://www.linkedin.com/jobs/view/4493441512/) — Humana
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Cloud DevOps Engineer](https://www.linkedin.com/jobs/view/4503711095/) — OKAYA INFOCOM
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [DevOps Engineer](https://www.linkedin.com/jobs/view/4503495768/) — VLink Inc
+- 📍 **Location:** Plano, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [DevOps Manager (Terraform)](https://www.linkedin.com/jobs/view/4503711129/) — New York Technology Partners
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Databricks Data Engineer - 1659](https://www.linkedin.com/jobs/view/4476119589/) — aKUBE
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4503700345/) — NeerInfo Solutions
+- 📍 **Location:** Richardson, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4503495805/) — New York Technology Partners
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Machine Learning Engineer](https://www.linkedin.com/jobs/view/4500778257/) — Quantiphi
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead AI Software Engineer](https://www.linkedin.com/jobs/view/4485068045/) — Humana
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead AI Engineer](https://www.linkedin.com/jobs/view/4470242822/) — Humana
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr Agentic AI Engineer - F2F Interview in Plano; Local Only](https://www.linkedin.com/jobs/view/4503714070/) — Keylent Inc
+- 📍 **Location:** Plano, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Embedded Software Engineer II](https://www.linkedin.com/jobs/view/4494995262/) — Innoflight
+- 📍 **Location:** San Diego, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [CTIO-AI Engineer-Sr Associate](https://www.linkedin.com/jobs/view/4470205690/) — PwC
+- 📍 **Location:** San Diego, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Modem Systems Engineer](https://www.linkedin.com/jobs/view/4502447478/) — Qualcomm
+- 📍 **Location:** San Diego, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Machine Learning Engineer – I](https://www.linkedin.com/jobs/view/4502408904/) — Emonics LLC
+- 📍 **Location:** San Diego, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4503725039/) — Sage
+- 📍 **Location:** Portland, Oregon Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - AI Experiences](https://www.linkedin.com/jobs/view/4430625843/) — Mercury
+- 📍 **Location:** Portland, OR
+- 🕒 **Posted:** 2026-12-17
+
+### [CTIO-AI Engineer-Sr Associate](https://www.linkedin.com/jobs/view/4470206595/) — PwC
+- 📍 **Location:** Portland, OR
+- 🕒 **Posted:** 2026-12-17
+
+### [Yield Enhancement Systems Engineer](https://www.linkedin.com/jobs/view/4469989180/) — onsemi
+- 📍 **Location:** Gresham, OR
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Power Systems Engineer, Resource Integration](https://www.linkedin.com/jobs/view/4471196752/) — DNV
+- 📍 **Location:** Portland, OR
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476474737/) — EY
+- 📍 **Location:** Portland, OR
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4503714513/) — Fidelity Investments
+- 📍 **Location:** Durham, NC
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer - Shared Services](https://www.linkedin.com/jobs/view/4478161063/) — Tanium
+- 📍 **Location:** Durham, NC
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4502002781/) — PeriGen
+- 📍 **Location:** Cary, NC
+- 🕒 **Posted:** 2026-12-17
+
+### [Agentic AI Engineer - Manager](https://www.linkedin.com/jobs/view/4479473230/) — EY
+- 📍 **Location:** Raleigh, NC
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Developer](https://www.linkedin.com/jobs/view/4485020856/) — IBM
+- 📍 **Location:** Raleigh, NC
+- 🕒 **Posted:** 2026-12-17
+
+### [Embedded Software Engineer(s)](https://www.linkedin.com/jobs/view/4502229572/) — Clear Point Consultants
+- 📍 **Location:** Raleigh-Durham-Chapel Hill Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Media Systems Engineer](https://www.linkedin.com/jobs/view/4442729183/) — MrBeast
+- 📍 **Location:** Raleigh, NC
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead Control Systems Engineer](https://www.linkedin.com/jobs/view/4424776745/) — RoviSys
+- 📍 **Location:** Holly Springs, NC
+- 🕒 **Posted:** 2026-12-17
+
+### [Service Delivery Center, Senior DevOps Engineer](https://www.linkedin.com/jobs/view/4476068986/) — EY
+- 📍 **Location:** Raleigh, NC
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Engineer :: Cary, NC / Warren, NJ (Onsite)](https://www.linkedin.com/jobs/view/4502435030/) — Ventures Unlimited Inc
+- 📍 **Location:** Cary, NC
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer II](https://www.linkedin.com/jobs/view/4479227360/) — Verisk
+- 📍 **Location:** Lehi, UT
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4502428484/) — Saia Inc.
+- 📍 **Location:** Salt Lake City, UT
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476477629/) — EY
+- 📍 **Location:** Salt Lake City, UT
+- 🕒 **Posted:** 2026-12-17
+
+### [Embedded Software Engineer II (C++ / RTOS)](https://www.linkedin.com/jobs/view/4501368638/) — Clear Point Consultants
+- 📍 **Location:** Salt Lake City Metropolitan Area
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior GCP Cloud Engineer](https://www.linkedin.com/jobs/view/4503733404/) — System One
+- 📍 **Location:** Salt Lake City, UT
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4502440094/) — Saia Inc.
+- 📍 **Location:** Phoenix, AZ
+- 🕒 **Posted:** 2026-12-17
+
+### [Systems Engineer III](https://www.linkedin.com/jobs/view/4489760351/) — Valleywise Health
+- 📍 **Location:** Phoenix, AZ
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr. Site Reliability Engineer - Digital Assets](https://www.linkedin.com/jobs/view/4487261111/) — Early Warning
 - 📍 **Location:** Scottsdale, AZ
 - 🕒 **Posted:** 2026-12-17
 
-### [Manager, Software Engineering, Platform Engineering](https://www.linkedin.com/jobs/view/4493483645/) — Circle
-- 📍 **Location:** Greater Phoenix Area
+### [Senior Infrastructure and DevOps Engineer](https://www.linkedin.com/jobs/view/4502428791/) — Intel
+- 📍 **Location:** Phoenix, AZ
 - 🕒 **Posted:** 2026-12-17
 
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495270377/) — Deloitte
-- 📍 **Location:** Tempe, AZ
+### [DevOps Engineer, Cloud Operations and Infrastructure](https://www.linkedin.com/jobs/view/4485772160/) — AVEVA
+- 📍 **Location:** Scottsdale, AZ
 - 🕒 **Posted:** 2026-12-17
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503489432/) — Deloitte
-- 📍 **Location:** Tempe, AZ
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer, AI](https://www.linkedin.com/jobs/view/4503482663/) — RapidSOS
-- 📍 **Location:** Miami, FL
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Software Engineer](https://www.linkedin.com/jobs/view/4405728805/) — ChenMed
-- 📍 **Location:** Miami, FL
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer, Frontend](https://www.linkedin.com/jobs/view/4487567140/) — Ramp
-- 📍 **Location:** Miami, FL
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503482766/) — Deloitte
-- 📍 **Location:** Miami, FL
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Sales Systems Engineer (South Atlantic)](https://www.linkedin.com/jobs/view/4486555769/) — Veeam Software
-- 📍 **Location:** Miami, FL
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Dev Ops Platform Engineer](https://www.linkedin.com/jobs/view/4493443435/) — Humana
+### [Lead AI Software Engineer](https://www.linkedin.com/jobs/view/4485061263/) — Humana
 - 📍 **Location:** Fort Lauderdale, FL
 - 🕒 **Posted:** 2026-12-17
 
-### [Manager, Software Engineering, Platform Engineering](https://www.linkedin.com/jobs/view/4493475967/) — Circle
-- 📍 **Location:** Miami-Fort Lauderdale Area
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Engineer - Escrow](https://www.linkedin.com/jobs/view/4486519088/) — OS National, LLC
-- 📍 **Location:** Miami, FL
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Software Engineer – Mobile Development (Android)](https://www.linkedin.com/jobs/view/4479534648/) — City of Philadelphia
+### [Senior Software Developer](https://www.linkedin.com/jobs/view/4502450443/) — TherapyNotes, LLC
 - 📍 **Location:** Philadelphia, PA
 - 🕒 **Posted:** 2026-12-17
 
-### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4503463806/) — IntegriChain
-- 📍 **Location:** Greater Philadelphia
-- 🕒 **Posted:** 2026-12-17
-
-### [Computer Vision Engineer, Tracking (m/f/d)](https://www.linkedin.com/jobs/view/4503489405/) — Nova Sky Stories
-- 📍 **Location:** Boulder Brook, DE
-- 🕒 **Posted:** 2026-12-17
-
-### [Industrial Controls Systems Engineer](https://www.linkedin.com/jobs/view/4461296288/) — Noblis
+### [Experienced Software Developer](https://www.linkedin.com/jobs/view/4442910554/) — AVEVA
 - 📍 **Location:** Philadelphia, PA
 - 🕒 **Posted:** 2026-12-17
 
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495254855/) — Deloitte
+### [Agentic AI Engineer - Manager](https://www.linkedin.com/jobs/view/4479468295/) — EY
 - 📍 **Location:** Philadelphia, PA
 - 🕒 **Posted:** 2026-12-17
 
-### [Sr Data Engineer](https://www.linkedin.com/jobs/view/4503481044/) — IntegriChain
-- 📍 **Location:** Greater Philadelphia
+### [Software Engineer](https://www.linkedin.com/jobs/view/4489258861/) — Sabre Systems, LLC
+- 📍 **Location:** Warminster, PA
 - 🕒 **Posted:** 2026-12-17
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503474950/) — Deloitte
+### [Senior Software Engineer – iOS](https://www.linkedin.com/jobs/view/4501699983/) — Cinntra
 - 📍 **Location:** Philadelphia, PA
 - 🕒 **Posted:** 2026-12-17
 
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4468147349/) — Kobie
+### [Site Reliability Engineer | Linux Platform Development | Experienced Hire](https://www.linkedin.com/jobs/view/4501193829/) — Susquehanna International Group
+- 📍 **Location:** Bala-Cynwyd, PA
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476482424/) — EY
+- 📍 **Location:** Philadelphia, PA
+- 🕒 **Posted:** 2026-12-17
+
+### [DevOps Engineer](https://www.linkedin.com/jobs/view/4503716550/) — VLink Inc
+- 📍 **Location:** Wilmington, DE
+- 🕒 **Posted:** 2026-12-17
+
+### [Cloud Engineer](https://www.linkedin.com/jobs/view/4503715520/) — Binding Minds Inc. (Certified Disability Owned Business Enterprise)
 - 📍 **Location:** Indianapolis, IN
 - 🕒 **Posted:** 2026-12-17
 
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495252920/) — Deloitte
-- 📍 **Location:** Greater Indianapolis
+### [AI Platform Engineering Lead (Senior Manager)](https://www.linkedin.com/jobs/view/4476475671/) — EY
+- 📍 **Location:** Indianapolis, IN
 - 🕒 **Posted:** 2026-12-17
 
-### [Software Engineer - Infrastructure](https://www.linkedin.com/jobs/view/4495240820/) — U.S. Bank
-- 📍 **Location:** Hopkins, MN
-- 🕒 **Posted:** 2026-12-17
-
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4468149330/) — Kobie
+### [Agentic AI Engineer - Manager](https://www.linkedin.com/jobs/view/4479466563/) — EY
 - 📍 **Location:** Minneapolis, MN
 - 🕒 **Posted:** 2026-12-17
 
-### [Embedded Software Engineer (hybrid)](https://www.linkedin.com/jobs/view/4485027288/) — Vantive
+### [AI Engineer (Python, Machine Learning & Generative AI)](https://www.linkedin.com/jobs/view/4502125064/) — ATC
 - 📍 **Location:** Minneapolis, MN
 - 🕒 **Posted:** 2026-12-17
 
-### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4495206836/) — RVO Health
+### [AI Engineer](https://www.linkedin.com/jobs/view/4468570188/) — Mortenson
 - 📍 **Location:** Minneapolis, MN
 - 🕒 **Posted:** 2026-12-17
 
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4503465835/) — Optum
-- 📍 **Location:** Eden Prairie, MN
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Software Engineer](https://www.linkedin.com/jobs/view/4503299045/) — Optum
-- 📍 **Location:** St Paul, MN
-- 🕒 **Posted:** 2026-12-17
-
-### [Sr Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495268379/) — Deloitte
+### [Senior Software Engineer (Backend- Contract) 4-days in office.](https://www.linkedin.com/jobs/view/4502430899/) — RBA, Inc.
 - 📍 **Location:** Minneapolis, MN
 - 🕒 **Posted:** 2026-12-17
 
-### [Manager, Advisory Services | Databricks Data Agentic AI/ML Engineer - Remote](https://www.linkedin.com/jobs/view/4503477197/) — Optum
-- 📍 **Location:** Eden Prairie, MN
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Data Scientist, Recommendations & AI Engineering](https://www.linkedin.com/jobs/view/4495209707/) — RVO Health
-- 📍 **Location:** Minneapolis, MN
-- 🕒 **Posted:** 2026-12-17
-
-### [Advisory Services Manager | Databricks Data & Agentic AI Engineering Lead - Remote](https://www.linkedin.com/jobs/view/4503477193/) — Optum
-- 📍 **Location:** Eden Prairie, MN
+### [Infrastructure Engineer](https://www.linkedin.com/jobs/view/4503724511/) — Eagle Wireless
+- 📍 **Location:** St Louis Park, MN
 - 🕒 **Posted:** 2026-12-17
