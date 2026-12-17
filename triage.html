@@ -602,7 +602,7 @@
     return 'Mid';
   }
   function classifySource(j) {
-    if (j.source === 'direct_ats' || (j.direct_url && (j.ats === 'Greenhouse' || j.ats === 'Lever' || j.ats === 'Ashby') && !((j.url || '').includes('linkedin.com')))) return 'Direct ATS';
+    if (j.source === 'direct_ats' || (j.direct_url && ['Greenhouse','Lever','Ashby','Workday','SmartRecruiters','Rippling','OracleHCM'].includes(j.ats) && !((j.url || '').includes('linkedin.com')))) return 'Direct ATS';
     if (j.ats === 'USAJOBS' || (j.url || '').includes('usajobs.gov')) return 'USAJOBS';
     if (j.ats === 'NEOGOV' || (j.url || '').includes('governmentjobs.com')) return 'NEOGOV';
     if (j.ats === 'CalOpps' || (j.url || '').includes('calopps.org')) return 'CalOpps';
@@ -1195,7 +1195,7 @@
     }
     el.innerHTML = jobs.map(j => {
       const st = tri(j.url) || 'active';
-      const isDirectAts = (j._src === 'Direct ATS') || (j.source === 'direct_ats') || (j.direct_url && (j.ats === 'Greenhouse' || j.ats === 'Lever' || j.ats === 'Ashby') && !((j.url || '').includes('linkedin.com')));
+      const isDirectAts = (j._src === 'Direct ATS') || (j.source === 'direct_ats') || (j.direct_url && ['Greenhouse','Lever','Ashby','Workday','SmartRecruiters','Rippling','OracleHCM'].includes(j.ats) && !((j.url || '').includes('linkedin.com')));
       const srcs = j._srcs || [j._src];
       const srcBadges = srcs.map(s => {
         const cls = s.toLowerCase().replace(/[\s_]+/g, '-');
