@@ -742,6 +742,8 @@ def _job_ats_matches(job: dict, allowed_ats: set[str]) -> bool:
         return True
     if "lever" in allowed_ats and "lever.co" in url_val:
         return True
+    if "rippling" in allowed_ats and "rippling.com" in url_val:
+        return True
     if "workday" in allowed_ats and ("myworkdayjobs.com" in url_val or "myworkdaysite.com" in url_val or ".myworkday.com" in url_val):
         return True
     return False
@@ -829,10 +831,10 @@ def main() -> int:
             if (age_h := _job_age_hours(j, now_utc)) is not None and age_h <= args.max_hours
         ]
 
-    # Sort freshest scraped/first_seen first, prioritizing direct fast ATS (Greenhouse/Ashby/Lever)
+    # Sort freshest scraped/first_seen first, prioritizing direct fast ATS (Greenhouse/Ashby/Lever/Rippling)
     def _triage_sort_key(j: dict):
         ts = j.get("first_seen") or j.get("scraped_at") or j.get("date_posted") or ""
-        is_fast_ats = 1 if _job_ats_matches(j, {"greenhouse", "ashby", "lever"}) else 0
+        is_fast_ats = 1 if _job_ats_matches(j, {"greenhouse", "ashby", "lever", "rippling"}) else 0
         return (ts[:13], is_fast_ats, ts)
 
     unscored.sort(key=_triage_sort_key, reverse=True)
