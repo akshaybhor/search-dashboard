@@ -160,7 +160,8 @@ _WD_BAD_SITE_TOKENS = (
     "non-workday", "private", "nonpublic", "internal", "_in", "_ph", "_mx", "_br", "_cn",
     "_jp", "_uk", "_de", "_fr", "_es", "_it", "_nl", "_pl", "_ca", "_au", "store",
     "retail", "hourly", "warehouse", "driver", "clinic", "nurse", "physician", "faculty",
-    "staff", "alumni", "temp", "contractor",
+    "staff", "alumni", "temp", "contractor", "referrals", "broadbean", "agency", "contingent",
+    "confidential", "executive_recruiting", "displaced", "citgov",
 )
 
 _WD_SHARD_LOCKS: dict[str, threading.Lock] = defaultdict(threading.Lock)
@@ -221,6 +222,11 @@ def is_active_us_tech_title(title: str) -> bool:
 
 
 def load_open_jobs_slugs() -> dict:
+    local_slugs = os.path.join(SCRIPT_DIR, "auto_apply", "scratch", "open-jobs", "slugs.json")
+    if os.path.exists(local_slugs):
+        print(f"[open-jobs] Loading local {local_slugs}...", flush=True)
+        with open(local_slugs, "r", encoding="utf-8") as f:
+            return json.load(f)
     print("[open-jobs] Downloading slugs.json from GitHub...", flush=True)
     req = urllib.request.Request(OPEN_JOBS_SLUGS_URL, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=25) as r:
@@ -478,30 +484,59 @@ def _wd_discover_sites_robots(host: str) -> list[str]:
         return []
 
 
+def _wd_shard_pace(wd: str, delay: float = 0.28):
+    with _WD_SHARD_LOCKS[wd]:
+        now = time.monotonic()
+        wait = delay - (now - _WD_SHARD_LAST[wd])
+        if wait > 0:
+            time.sleep(wait)
+        _WD_SHARD_LAST[wd] = time.monotonic()
+
+
+def _wd_check_detail_us(tenant: str, wd: str, site: str, external_path: str) -> bool:
+    if not external_path:
+        return False
+    _wd_shard_pace(wd, 0.25)
+    det_url = f"https://{tenant}.{wd}.myworkdayjobs.com/wday/cxs/{tenant}/{site}{external_path}"
+    hdrs = {
+        **HEADERS,
+        "Origin": f"https://{tenant}.{wd}.myworkdayjobs.com",
+        "Referer": f"https://{tenant}.{wd}.myworkdayjobs.com/{site}",
+    }
+    try:
+        with urllib.request.urlopen(urllib.request.Request(det_url, headers=hdrs), timeout=6) as r:
+            d = json.loads(r.read().decode("utf-8"))
+        info = d.get("jobPostingInfo") or {}
+        locs = [str(info.get("location") or "")] + [str(x) for x in (info.get("additionalLocations") or [])]
+        return any(is_strict_us_location(l) for l in locs if l)
+    except Exception:
+        return False
+
+
 def probe_workday(host: str, rd_wd_map: dict[str, list[tuple[str, str]]]) -> dict | None:
-    parts = host.lower().split(".")
+    clean_host = host.lower().strip()
+    if clean_host.startswith("2f"):
+        clean_host = clean_host[2:]
+    parts = clean_host.split(".")
     if len(parts) < 3:
         return None
     tenant, wd = parts[0], parts[1]
     if is_excluded_entity(tenant, tenant):
         return None
 
-    # Resolve site_ids: Riley-Dorrington exact registry first, else robots.txt
-    rd_sites = [site for r_wd, site in rd_wd_map.get(tenant, []) if r_wd == wd]
+    # Resolve site_ids: Riley-Dorrington exact registry first, else robots.txt, else common US defaults
+    rd_sites = [site for r_wd, site in rd_wd_map.get(tenant, []) if r_wd == wd and not any(b in site.lower() for b in _WD_BAD_SITE_TOKENS)]
     if not rd_sites and tenant in rd_wd_map:
-        rd_sites = [site for _, site in rd_wd_map[tenant]]
+        rd_sites = [site for _, site in rd_wd_map[tenant] if not any(b in site.lower() for b in _WD_BAD_SITE_TOKENS)]
     if not rd_sites:
-        with _WD_SHARD_LOCKS[wd]:
-            now = time.monotonic()
-            wait = 0.25 - (now - _WD_SHARD_LAST[wd])
-            if wait > 0:
-                time.sleep(wait)
-            _WD_SHARD_LAST[wd] = time.monotonic()
-        rd_sites = _wd_discover_sites_robots(host)
+        _wd_shard_pace(wd, 0.25)
+        rd_sites = _wd_discover_sites_robots(clean_host)
+    if not rd_sites and wd in ("wd1", "wd5", "wd12"):
+        rd_sites = [tenant, "External", "Careers"]
     if not rd_sites:
         return None
 
-    # Prioritize best corporate external site (max 1-2 per tenant to stay fast & polite)
+    # Prioritize best corporate external site (max 2 per tenant)
     rd_sites_sorted = sorted(
         list(dict.fromkeys(rd_sites)),
         key=lambda s: (
@@ -512,46 +547,63 @@ def probe_workday(host: str, rd_wd_map: dict[str, list[tuple[str, str]]]) -> dic
 
     for site in rd_sites_sorted:
         cxs = f"https://{tenant}.{wd}.myworkdayjobs.com/wday/cxs/{tenant}/{site}/jobs"
-        body = json.dumps({"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "software engineer"}).encode()
-        for attempt in range(2):
-            with _WD_SHARD_LOCKS[wd]:
-                now = time.monotonic()
-                wait = 0.28 - (now - _WD_SHARD_LAST[wd])
-                if wait > 0:
-                    time.sleep(wait)
-                _WD_SHARD_LAST[wd] = time.monotonic()
-            try:
-                req = urllib.request.Request(cxs, data=body, headers={**HEADERS, "Content-Type": "application/json"})
-                with urllib.request.urlopen(req, timeout=6) as r:
-                    d = json.loads(r.read().decode("utf-8"))
-                postings = d.get("jobPostings") or []
-                total = int(d.get("total", len(postings)))
-                if total <= 0:
+        hdrs = {
+            **HEADERS,
+            "Content-Type": "application/json",
+            "Origin": f"https://{tenant}.{wd}.myworkdayjobs.com",
+            "Referer": f"https://{tenant}.{wd}.myworkdayjobs.com/{site}",
+        }
+        best_total = 0
+        us_tech = 0
+        site_dead = False
+        for term in ("engineer", "developer"):
+            body = json.dumps({"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": term}).encode()
+            d = None
+            for attempt in range(2):
+                _wd_shard_pace(wd, 0.28)
+                try:
+                    req = urllib.request.Request(cxs, data=body, headers=hdrs)
+                    with urllib.request.urlopen(req, timeout=6) as r:
+                        d = json.loads(r.read().decode("utf-8"))
                     break
-                us_tech = 0
-                for p in postings:
-                    title = p.get("title", "") or ""
-                    loc = p.get("locationsText", "") or ""
-                    if is_active_us_tech_title(title) and is_strict_us_location(loc):
-                        us_tech += 1
-                if us_tech > 0:
-                    name = slug_to_display_name(tenant)
-                    return {
-                        "display_name": name,
-                        "slug": tenant,
-                        "ats": "Workday",
-                        "career_url": f"https://{tenant}.{wd}.myworkdayjobs.com/{site}",
-                        "live_jobs": total,
-                        "us_tech_jobs": us_tech,
-                    }
+                except urllib.error.HTTPError as e:
+                    if e.code == 429 and attempt == 0:
+                        time.sleep(2.5)
+                        continue
+                    site_dead = True
+                    break
+                except Exception:
+                    site_dead = True
+                    break
+            if site_dead or not d:
                 break
-            except urllib.error.HTTPError as e:
-                if e.code == 429 and attempt == 0:
-                    time.sleep(2.5)
+            postings = d.get("jobPostings") or []
+            total = int(d.get("total", len(postings)))
+            best_total = max(best_total, total)
+            detail_checks = 0
+            for p in postings:
+                title = p.get("title", "") or ""
+                loc = p.get("locationsText", "") or ""
+                if not is_active_us_tech_title(title):
                     continue
+                if is_strict_us_location(loc):
+                    us_tech += 1
+                elif "locations" in loc.lower() and detail_checks < 2:
+                    detail_checks += 1
+                    if _wd_check_detail_us(tenant, wd, site, p.get("externalPath") or ""):
+                        us_tech += 1
+            if us_tech > 0:
                 break
-            except Exception:
-                break
+        if us_tech > 0:
+            name = slug_to_display_name(tenant)
+            return {
+                "display_name": name,
+                "slug": tenant,
+                "ats": "Workday",
+                "career_url": f"https://{tenant}.{wd}.myworkdayjobs.com/{site}",
+                "live_jobs": best_total,
+                "us_tech_jobs": us_tech,
+            }
     return None
 
 
@@ -636,14 +688,17 @@ def run_sweep(ats_list: list[str], out_dir: str, apply: bool = False) -> dict[st
         wd_seen = set(existing_wd_tenants)
         wd_cands = []
         for host in oj.get("workday", []):
-            if "." not in host:
+            ch = host.lower().strip()
+            if ch.startswith("2f"):
+                ch = ch[2:]
+            if "." not in ch:
                 continue
-            tenant = host.split(".")[0].lower()
+            tenant = ch.split(".")[0]
             if tenant in wd_seen or is_excluded_entity(tenant, tenant):
                 continue
             wd_seen.add(tenant)
-            wd_cands.append(host)
-        _run_pool("workday", "Workday", wd_cands, lambda h: probe_workday(h, rd_wd_map), workers=10)
+            wd_cands.append(ch)
+        _run_pool("workday", "Workday", wd_cands, lambda h: probe_workday(h, rd_wd_map), workers=12)
 
     total_found = sum(len(v) for v in all_results.values())
     print("\n" + "=" * 70)
