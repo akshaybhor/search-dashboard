@@ -63,13 +63,23 @@ GITHUB_SEED_SOURCES = [
     "https://raw.githubusercontent.com/speedyapply/2026-AI-College-Jobs/main/NEW_GRAD_USA.md",
 ]
 
+OPEN_JOBS_SLUGS_URL = "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/slugs.json"
+
+GENERIC_SITE_NAME_RE = re.compile(
+    r"^(?:candidate\s+experience(?:\s+site)?|career\s*site(?:\s*[-–].*)?|global\s+careers|"
+    r"external\s+career\s+site|careers?|jobs?|new\s+applicants|all\s+community\s+jobs|contingent\s+workers)$",
+    re.IGNORECASE,
+)
+
 # Skip non-tech public-sector / university / clearance / IT-staffing noise
 NOISE_COMPANY_RE = re.compile(
     r"\b(university|college|school district|county of|city of|state of|public schools|"
     r"department of|municipality|sheriff|police|fire department|hospital district|"
     r"county$|district attorney|state bar of|national security|national laboratory|"
-    r"navy federal|greenwood village|uthealth|standard aero|hexaware|zensar|eclerx|"
-    r"arlington county|dallas county|bc pensions|ucsf|tulane|northumbria|maine system)\b",
+    r"navy federal|greenwood village|uthealth|standard ?aero|hexaware|zensar|eclerx|"
+    r"arlington county|dallas county|bc pensions|ucsf|tulane|northumbria|maine system|"
+    r"peopleready|peoplescout|staff management|centerline drivers|trueblue|staffing agency|"
+    r"brookdale senior|truck driving)\b",
     re.IGNORECASE,
 )
 
@@ -171,6 +181,81 @@ def harvest_github_and_local_candidates() -> dict[tuple[str, str], set[str]]:
             print(f"  [GitHub Seed skip] {label}: {e}")
 
     return pairs
+
+
+def _clean_site_company_name(raw_name: str) -> str:
+    """Normalizes verbose Oracle recruitingCESites SiteName strings into clean company names."""
+    name = re.sub(r"\s+", " ", (raw_name or "")).strip()
+    if not name or GENERIC_SITE_NAME_RE.match(name):
+        return ""
+    name = re.sub(r"^(?:corporate\s+careers\s*\|\s*|careers\s+at\s+|job\s+listings\s+at\s+|the\s+)", "", name, flags=re.I)
+    name = re.sub(
+        r"(?:\s*[-–|]\s*(?:careers?|job\s+listings|global|new\s+applicants)|"
+        r"\s+(?:external\s+career\s+site|candidate\s+experience\s+(?:external\s+)?site|global\s+career\s+site|"
+        r"career\s+sites?|job\s+openings|holdings,\s*llc\s*-\s*careers|candidate\s+site)|"
+        r"\s*\((?:us|usa|u\.s\.|uk|india|europe|malaysia|vietnam|global)\))$",
+        "",
+        name,
+        flags=re.I,
+    )
+    name = re.sub(r"\s+", " ", name).strip(" -–|,")
+    if not name or GENERIC_SITE_NAME_RE.match(name):
+        return ""
+    return name
+
+
+def harvest_open_jobs_oracle_hosts(already_known_pairs: dict[tuple[str, str], set[str]]) -> dict[tuple[str, str], set[str]]:
+    """
+    Harvests `oraclecloud` hosts from elliottdehn/open-jobs slugs.json and resolves
+    active site codes + company names via `/hcmRestApi/resources/latest/recruitingCESites`.
+    """
+    found: dict[tuple[str, str], set[str]] = {}
+    try:
+        req = urllib.request.Request(OPEN_JOBS_SLUGS_URL, headers={"User-Agent": HEADERS["User-Agent"]})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            slugs_data = json.loads(r.read().decode("utf-8", errors="ignore"))
+        raw_hosts = (slugs_data.get("ats") or {}).get("oraclecloud") or []
+    except Exception as e:
+        print(f"  [open-jobs Oracle skip] {e}")
+        return found
+
+    known_hosts = {urllib.parse.urlparse(h).netloc.lower() for h, _ in already_known_pairs.keys()}
+    net_new_hosts: list[str] = []
+    for h in raw_hosts:
+        clean_h = str(h).strip().lower()
+        if clean_h.startswith("2f"):
+            clean_h = clean_h[2:]
+        if "oraclecloud.com" in clean_h and clean_h not in known_hosts:
+            net_new_hosts.append(clean_h)
+
+    def _resolve_host(host: str):
+        ep = f"https://{host}/hcmRestApi/resources/latest/recruitingCESites?onlyData=true&limit=25"
+        try:
+            with urllib.request.urlopen(urllib.request.Request(ep, headers=HEADERS), timeout=10) as r:
+                d = json.loads(r.read().decode("utf-8", errors="replace"))
+        except Exception:
+            return []
+        items = d.get("items") or []
+        active = [it for it in items if it.get("StatusCode") == "ORA_ACTIVE" and it.get("SiteNumber")]
+        en = [it for it in active if (it.get("DefaultLang") or it.get("Language") or "").upper() in ("US", "EN")]
+        pool = (en or active)[:6]
+        out = []
+        for it in pool:
+            snum = str(it.get("SiteNumber") or "").strip()
+            sname = _clean_site_company_name(str(it.get("SiteName") or ""))
+            if not snum or not sname:
+                continue
+            out.append((f"https://{host}", snum, sname))
+        return out
+
+    print(f"  [open-jobs Oracle] Found {len(raw_hosts)} total hosts ({len(net_new_hosts)} net-new); resolving active sites...")
+    with ThreadPoolExecutor(max_workers=20) as ex:
+        futs = [ex.submit(_resolve_host, h) for h in net_new_hosts]
+        for f in as_completed(futs):
+            for base_host, site, comp_name in f.result():
+                found.setdefault((base_host, site), set()).add(comp_name)
+    print(f"  [open-jobs Oracle] Resolved {len(found)} net-new active (host, site) pairs!")
+    return found
 
 
 def discover_uscis_redirect_boards(
@@ -314,6 +399,11 @@ def run_seeder(dry_run: bool = False) -> list[dict]:
     print(f"  [USCIS H-1B DB] Loaded {len(uscis_sponsors)} sponsors (>=10 approvals)")
 
     pairs = harvest_github_and_local_candidates()
+    base_hosts = {h for h, _ in pairs.keys()}
+    oj_pairs = harvest_open_jobs_oracle_hosts(pairs)
+    oj_only_hosts = {h for h, _ in oj_pairs.keys()} - base_hosts
+    for k, v in oj_pairs.items():
+        pairs.setdefault(k, set()).update(v)
     redir_pairs = discover_uscis_redirect_boards(uscis_sponsors, existing_companies, max_probe=250)
     for k, v in redir_pairs.items():
         pairs.setdefault(k, set()).update(v)
@@ -328,9 +418,21 @@ def run_seeder(dry_run: bool = False) -> list[dict]:
                 res["h1b_approvals"] = uscis_sponsors.get(res["key"], 0)
                 verified.append(res)
 
-    # Deduplicate by normalized company key: keep the site with the most total/US jobs (e.g. Goldman LateralHiring > campus)
-    best_by_key: dict[str, dict] = {}
+    # For bare hosts discovered only via open-jobs, keep 1 flagship US site per host (highest US/total jobs)
+    best_oj_by_host: dict[str, dict] = {}
+    filtered_verified: list[dict] = []
     for v in verified:
+        if v["host"] in oj_only_hosts:
+            prev_h = best_oj_by_host.get(v["host"])
+            if not prev_h or (v["us_in_latest_50"], v["total_jobs"]) > (prev_h["us_in_latest_50"], prev_h["total_jobs"]):
+                best_oj_by_host[v["host"]] = v
+        else:
+            filtered_verified.append(v)
+    filtered_verified.extend(best_oj_by_host.values())
+
+    # Deduplicate by normalized company key AND canonical career_url
+    best_by_key: dict[str, dict] = {}
+    for v in filtered_verified:
         k = v["key"]
         if not k:
             continue
@@ -338,7 +440,21 @@ def run_seeder(dry_run: bool = False) -> list[dict]:
         if not prev or (v["us_in_latest_50"], v["total_jobs"]) > (prev["us_in_latest_50"], prev["total_jobs"]):
             best_by_key[k] = v
 
-    final_boards = sorted(best_by_key.values(), key=lambda x: (x["h1b_approvals"] > 0, x["total_jobs"]), reverse=True)
+    existing_urls = {
+        c.get("career_url", "").rstrip("/").lower(): c_key
+        for c_key, c in existing_companies.items()
+        if isinstance(c, dict) and c.get("ats") == "OracleHCM" and c.get("career_url")
+    }
+    best_by_url: dict[str, dict] = {}
+    for v in best_by_key.values():
+        cu = v["career_url"].rstrip("/").lower()
+        if cu in existing_urls and existing_urls[cu] != v["key"]:
+            continue
+        prev_u = best_by_url.get(cu)
+        if not prev_u or (v["h1b_approvals"], -len(v["name"])) > (prev_u["h1b_approvals"], -len(prev_u["name"])):
+            best_by_url[cu] = v
+
+    final_boards = sorted(best_by_url.values(), key=lambda x: (x["h1b_approvals"] > 0, x["total_jobs"]), reverse=True)
     h1b_matched = sum(1 for x in final_boards if x["h1b_approvals"] > 0)
     print(f"\n>>> Verified {len(final_boards)} active US Oracle Cloud HCM boards ({h1b_matched} confirmed USCIS H-1B sponsors!)")
 

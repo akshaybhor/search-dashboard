@@ -36,6 +36,8 @@
     --badge-smartrecruiters-bg: rgba(34, 211, 238, 0.12);
     --badge-rippling: #fb923c;
     --badge-rippling-bg: rgba(251, 146, 60, 0.12);
+    --badge-oraclehcm: #f43f5e;
+    --badge-oraclehcm-bg: rgba(244, 63, 94, 0.12);
     --badge-direct: #2dd4bf;
     --badge-direct-bg: rgba(45, 212, 191, 0.12);
   }
@@ -72,11 +74,12 @@
   .title-row p { margin: 0; color: var(--muted); font-size: 13px; }
 
   /* KPIs */
-  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 20px; }
   .kpi {
     background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
-    padding: 14px 16px; box-shadow: var(--shadow);
+    padding: 14px 16px; box-shadow: var(--shadow); cursor: pointer; transition: border-color 0.15s ease, transform 0.12s ease;
   }
+  .kpi:hover { border-color: var(--accent); transform: translateY(-1px); }
   .kpi .num { font-size: 24px; font-weight: 700; line-height: 1.1; color: var(--ink); }
   .kpi .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 5px; }
 
@@ -149,6 +152,7 @@
   .ats-icims { color: var(--badge-icims); background: var(--badge-icims-bg); border: 1px solid rgba(129, 140, 248, 0.25); }
   .ats-smartrecruiters { color: var(--badge-smartrecruiters); background: var(--badge-smartrecruiters-bg); border: 1px solid rgba(34, 211, 238, 0.25); }
   .ats-rippling { color: var(--badge-rippling); background: var(--badge-rippling-bg); border: 1px solid rgba(251, 146, 60, 0.25); }
+  .ats-oraclehcm { color: var(--badge-oraclehcm); background: var(--badge-oraclehcm-bg); border: 1px solid rgba(244, 63, 94, 0.25); }
   .ats-direct { color: var(--badge-direct); background: var(--badge-direct-bg); border: 1px solid rgba(45, 212, 191, 0.25); }
   .ats-other { color: var(--muted); background: var(--pill-bg); border: 1px solid var(--line); }
 
@@ -191,21 +195,25 @@
 
   <!-- KPIs -->
   <div class="kpis">
-    <div class="kpi">
+    <div class="kpi" onclick="filterByPlatform('ALL')">
       <div class="num" id="kpi-total">0</div>
       <div class="lbl">Total Companies</div>
     </div>
-    <div class="kpi">
+    <div class="kpi" onclick="filterByPlatform('Workday')">
       <div class="num" id="kpi-workday" style="color: var(--badge-workday);">0</div>
       <div class="lbl">Workday Portals</div>
     </div>
-    <div class="kpi">
+    <div class="kpi" onclick="filterByPlatform('Greenhouse')">
       <div class="num" id="kpi-greenhouse" style="color: var(--badge-greenhouse);">0</div>
       <div class="lbl">Greenhouse Boards</div>
     </div>
-    <div class="kpi">
+    <div class="kpi" onclick="filterByPlatform('Ashby')">
       <div class="num" id="kpi-ashby" style="color: var(--badge-ashby);">0</div>
       <div class="lbl">Ashby Portals</div>
+    </div>
+    <div class="kpi" onclick="filterByPlatform('OracleHCM')">
+      <div class="num" id="kpi-oraclehcm" style="color: var(--badge-oraclehcm);">0</div>
+      <div class="lbl">Oracle Cloud HCM</div>
     </div>
   </div>
 
@@ -219,6 +227,7 @@
       <option value="Greenhouse">Greenhouse</option>
       <option value="Lever">Lever</option>
       <option value="Ashby">Ashby</option>
+      <option value="OracleHCM">Oracle Cloud HCM</option>
       <option value="SmartRecruiters">SmartRecruiters</option>
       <option value="Rippling">Rippling</option>
       <option value="iCIMS">iCIMS</option>
@@ -262,6 +271,14 @@
 <script>
 let allCompanies = [];
 
+function filterByPlatform(platform) {
+  const sel = document.getElementById('platformFilter');
+  if (sel) {
+    sel.value = platform;
+    applyFilters();
+  }
+}
+
 function getAtsClass(ats) {
   const norm = (ats || '').toLowerCase();
   if (norm === 'workday') return 'ats-workday';
@@ -270,6 +287,7 @@ function getAtsClass(ats) {
   if (norm === 'ashby') return 'ats-ashby';
   if (norm === 'smartrecruiters') return 'ats-smartrecruiters';
   if (norm === 'rippling') return 'ats-rippling';
+  if (norm === 'oraclehcm') return 'ats-oraclehcm';
   if (norm === 'icims') return 'ats-icims';
   if (norm === 'direct' || norm === 'custom') return 'ats-direct';
   return 'ats-other';
@@ -371,17 +389,19 @@ function updateKPIs(companies) {
   document.getElementById('kpi-total').textContent = companies.length;
   document.getElementById('tab-count').textContent = companies.length;
 
-  let workday = 0, greenhouse = 0, ashby = 0;
+  let workday = 0, greenhouse = 0, ashby = 0, oraclehcm = 0;
   companies.forEach(c => {
     const a = (c.ats || '').toLowerCase();
     if (a === 'workday') workday++;
     else if (a === 'greenhouse') greenhouse++;
     else if (a === 'ashby') ashby++;
+    else if (a === 'oraclehcm') oraclehcm++;
   });
 
   document.getElementById('kpi-workday').textContent = workday;
   document.getElementById('kpi-greenhouse').textContent = greenhouse;
   document.getElementById('kpi-ashby').textContent = ashby;
+  document.getElementById('kpi-oraclehcm').textContent = oraclehcm;
 }
 
 function exportCsv() {
