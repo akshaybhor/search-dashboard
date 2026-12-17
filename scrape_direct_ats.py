@@ -680,6 +680,125 @@ def probe_rippling_company(company_name: str, slug: str, max_lookback_hours: int
     return jobs
 
 
+def probe_oracle_hcm_company(company_name: str, career_url: str, max_lookback_hours: int = 48) -> list[dict]:
+    """
+    Scrapes fresh US matching engineering roles from an Oracle Fusion Cloud HCM portal
+    via Oracle's unauthenticated Candidate Experience REST API (`recruitingCEJobRequisitions`).
+    Requires `expand=requisitionList.secondaryLocations` for Oracle to populate `requisitionList`.
+    """
+    parsed = urllib.parse.urlparse((career_url or "").strip())
+    if "oraclecloud.com" not in parsed.netloc.lower():
+        return []
+    m_site = re.search(r"/hcmUI/CandidateExperience/[^/]+/sites/([^/?#]+)", parsed.path, re.IGNORECASE)
+    if not m_site:
+        return []
+    host = f"{parsed.scheme or 'https'}://{parsed.netloc}"
+    site = m_site.group(1)
+
+    list_url = (
+        f"{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
+        f"?onlyData=true&expand=requisitionList.secondaryLocations"
+        f"&finder=findReqs;siteNumber={urllib.parse.quote(site)},limit=50,sortBy=POSTING_DATES_DESC"
+    )
+    req = urllib.request.Request(list_url, headers=HEADERS)
+    try:
+        with urllib.request.urlopen(req, timeout=14) as res:
+            data = json.loads(res.read().decode("utf-8", errors="replace"))
+    except Exception:
+        return []
+
+    items = data.get("items") or []
+    reqs = items[0].get("requisitionList") or [] if items else []
+    if not reqs:
+        return []
+
+    jobs = []
+    seen_urls = set()
+    now_utc = datetime.now(timezone.utc)
+
+    for r in reqs:
+        title = (r.get("Title") or "").strip()
+        rid = str(r.get("Id") or "").strip()
+        if not title or not rid:
+            continue
+
+        # US-only filter (Oracle provides ISO country code in PrimaryLocationCountry)
+        country = (r.get("PrimaryLocationCountry") or "").strip().upper()
+        location = (r.get("PrimaryLocation") or "").strip()
+        if country and country != "US":
+            continue
+        if not country and location and is_excluded_location(location):
+            continue
+        if location and is_excluded_location(location):
+            continue
+
+        if not is_mle_role(title):
+            continue
+        if EXCLUDED_SENIORITY_RE.search(title) or EXCLUDED_CLEARANCE_RE.search(title):
+            continue
+
+        posted_raw = (r.get("PostedDate") or "").strip()
+        pub_dt = None
+        if posted_raw:
+            try:
+                if len(posted_raw) == 10:
+                    pub_dt = datetime.strptime(posted_raw, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+                else:
+                    pub_dt = parse_iso_or_epoch_to_dt(posted_raw)
+            except Exception:
+                pub_dt = None
+
+        if max_lookback_hours > 0 and pub_dt:
+            # PostedDate is date-granular (YYYY-MM-DD), so allow +24h cushion for timezone boundary
+            age_h = (now_utc - pub_dt).total_seconds() / 3600.0
+            if age_h > (max_lookback_hours + 24):
+                continue
+
+        apply_url = f"{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{rid}"
+        if apply_url in seen_urls:
+            continue
+
+        # Lightweight detail check for clearance / non-sponsorship dealbreakers
+        try:
+            det_url = (
+                f"{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
+                f"?expand=all&onlyData=true&finder=ById;Id=%22{urllib.parse.quote(rid)}%22,siteNumber={urllib.parse.quote(site)}"
+            )
+            with urllib.request.urlopen(urllib.request.Request(det_url, headers=HEADERS), timeout=8) as dres:
+                det_data = json.loads(dres.read().decode("utf-8", errors="replace"))
+            ditems = det_data.get("items") or []
+            if ditems:
+                d0 = ditems[0]
+                raw_desc = " ".join(
+                    str(d0.get(k) or "")
+                    for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr")
+                )
+                plain_desc = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw_desc)).strip()
+                if plain_desc and (EXCLUDED_CLEARANCE_RE.search(plain_desc) or is_dealbreaker_role(title, plain_desc)):
+                    continue
+        except Exception:
+            pass
+
+        seen_urls.add(apply_url)
+        date_posted = pub_dt.strftime("%Y-%m-%d") if pub_dt else now_utc.strftime("%Y-%m-%d")
+        workplace = (r.get("WorkplaceType") or "").lower()
+        is_remote = bool("remote" in location.lower() or "remote" in title.lower() or "remote" in workplace)
+
+        jobs.append({
+            "company": company_name,
+            "title": title,
+            "location": location or "United States",
+            "url": apply_url,
+            "date_posted": date_posted,
+            "ats": "OracleHCM",
+            "remote": is_remote,
+            "direct_url": apply_url,
+            "source": "direct_ats",
+        })
+
+    return jobs
+
+
 def _probe_company_task(item: dict, lookback_hours: int) -> tuple[str, str, list[dict]]:
     """Helper to probe an individual company across its detected ATS platform."""
     c_name = item["name"]
@@ -700,6 +819,8 @@ def _probe_company_task(item: dict, lookback_hours: int) -> tuple[str, str, list
             found = probe_smartrecruiters_company(c_name, slug, max_lookback_hours=lookback_hours)
         elif ats == "Rippling":
             found = probe_rippling_company(c_name, slug, max_lookback_hours=lookback_hours)
+        elif ats == "OracleHCM":
+            found = probe_oracle_hcm_company(c_name, career_url, max_lookback_hours=lookback_hours)
     except Exception as e:
         pass
     return c_name, ats, found
@@ -708,7 +829,7 @@ def _probe_company_task(item: dict, lookback_hours: int) -> tuple[str, str, list
 def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> list[dict]:
     """
     Scans cataloged companies from companies.json, fetches fresh roles via direct APIs,
-    and merges them into all_jobs.json. Supports Greenhouse, Ashby, Lever, Workday, SmartRecruiters, and Rippling.
+    and merges them into all_jobs.json. Supports Greenhouse, Ashby, Lever, Workday, SmartRecruiters, Rippling, and OracleHCM.
     Uses ThreadPoolExecutor across 15 parallel workers for high throughput.
     If max_companies <= 0, scans all eligible companies in the directory.
     """
@@ -720,7 +841,7 @@ def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> 
         print("[Direct ATS] No companies found in companies.json.")
         return []
 
-    # Select candidate companies that use Greenhouse, Ashby, Lever, Workday, SmartRecruiters, or Rippling
+    # Select candidate companies that use Greenhouse, Ashby, Lever, Workday, SmartRecruiters, Rippling, or OracleHCM
     target_list = []
     for key, c in companies.items():
         c_name = c.get("name", key)
@@ -730,8 +851,8 @@ def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> 
         career_url = (c.get("career_url") or "").strip()
         if not career_url:
             continue
-        if ats in ("Greenhouse", "Ashby", "Lever", "Workday", "SmartRecruiters", "Rippling"):
-            if ats == "Workday":
+        if ats in ("Greenhouse", "Ashby", "Lever", "Workday", "SmartRecruiters", "Rippling", "OracleHCM"):
+            if ats in ("Workday", "OracleHCM"):
                 slug = ""
             elif ats == "Rippling":
                 m_rip = re.search(r"ats\.rippling\.com/(?:[a-z]{2}-[A-Z]{2}/)?([^/?#]+)", career_url, re.IGNORECASE)

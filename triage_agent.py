@@ -22,6 +22,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
@@ -45,7 +46,7 @@ GEMINI_FALLBACK_MODEL = "gemini-3.1-flash-lite"
 JD_MAX_CHARS = 6000
 # Direct page-fetch sources. LinkedIn is handled via its guest posting
 # endpoint and Indeed via the description the scraper saves — see fetch_jd().
-JD_FETCHABLE_ATS = {"Greenhouse", "Workday", "Phenom", "Lever", "Ashby", "Rippling"}
+JD_FETCHABLE_ATS = {"Greenhouse", "Workday", "Phenom", "Lever", "Ashby", "Rippling", "OracleHCM"}
 MODEL_TIMEOUT = 120   # seconds per model call (CLI path)
 FETCH_TIMEOUT = 15    # seconds per JD fetch
 
@@ -254,6 +255,35 @@ def fetch_jd(job: dict) -> str:
                     extracted = _extract_text(str(desc))
                     if extracted:
                         return extracted
+                except Exception:
+                    pass
+    if ats == "OracleHCM" or "oraclecloud.com/" in (job.get("url") or "").lower():
+        u = job.get("url", "")
+        m = re.search(
+            r"(https?://[^/]+oraclecloud\.com)/hcmUI/CandidateExperience/[^/]+/sites/([^/?#]+)/(?:job|requisitions/preview)/([^/?#]+)",
+            u,
+            re.IGNORECASE,
+        )
+        if m:
+            host, site, rid = m.group(1), m.group(2), m.group(3)
+            raw_json = _http_get(
+                f"{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
+                f"?expand=all&onlyData=true&finder=ById;Id=%22{urllib.parse.quote(rid)}%22,siteNumber={urllib.parse.quote(site)}"
+            )
+            if raw_json:
+                try:
+                    detail = json.loads(raw_json)
+                    items = detail.get("items") or []
+                    if items:
+                        d0 = items[0]
+                        raw_desc = "\n\n".join(
+                            str(d0.get(k) or "")
+                            for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr")
+                            if d0.get(k)
+                        )
+                        extracted = _extract_text(raw_desc)
+                        if extracted:
+                            return extracted
                 except Exception:
                     pass
     if ats not in JD_FETCHABLE_ATS:
@@ -765,6 +795,8 @@ def _job_ats_matches(job: dict, allowed_ats: set[str]) -> bool:
     if "lever" in allowed_ats and "lever.co" in url_val:
         return True
     if "rippling" in allowed_ats and "rippling.com" in url_val:
+        return True
+    if ("oraclehcm" in allowed_ats or "oracle_hcm" in allowed_ats or "oracle" in allowed_ats) and "oraclecloud.com" in url_val:
         return True
     if "workday" in allowed_ats and ("myworkdayjobs.com" in url_val or "myworkdaysite.com" in url_val or ".myworkday.com" in url_val):
         return True

@@ -524,6 +524,13 @@ def parse_ats_url(raw_url: str) -> tuple[str, str, str, str]:
         root = f"https://ats.rippling.com/{slug}/jobs"
         return u, "Rippling", root, slug
 
+    # 7. Oracle Cloud HCM (*.fa.*.oraclecloud.com/hcmUI/CandidateExperience/...)
+    if "oraclecloud.com" in host and "/hcmui/candidateexperience/" in u.lower():
+        m_site = re.search(r"/hcmUI/CandidateExperience/[^/]+/sites/([^/?#]+)", parsed.path, re.IGNORECASE)
+        site = m_site.group(1) if m_site else "CX"
+        root = f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/jobs"
+        return u, "OracleHCM", root, ""
+
     return "", "", "", ""
 
 
@@ -861,6 +868,10 @@ def enrich_jobs(all_jobs_path: str = None, max_known: int = 150, max_unknown: in
                 detected = "Lever"
             elif "smartrecruiters.com" in u_low:
                 detected = "SmartRecruiters"
+            elif "ats.rippling.com" in u_low:
+                detected = "Rippling"
+            elif "oraclecloud.com" in u_low and "/hcmui/candidateexperience/" in u_low:
+                detected = "OracleHCM"
             if detected:
                 j["direct_url"] = url
                 j["ats"] = detected
