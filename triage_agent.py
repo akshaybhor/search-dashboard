@@ -45,7 +45,7 @@ GEMINI_FALLBACK_MODEL = "gemini-3.1-flash-lite"
 JD_MAX_CHARS = 6000
 # Direct page-fetch sources. LinkedIn is handled via its guest posting
 # endpoint and Indeed via the description the scraper saves — see fetch_jd().
-JD_FETCHABLE_ATS = {"Greenhouse", "Workday", "Phenom", "Lever", "Ashby"}
+JD_FETCHABLE_ATS = {"Greenhouse", "Workday", "Phenom", "Lever", "Ashby", "Rippling"}
 MODEL_TIMEOUT = 120   # seconds per model call (CLI path)
 FETCH_TIMEOUT = 15    # seconds per JD fetch
 
@@ -234,6 +234,28 @@ def fetch_jd(job: dict) -> str:
         markup = re.search(
             r'show-more-less-html__markup[^>]*>(.*?)</div>', html, re.DOTALL)
         return _extract_text(markup.group(1) if markup else "")
+    if ats == "Rippling" or "ats.rippling.com/" in (job.get("url") or "").lower():
+        m = re.search(
+            r"ats\.rippling\.com/(?:[a-z]{2}-[A-Z]{2}/)?([^/?#]+)/jobs/([^/?#]+)",
+            job.get("url", ""),
+            re.IGNORECASE,
+        )
+        if m:
+            slug, job_uuid = m.group(1), m.group(2)
+            raw_json = _http_get(
+                f"https://api.rippling.com/platform/api/ats/v1/board/{slug}/jobs/{job_uuid}"
+            )
+            if raw_json:
+                try:
+                    detail = json.loads(raw_json)
+                    desc = detail.get("description") or ""
+                    if isinstance(desc, dict):
+                        desc = " ".join(str(v) for v in desc.values() if isinstance(v, str))
+                    extracted = _extract_text(str(desc))
+                    if extracted:
+                        return extracted
+                except Exception:
+                    pass
     if ats not in JD_FETCHABLE_ATS:
         return ""
     return _extract_text(_http_get(job["url"]))

@@ -608,6 +608,7 @@ def probe_rippling_company(company_name: str, slug: str, max_lookback_hours: int
         return []
 
     jobs = []
+    seen_urls = set()
     for item in postings:
         if not isinstance(item, dict):
             continue
@@ -626,10 +627,10 @@ def probe_rippling_company(company_name: str, slug: str, max_lookback_hours: int
         apply_url = (item.get("url") or "").strip()
         if not apply_url and job_uuid:
             apply_url = f"https://ats.rippling.com/{slug}/jobs/{job_uuid}"
-        if not apply_url:
+        if not apply_url or apply_url in seen_urls:
             continue
 
-        # Fetch detail JSON only for matching US-tech roles to enforce exact createdOn freshness & description filters
+        # Fetch detail JSON only for matching US-tech roles to enforce exact createdOn freshness, workLocations & description filters
         pub_dt = None
         if job_uuid:
             detail_url = f"{list_url}/{urllib.parse.quote(job_uuid)}"
@@ -640,11 +641,18 @@ def probe_rippling_company(company_name: str, slug: str, max_lookback_hours: int
                 if isinstance(detail, dict):
                     if detail.get("activeJobApplication") is False or detail.get("unlistedFromSearch") is True:
                         continue
+                    work_locs = [
+                        (x.get("label") if isinstance(x, dict) else str(x)).strip()
+                        for x in (detail.get("workLocations") or [])
+                        if x
+                    ]
+                    if work_locs and all(is_excluded_location(loc) for loc in work_locs):
+                        continue
                     pub_dt = parse_iso_or_epoch_to_dt(detail.get("createdOn"))
                     raw_desc = detail.get("description") or ""
                     if isinstance(raw_desc, dict):
                         raw_desc = " ".join(str(v) for v in raw_desc.values() if isinstance(v, str))
-                    plain_desc = re.sub(r"<[^>]+>", " ", str(raw_desc))
+                    plain_desc = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", str(raw_desc))).strip()
                     if plain_desc and (EXCLUDED_CLEARANCE_RE.search(plain_desc) or is_dealbreaker_role(title, plain_desc)):
                         continue
             except Exception:
@@ -653,6 +661,7 @@ def probe_rippling_company(company_name: str, slug: str, max_lookback_hours: int
         if max_lookback_hours > 0 and (not pub_dt or not is_job_fresh(pub_dt, max_lookback_hours)):
             continue
 
+        seen_urls.add(apply_url)
         date_posted = pub_dt.strftime("%Y-%m-%d") if pub_dt else datetime.now(timezone.utc).strftime("%Y-%m-%d")
         is_remote = bool("remote" in location.lower() or "remote" in title.lower())
 
@@ -725,7 +734,7 @@ def run_direct_ats_scraper(lookback_hours: int = 48, max_companies: int = 0) -> 
             if ats == "Workday":
                 slug = ""
             elif ats == "Rippling":
-                m_rip = re.search(r"ats\.rippling\.com/([^/?#]+)", career_url, re.IGNORECASE)
+                m_rip = re.search(r"ats\.rippling\.com/(?:[a-z]{2}-[A-Z]{2}/)?([^/?#]+)", career_url, re.IGNORECASE)
                 slug = m_rip.group(1) if m_rip else ""
             else:
                 slug = career_url.rstrip("/").split("/")[-1]
