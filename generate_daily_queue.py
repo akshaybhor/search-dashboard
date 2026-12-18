@@ -60,6 +60,8 @@ def get_effective_direct_url(job: dict) -> tuple[str, str]:
             return candidate, "SmartRecruiters"
         if "rippling.com" in c_low:
             return candidate, "Rippling"
+        if "oraclecloud.com" in c_low and "/hcmui/candidateexperience/" in c_low:
+            return candidate, "OracleHCM"
 
     if "greenhouse" in ats_field and ("boards.greenhouse.io" in u or "job-boards.greenhouse.io" in u):
         return u, "Greenhouse"
@@ -73,6 +75,8 @@ def get_effective_direct_url(job: dict) -> tuple[str, str]:
         return u, "SmartRecruiters"
     if "rippling" in ats_field and "rippling.com" in u.lower():
         return u, "Rippling"
+    if "oracle" in ats_field and "oraclecloud.com" in u.lower():
+        return u, "OracleHCM"
 
     # Direct company career site or generic ATS (Universal form engine)
     for candidate in [d_url, u]:
@@ -326,6 +330,7 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48, allowed_ats: set
     lever_jobs = []
     smartrecruiters_jobs = []
     rippling_jobs = []
+    oraclehcm_jobs = []
     universal_jobs = []
     seen_urls = set()
 
@@ -401,14 +406,16 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48, allowed_ats: set
             smartrecruiters_jobs.append(item)
         elif ats == "Rippling":
             rippling_jobs.append(item)
+        elif ats == "OracleHCM":
+            oraclehcm_jobs.append(item)
         elif ats == "Universal":
             universal_jobs.append(item)
 
-    for grp in (greenhouse_jobs, ashby_jobs, workday_jobs, lever_jobs, smartrecruiters_jobs, rippling_jobs, universal_jobs):
+    for grp in (greenhouse_jobs, ashby_jobs, workday_jobs, lever_jobs, smartrecruiters_jobs, rippling_jobs, oraclehcm_jobs, universal_jobs):
         grp.sort(key=_fresh_priority_sort_key, reverse=True)
 
     all_eligible = sorted(
-        greenhouse_jobs + ashby_jobs + workday_jobs + lever_jobs + smartrecruiters_jobs + rippling_jobs + universal_jobs,
+        greenhouse_jobs + ashby_jobs + workday_jobs + lever_jobs + smartrecruiters_jobs + rippling_jobs + oraclehcm_jobs + universal_jobs,
         key=_fresh_priority_sort_key,
         reverse=True,
     )
@@ -428,6 +435,7 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48, allowed_ats: set
             "lever_count": len(lever_jobs),
             "smartrecruiters_count": len(smartrecruiters_jobs),
             "rippling_count": len(rippling_jobs),
+            "oraclehcm_count": len(oraclehcm_jobs),
             "universal_count": len(universal_jobs),
         },
         "greenhouse": greenhouse_jobs,
@@ -436,6 +444,7 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48, allowed_ats: set
         "lever": lever_jobs,
         "smartrecruiters": smartrecruiters_jobs,
         "rippling": rippling_jobs,
+        "oraclehcm": oraclehcm_jobs,
         "universal": universal_jobs,
         "all": all_eligible,
     }
@@ -527,6 +536,7 @@ def main():
     print(f"     - Lever:           {queue['summary']['lever_count']}")
     print(f"     - SmartRecruiters: {queue['summary']['smartrecruiters_count']}")
     print(f"     - Rippling:        {queue['summary']['rippling_count']}")
+    print(f"     - OracleHCM:       {queue['summary']['oraclehcm_count']}")
     print(f"     - Universal:       {queue['summary']['universal_count']}")
     print(f"   • Files created: {out_json}, {out_txt}")
 
