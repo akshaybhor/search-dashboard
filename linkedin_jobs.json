@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-20 05:22 UTC",
+  "scraped_at": "2026-12-20 07:08 UTC",
   "total": 49,
-  "new_count": 45,
+  "new_count": 6,
   "jobs": [
     {
       "company": "Virtusa",
@@ -40,15 +40,6 @@
       "remote": false
     },
     {
-      "company": "State Street",
-      "title": "Software Engineer II - Java, Officer",
-      "location": "Burlington, MA",
-      "url": "https://www.linkedin.com/jobs/view/4498210785/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "JPMorganChase",
       "title": "Java Software Engineer II",
       "location": "Newark, DE",
@@ -62,15 +53,6 @@
       "title": "Senior Software Engineer - Confluent, Product Security Access Management",
       "location": "Lowell, MA",
       "url": "https://www.linkedin.com/jobs/view/4502807744/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Deloitte",
-      "title": "Lead Appian Software Engineer",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4504391222/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
@@ -139,15 +121,6 @@
       "remote": false
     },
     {
-      "company": "Nord Resume",
-      "title": "Senior Software Engineer - Perception",
-      "location": "Denver, CO",
-      "url": "https://www.linkedin.com/jobs/view/4504393130/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "MetroStar",
       "title": "Cloud Engineer (6851)",
       "location": "Reston, VA",
@@ -202,22 +175,13 @@
       "remote": false
     },
     {
-      "company": "Base-2 Solutions",
-      "title": "DevOps Engineer 3",
-      "location": "Reston, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503390673/",
+      "company": "Aerospike",
+      "title": "Site Reliability Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4504396555/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Base-2 Solutions",
-      "title": "Sr. DevSecOps Engineer 5",
-      "location": "Reston, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503383944/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
+      "remote": true
     },
     {
       "company": "Lucid Computing",
@@ -245,6 +209,15 @@
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
+    },
+    {
+      "company": "Target",
+      "title": "Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)",
+      "location": "Brooklyn Park, MN",
+      "url": "https://www.linkedin.com/jobs/view/4504392598/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "remote": true
     },
     {
       "company": "Virtusa",
@@ -292,6 +265,24 @@
       "remote": false
     },
     {
+      "company": "Aquent",
+      "title": "Manufacturing Data Engineer [AQ-31667]",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502595113/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Qcells North America",
+      "title": "Application Engineer",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503600397/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Meta",
       "title": "Software Engineer, Machine Learning",
       "location": "Burlingame, CA",
@@ -314,15 +305,6 @@
       "title": "Senior Lead Software Engineer",
       "location": "New York, NY",
       "url": "https://www.linkedin.com/jobs/view/4502816358/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Lead Software Engineer",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4502807727/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
@@ -373,19 +355,37 @@
       "remote": false
     },
     {
-      "company": "Target",
-      "title": "Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)",
-      "location": "Brooklyn Park, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504392598/",
+      "company": "ARCHEIOTHIKI SA",
+      "title": "Senior Backend Engineer (Go)",
+      "location": "Athens Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4504397538/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
-      "remote": true
+      "remote": false
+    },
+    {
+      "company": "Andrew Paulsen",
+      "title": "Senior LLM Engineer \u2013 Model Training & Deployment",
+      "location": "Prague Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4502820242/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "remote": false
     },
     {
       "company": "Virtusa",
       "title": "Lead Software Engineer",
       "location": "Alpharetta, GA",
       "url": "https://www.linkedin.com/jobs/view/4502820145/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Leap Metrics",
+      "title": "Senior Software Engineer",
+      "location": "Dallas-Fort Worth Metroplex",
+      "url": "https://www.linkedin.com/jobs/view/4500065980/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
@@ -400,10 +400,10 @@
       "remote": false
     },
     {
-      "company": "Leap Metrics",
-      "title": "Senior Software Engineer",
-      "location": "Dallas-Fort Worth Metroplex",
-      "url": "https://www.linkedin.com/jobs/view/4500065980/",
+      "company": "Cisco",
+      "title": "Software Development Engineer Hybrid North Carolina",
+      "location": "Durham, NC",
+      "url": "https://www.linkedin.com/jobs/view/4504395532/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
@@ -447,406 +447,55 @@
   ],
   "new_jobs": [
     {
-      "company": "Virtusa",
-      "title": "Software Engineer",
-      "location": "Hartford, CT",
-      "url": "https://www.linkedin.com/jobs/view/4502822009/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Software Engineer",
-      "location": "Hartford, CT",
-      "url": "https://www.linkedin.com/jobs/view/4502821099/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Software Engineer",
-      "location": "Hartford, CT",
-      "url": "https://www.linkedin.com/jobs/view/4502808647/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Software Engineer",
-      "location": "Hartford, CT",
-      "url": "https://www.linkedin.com/jobs/view/4502805784/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "JPMorganChase",
-      "title": "Java Software Engineer II",
-      "location": "Newark, DE",
-      "url": "https://www.linkedin.com/jobs/view/4504502147/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "IBM",
-      "title": "Senior Software Engineer - Confluent, Product Security Access Management",
-      "location": "Lowell, MA",
-      "url": "https://www.linkedin.com/jobs/view/4502807744/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "ScaleDown",
-      "title": "Platform Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502810490/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "MetroStar",
-      "title": "Sr. Systems Engineer II (6891)",
-      "location": "Washington, DC",
-      "url": "https://www.linkedin.com/jobs/view/4502817275/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Base-2 Solutions",
-      "title": "GPU Systems Engineer 3",
-      "location": "Bethesda, MD",
-      "url": "https://www.linkedin.com/jobs/view/4503394560/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Base-2 Solutions",
-      "title": "GPU Systems Engineer 4",
-      "location": "Bethesda, MD",
-      "url": "https://www.linkedin.com/jobs/view/4503395506/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, AI Kernels & Performance Optimization \u2014 MTIA Software (Technical Leadership)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502813477/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Systems ML - AI Compilers",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502803833/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Zilliz",
-      "title": "Senior Software Engineer, Vector Index Research",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504383757/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "MetroStar",
-      "title": "Cloud Engineer (6851)",
-      "location": "Reston, VA",
-      "url": "https://www.linkedin.com/jobs/view/4502803763/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Zilliz",
-      "title": "Senior Software Engineer, Cloud Platform",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504382844/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Senior Software Engineer",
-      "location": "Indianapolis, IN",
-      "url": "https://www.linkedin.com/jobs/view/4502800816/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Lead Software Engineer",
-      "location": "New York, United States",
-      "url": "https://www.linkedin.com/jobs/view/4502812447/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "ScaleDown",
-      "title": "DevOps Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502811477/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "MetroStar",
-      "title": "Sr. DevSecOps Engineer I (6724)",
-      "location": "Reston, VA",
-      "url": "https://www.linkedin.com/jobs/view/4502821043/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Base-2 Solutions",
-      "title": "DevOps Engineer 3",
-      "location": "Reston, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503390673/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Base-2 Solutions",
-      "title": "Sr. DevSecOps Engineer 5",
-      "location": "Reston, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503383944/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Lucid Computing",
-      "title": "Platform Engineering Lead",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504390539/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Target",
-      "title": "Lead Data Engineer - Finance Tech",
-      "location": "Brooklyn Park, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504386735/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Lead Software Engineer",
-      "location": "Pittsburgh, PA",
-      "url": "https://www.linkedin.com/jobs/view/4502805790/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Senior Software Engineer",
-      "location": "Irving, TX",
-      "url": "https://www.linkedin.com/jobs/view/4502814419/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Systems ML - AI Compilers",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502814447/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, AI Kernels & Performance Optimization \u2014 MTIA Software (Technical Leadership)",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502819185/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "RGP",
-      "title": "Senior Data Engineer Consultant",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472105153/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Machine Learning",
-      "location": "Burlingame, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502818310/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Senior Software Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502810509/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Senior Lead Software Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502816358/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Lead Software Engineer",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4502807727/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Senior Software Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502813456/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Lead Software Engineer",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4502821110/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "AI Engineer",
-      "location": "Piscataway, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4502816355/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Systems ML - AI Compilers",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4502809544/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Machine Learning",
-      "location": "Redmond, WA",
-      "url": "https://www.linkedin.com/jobs/view/4502800839/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Target",
-      "title": "Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)",
-      "location": "Brooklyn Park, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504392598/",
+      "company": "Aerospike",
+      "title": "Site Reliability Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4504396555/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": true
     },
     {
-      "company": "Virtusa",
-      "title": "Lead Software Engineer",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4502820145/",
+      "company": "Aquent",
+      "title": "Manufacturing Data Engineer [AQ-31667]",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502595113/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Virtusa",
-      "title": "Senior Lead Software Engineer",
-      "location": "Irving, TX",
-      "url": "https://www.linkedin.com/jobs/view/4502599984/",
+      "company": "Qcells North America",
+      "title": "Application Engineer",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503600397/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Leap Metrics",
-      "title": "Senior Software Engineer",
-      "location": "Dallas-Fort Worth Metroplex",
-      "url": "https://www.linkedin.com/jobs/view/4500065980/",
+      "company": "ARCHEIOTHIKI SA",
+      "title": "Senior Backend Engineer (Go)",
+      "location": "Athens Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4504397538/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Virtusa",
-      "title": "Lead Software Engineer",
-      "location": "Raleigh, NC",
-      "url": "https://www.linkedin.com/jobs/view/4502599982/",
+      "company": "Andrew Paulsen",
+      "title": "Senior LLM Engineer \u2013 Model Training & Deployment",
+      "location": "Prague Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4502820242/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Virtusa",
-      "title": "Lead Software Engineer",
-      "location": "Phoenix, AZ",
-      "url": "https://www.linkedin.com/jobs/view/4502810514/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Senior Data Engineer",
-      "location": "Phoenix, AZ",
-      "url": "https://www.linkedin.com/jobs/view/4502821103/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Virtusa",
-      "title": "Senior Software Engineer",
-      "location": "Indianapolis, IN",
-      "url": "https://www.linkedin.com/jobs/view/4502810507/",
+      "company": "Cisco",
+      "title": "Software Development Engineer Hybrid North Carolina",
+      "location": "Durham, NC",
+      "url": "https://www.linkedin.com/jobs/view/4504395532/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "remote": false
