@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 19:11 UTC",
-  "total_companies": 4904,
+  "updated_at": "2026-12-21 20:29 UTC",
+  "total_companies": 4905,
   "companies": {
     "0x": {
       "name": "0x",
@@ -72,7 +72,7 @@
       "ats": "Ashby",
       "first_seen": "2026-11-17",
       "last_seen": "2026-12-20",
-      "total_jobs_seen": 12
+      "total_jobs_seen": 13
     },
     "23andme": {
       "name": "23andMe",
@@ -162,13 +162,13 @@
       "last_seen": "2026-11-14",
       "total_jobs_seen": 1
     },
-    "8451°": {
-      "name": "84.51°",
+    "8451\u00b0": {
+      "name": "84.51\u00b0",
       "career_url": "https://job-boards.greenhouse.io/8451",
       "ats": "Greenhouse",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
-      "total_jobs_seen": 36
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 37
     },
     "8th-light": {
       "name": "8th Light",
@@ -328,7 +328,7 @@
       "ats": "SmartRecruiters",
       "first_seen": "2026-10-30",
       "last_seen": "2026-12-20",
-      "total_jobs_seen": 145
+      "total_jobs_seen": 146
     },
     "abby-care": {
       "name": "Abby Care",
@@ -831,8 +831,8 @@
       "career_url": "https://aep.wd1.myworkdayjobs.com/aepcareersite",
       "ats": "Workday",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 14
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 15
     },
     "aera-technology": {
       "name": "Aera Technology",
@@ -1231,8 +1231,8 @@
       "career_url": "https://jobs.lever.co/ajax",
       "ats": "Lever",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-02",
-      "total_jobs_seen": 42
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 43
     },
     "aka": {
       "name": "aka",
@@ -1583,8 +1583,8 @@
       "career_url": "https://ally.wd1.myworkdayjobs.com/Ally",
       "ats": "Workday",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 5
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 8
     },
     "ally-financial": {
       "name": "Ally Financial",
@@ -1711,8 +1711,8 @@
       "career_url": "https://amainc.wd12.myworkdayjobs.com/ama_careers",
       "ats": "Workday",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 44
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 45
     },
     "ambarella": {
       "name": "Ambarella",
@@ -1792,7 +1792,7 @@
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-20",
-      "total_jobs_seen": 63
+      "total_jobs_seen": 64
     },
     "american-housing": {
       "name": "American Housing",
@@ -2616,7 +2616,15 @@
       "ats": "Workday",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 124
+      "total_jobs_seen": 125
+    },
+    "argano": {
+      "name": "Argano",
+      "career_url": "https://fa-eyau-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+      "ats": "OracleHCM",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 1
     },
     "aries-solutions-intl": {
       "name": "Aries Solutions Intl Inc",
@@ -3007,8 +3015,8 @@
       "career_url": "https://asml.wd3.myworkdayjobs.com/asmlext1",
       "ats": "Workday",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19",
-      "total_jobs_seen": 888
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 889
     },
     "aspca": {
       "name": "Aspca",
@@ -4151,8 +4159,8 @@
       "career_url": "https://jobs.ashbyhq.com/base-power",
       "ats": "Ashby",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
-      "total_jobs_seen": 306
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 324
     },
     "basecamp-research": {
       "name": "Basecamp Research",
@@ -4776,7 +4784,7 @@
       "ats": "Ashby",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 243
+      "total_jobs_seen": 250
     },
     "bjs-wholesale-club": {
       "name": "BJ's Wholesale Club",
@@ -5336,7 +5344,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-11",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 270
+      "total_jobs_seen": 272
     },
     "boston-properties": {
       "name": "Boston Properties",
@@ -5911,8 +5919,8 @@
       "career_url": "https://jobs.lever.co/businesswire",
       "ats": "Lever",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "total_jobs_seen": 6
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 7
     },
     "buspatrol": {
       "name": "Buspatrol",
@@ -6135,8 +6143,8 @@
       "career_url": "https://cambiahealth.wd504.myworkdayjobs.com/external",
       "ats": "Workday",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "total_jobs_seen": 15
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 16
     },
     "cambio": {
       "name": "Cambio",
@@ -6815,8 +6823,8 @@
       "career_url": "https://myhrabc.wd5.myworkdayjobs.com/global",
       "ats": "Workday",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-12",
-      "total_jobs_seen": 76
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 77
     },
     "cengage": {
       "name": "Cengage",
@@ -6855,8 +6863,8 @@
       "career_url": "https://jobs.ashbyhq.com/centerfield",
       "ats": "Ashby",
       "first_seen": "2026-10-18",
-      "last_seen": "2026-10-18",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 2
     },
     "centralreach": {
       "name": "CentralReach",
@@ -7024,7 +7032,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 131
+      "total_jobs_seen": 134
     },
     "championx": {
       "name": "ChampionX",
@@ -7263,8 +7271,8 @@
       "career_url": "https://cigna.wd5.myworkdayjobs.com/cignacareers",
       "ats": "Workday",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-10",
-      "total_jobs_seen": 6
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 7
     },
     "cin7": {
       "name": "Cin7",
@@ -7279,8 +7287,8 @@
       "career_url": "https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens",
       "ats": "Workday",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 4
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 5
     },
     "cinder": {
       "name": "Cinder",
@@ -7584,7 +7592,7 @@
       "ats": "Ashby",
       "first_seen": "2026-11-15",
       "last_seen": "2026-12-20",
-      "total_jobs_seen": 878
+      "total_jobs_seen": 883
     },
     "clerk": {
       "name": "Clerk",
@@ -8616,7 +8624,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-15",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 81
+      "total_jobs_seen": 82
     },
     "copilot-money": {
       "name": "Copilot Money",
@@ -8743,8 +8751,8 @@
       "career_url": "https://costar.wd1.myworkdayjobs.com/costarcareers",
       "ats": "Workday",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 440
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 442
     },
     "costar-group": {
       "name": "CoStar Group",
@@ -9874,8 +9882,8 @@
       "last_seen": "2026-11-29",
       "total_jobs_seen": 1
     },
-    "dept®": {
-      "name": "DEPT®",
+    "dept\u00ae": {
+      "name": "DEPT\u00ae",
       "career_url": "https://job-boards.greenhouse.io/dept",
       "ats": "Greenhouse",
       "first_seen": "2026-11-28",
@@ -10362,6 +10370,14 @@
       "last_seen": "2026-12-16",
       "total_jobs_seen": 1
     },
+    "dollar-general": {
+      "name": "Dollar General",
+      "career_url": "https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+      "ats": "OracleHCM",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 1
+    },
     "doma-technology": {
       "name": "Doma Technology LLC",
       "career_url": "https://job-boards.greenhouse.io/doma",
@@ -10615,8 +10631,8 @@
       "career_url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 42
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 43
     },
     "dtn": {
       "name": "DTN",
@@ -11376,7 +11392,7 @@
       "ats": "Workday",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 130
+      "total_jobs_seen": 131
     },
     "enable-dental": {
       "name": "Enable Dental",
@@ -11767,8 +11783,8 @@
       "career_url": "https://equiniti.wd3.myworkdayjobs.com/opportunities",
       "ats": "Workday",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-04",
-      "total_jobs_seen": 7
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 8
     },
     "equinix": {
       "name": "Equinix",
@@ -11831,8 +11847,8 @@
       "career_url": "https://job-boards.greenhouse.io/nextinsurance66",
       "ats": "Greenhouse",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-16",
-      "total_jobs_seen": 16
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 17
     },
     "eridan": {
       "name": "Eridan",
@@ -12594,8 +12610,8 @@
       "last_seen": "2026-12-17",
       "total_jobs_seen": 46
     },
-    "fermàt": {
-      "name": "FERMÀT",
+    "ferm\u00e0t": {
+      "name": "FERM\u00c0T",
       "career_url": "https://job-boards.greenhouse.io/fermat",
       "ats": "Greenhouse",
       "first_seen": "2026-11-28",
@@ -13359,8 +13375,8 @@
       "career_url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
-      "total_jobs_seen": 91
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 92
     },
     "forerunner": {
       "name": "Forerunner",
@@ -14103,8 +14119,8 @@
       "career_url": "https://ats.rippling.com/galtrasolutions/jobs",
       "ats": "Rippling",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 3
     },
     "galvanick": {
       "name": "Galvanick",
@@ -14288,7 +14304,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 27
+      "total_jobs_seen": 28
     },
     "geico": {
       "name": "GEICO",
@@ -14479,8 +14495,8 @@
       "career_url": "https://ats.rippling.com/genlogs-corporation/jobs",
       "ats": "Rippling",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 3
     },
     "genpt": {
       "name": "Genpt",
@@ -14784,7 +14800,7 @@
       "ats": "Ashby",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-20",
-      "total_jobs_seen": 33
+      "total_jobs_seen": 35
     },
     "gnw": {
       "name": "Gnw",
@@ -14911,8 +14927,8 @@
       "career_url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/jobs",
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 46
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 49
     },
     "gong": {
       "name": "Gong",
@@ -15368,7 +15384,7 @@
       "ats": "Workday",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 69
+      "total_jobs_seen": 72
     },
     "gridcare": {
       "name": "Gridcare",
@@ -15592,7 +15608,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 41
+      "total_jobs_seen": 42
     },
     "haize-labs": {
       "name": "Haize Labs",
@@ -15752,7 +15768,7 @@
       "ats": "SmartRecruiters",
       "first_seen": "2026-10-30",
       "last_seen": "2026-12-20",
-      "total_jobs_seen": 24
+      "total_jobs_seen": 25
     },
     "harvey": {
       "name": "Harvey",
@@ -16216,7 +16232,7 @@
       "ats": "Workday",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 95
+      "total_jobs_seen": 96
     },
     "highnote": {
       "name": "Highnote",
@@ -16383,8 +16399,8 @@
       "career_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 2
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 3
     },
     "home-chef": {
       "name": "Home Chef",
@@ -16415,8 +16431,8 @@
       "career_url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot",
       "ats": "Workday",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 27
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 28
     },
     "hone-health": {
       "name": "Hone Health",
@@ -16527,8 +16543,8 @@
       "career_url": "https://jobs.ashbyhq.com/horizon3ai",
       "ats": "Ashby",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-07",
-      "total_jobs_seen": 38
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 39
     },
     "hormel-foods": {
       "name": "Hormel Foods",
@@ -16999,8 +17015,8 @@
       "career_url": "https://igsenergy.wd1.myworkdayjobs.com/igs",
       "ats": "Workday",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 2
     },
     "iheartmedia": {
       "name": "iHeartMedia",
@@ -17242,8 +17258,8 @@
       "last_seen": "2026-11-29",
       "total_jobs_seen": 1
     },
-    "industrial-technology-research-institute-itri工業技術研究院-工研院": {
-      "name": "Industrial Technology Research Institute (ITRI)(工業技術研究院, 工研院)",
+    "industrial-technology-research-institute-itri\u5de5\u696d\u6280\u8853\u7814\u7a76\u9662-\u5de5\u7814\u9662": {
+      "name": "Industrial Technology Research Institute (ITRI)(\u5de5\u696d\u6280\u8853\u7814\u7a76\u9662, \u5de5\u7814\u9662)",
       "career_url": "https://job-boards.greenhouse.io/industrial",
       "ats": "Greenhouse",
       "first_seen": "2026-11-09",
@@ -17335,8 +17351,8 @@
       "career_url": "https://jobs.ashbyhq.com/influxdata",
       "ats": "Ashby",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 2
     },
     "infosmart": {
       "name": "InfoSmart Technologies, Inc",
@@ -17767,16 +17783,16 @@
       "career_url": "https://jobs.smartrecruiters.com/intuitive",
       "ats": "SmartRecruiters",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 113
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 116
     },
     "intuitive-machines": {
       "name": "Intuitive Machines",
       "career_url": "https://jobs.smartrecruiters.com/intuitive",
       "ats": "SmartRecruiters",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 113
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 116
     },
     "inversion": {
       "name": "Inversion",
@@ -17839,8 +17855,8 @@
       "career_url": "https://jobs.lever.co/ion",
       "ats": "Lever",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 27
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 28
     },
     "ionq": {
       "name": "IonQ",
@@ -18273,6 +18289,14 @@
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
       "total_jobs_seen": 9
+    },
+    "jp-morgan-chase": {
+      "name": "JP Morgan Chase",
+      "career_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
+      "ats": "OracleHCM",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 5
     },
     "jrc-careers": {
       "name": "JRC Careers",
@@ -18727,8 +18751,8 @@
       "career_url": "https://kiongroup.wd3.myworkdayjobs.com/kiongroup",
       "ats": "Workday",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19",
-      "total_jobs_seen": 195
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 196
     },
     "kira": {
       "name": "Kira",
@@ -19087,8 +19111,8 @@
       "career_url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 2
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 3
     },
     "krollbondratingagency": {
       "name": "KBRA (Kroll Bond Rating Agency)",
@@ -19279,8 +19303,8 @@
       "career_url": "https://job-boards.greenhouse.io/latitude",
       "ats": "Greenhouse",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-02",
-      "total_jobs_seen": 29
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 30
     },
     "latitude-global": {
       "name": "Latitude Global",
@@ -21127,8 +21151,8 @@
       "career_url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 2
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 3
     },
     "mcaconnect": {
       "name": "Mcaconnect",
@@ -22375,8 +22399,8 @@
       "career_url": "https://jobs.ashbyhq.com/moss",
       "ats": "Ashby",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 2
     },
     "motherduck": {
       "name": "Motherduck",
@@ -22471,8 +22495,8 @@
       "career_url": "https://msd.wd5.myworkdayjobs.com/searchjobs",
       "ats": "Workday",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-10",
-      "total_jobs_seen": 5
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 6
     },
     "msg-entertainment": {
       "name": "MSG Entertainment Holdings, LLC",
@@ -22863,8 +22887,8 @@
       "career_url": "https://jobs.smartrecruiters.com/NBCUniversal3",
       "ats": "SmartRecruiters",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
-      "total_jobs_seen": 523
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 524
     },
     "ncino": {
       "name": "nCino",
@@ -23143,8 +23167,8 @@
       "career_url": "https://ntst.wd1.myworkdayjobs.com/careers",
       "ats": "Workday",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
-      "total_jobs_seen": 39
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 40
     },
     "netspend": {
       "name": "Netspend",
@@ -23704,7 +23728,7 @@
       "ats": "Ashby",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 2
+      "total_jobs_seen": 3
     },
     "northbeam": {
       "name": "Northbeam",
@@ -23736,7 +23760,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 506
+      "total_jobs_seen": 512
     },
     "northwell-health": {
       "name": "Northwell Health",
@@ -23906,8 +23930,8 @@
       "last_seen": "2026-11-18",
       "total_jobs_seen": 1
     },
-    "noïa-labs": {
-      "name": "Noïa Labs",
+    "no\u00efa-labs": {
+      "name": "No\u00efa Labs",
       "career_url": "https://jobs.ashbyhq.com/noialabs",
       "ats": "Ashby",
       "first_seen": "2026-12-16",
@@ -24919,7 +24943,7 @@
       "career_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/jobs",
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "total_jobs_seen": 108
     },
     "oratomic": {
@@ -25034,8 +25058,8 @@
       "last_seen": "2026-12-16",
       "total_jobs_seen": 1
     },
-    "orum-🥇": {
-      "name": "Orum 🥇",
+    "orum-\ud83e\udd47": {
+      "name": "Orum \ud83e\udd47",
       "career_url": "https://jobs.ashbyhq.com/orum",
       "ats": "Ashby",
       "first_seen": "2026-11-20",
@@ -25983,16 +26007,16 @@
       "career_url": "https://job-boards.greenhouse.io/peloton",
       "ats": "Greenhouse",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 29
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 31
     },
     "peloton-interactive": {
       "name": "Peloton Interactive",
       "career_url": "https://job-boards.greenhouse.io/peloton",
       "ats": "Greenhouse",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 16
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 18
     },
     "pendar": {
       "name": "Pendar Technologies",
@@ -26256,7 +26280,7 @@
       "ats": "Ashby",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 3
+      "total_jobs_seen": 4
     },
     "pfizer": {
       "name": "Pfizer",
@@ -26376,7 +26400,7 @@
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-19",
-      "total_jobs_seen": 38
+      "total_jobs_seen": 40
     },
     "photoroom": {
       "name": "Photoroom",
@@ -26423,8 +26447,8 @@
       "career_url": "https://jobs.lever.co/picklerobot",
       "ats": "Lever",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 2
     },
     "picnic": {
       "name": "Picnic",
@@ -26559,8 +26583,8 @@
       "career_url": "https://job-boards.greenhouse.io/pinterest",
       "ats": "Greenhouse",
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-08",
-      "total_jobs_seen": 19
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 20
     },
     "pinterest-job-advertisements": {
       "name": "Pinterest Job Advertisements",
@@ -26775,8 +26799,8 @@
       "career_url": "https://jobs.ashbyhq.com/playerzero",
       "ats": "Ashby",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 2
     },
     "playstation-global": {
       "name": "PlayStation Global",
@@ -26887,8 +26911,8 @@
       "career_url": "https://pnc.wd5.myworkdayjobs.com/External",
       "ats": "Workday",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-19",
-      "total_jobs_seen": 301
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 302
     },
     "pocket-yc-w26": {
       "name": "Pocket (YC W26)",
@@ -27759,8 +27783,8 @@
       "career_url": "https://job-boards.greenhouse.io/purestorage",
       "ats": "Greenhouse",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 521
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 522
     },
     "pureinsurance": {
       "name": "Pureinsurance",
@@ -28311,8 +28335,8 @@
       "career_url": "https://radiancetech.wd12.myworkdayjobs.com/radiance_external",
       "ats": "Workday",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 85
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 86
     },
     "radiant-digital": {
       "name": "Radiant Digital",
@@ -28440,7 +28464,7 @@
       "ats": "Ashby",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-20",
-      "total_jobs_seen": 17
+      "total_jobs_seen": 19
     },
     "rainmaker-technology": {
       "name": "Rainmaker Technology Corporation",
@@ -28448,7 +28472,7 @@
       "ats": "Ashby",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 229
+      "total_jobs_seen": 233
     },
     "rakuten": {
       "name": "Rakuten",
@@ -28735,8 +28759,8 @@
       "career_url": "https://rb.wd5.myworkdayjobs.com/frs",
       "ats": "Workday",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 24
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 25
     },
     "recorded-future": {
       "name": "Recorded Future",
@@ -28967,8 +28991,8 @@
       "career_url": "https://regalrexnord.wd1.myworkdayjobs.com/careers",
       "ats": "Workday",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-16",
-      "total_jobs_seen": 85
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 86
     },
     "regent": {
       "name": "Regent",
@@ -29255,8 +29279,8 @@
       "career_url": "https://jobs.ashbyhq.com/resend",
       "ats": "Ashby",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "total_jobs_seen": 28
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 29
     },
     "reserv": {
       "name": "Reserv",
@@ -29943,8 +29967,8 @@
       "career_url": "https://rsli.wd503.myworkdayjobs.com/rslijobs",
       "ats": "Workday",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 2
     },
     "rti-international": {
       "name": "RTI International",
@@ -30575,8 +30599,8 @@
       "career_url": "https://jobs.lever.co/scaleway",
       "ats": "Lever",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-11-27",
-      "total_jobs_seen": 23
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 24
     },
     "scan-com": {
       "name": "Scan Com",
@@ -30626,8 +30650,8 @@
       "last_seen": "2026-11-24",
       "total_jobs_seen": 1
     },
-    "schrödinger": {
-      "name": "Schrödinger",
+    "schr\u00f6dinger": {
+      "name": "Schr\u00f6dinger",
       "career_url": "https://job-boards.greenhouse.io/schrdinger",
       "ats": "Greenhouse",
       "first_seen": "2026-09-30",
@@ -31146,8 +31170,8 @@
       "last_seen": "2026-11-28",
       "total_jobs_seen": 1
     },
-    "shearwater-cpo®---home-of-clinicians": {
-      "name": "Shearwater CPO® - Home of Clinicians",
+    "shearwater-cpo\u00ae---home-of-clinicians": {
+      "name": "Shearwater CPO\u00ae - Home of Clinicians",
       "career_url": "https://job-boards.greenhouse.io/shearwater",
       "ats": "Greenhouse",
       "first_seen": "2026-11-07",
@@ -31320,7 +31344,7 @@
       "ats": "Workday",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 182
+      "total_jobs_seen": 184
     },
     "sift": {
       "name": "Sift",
@@ -32759,8 +32783,8 @@
       "career_url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/jobs",
       "ats": "OracleHCM",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 2
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 3
     },
     "star-catcher": {
       "name": "Star Catcher",
@@ -32791,8 +32815,8 @@
       "career_url": "https://starfish.wd501.myworkdayjobs.com/careers",
       "ats": "Workday",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-20",
-      "total_jobs_seen": 63
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 64
     },
     "starr-insurance": {
       "name": "Starr Insurance",
@@ -33191,8 +33215,8 @@
       "career_url": "https://ats.rippling.com/studyfetch/jobs",
       "ats": "Rippling",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 2
     },
     "stuut-ai": {
       "name": "Stuut AI",
@@ -33202,8 +33226,8 @@
       "last_seen": "2026-12-02",
       "total_jobs_seen": 8
     },
-    "stäubli": {
-      "name": "Stäubli",
+    "st\u00e4ubli": {
+      "name": "St\u00e4ubli",
       "career_url": "https://jobs.smartrecruiters.com/StaubliGroup",
       "ats": "SmartRecruiters",
       "first_seen": "2026-12-02",
@@ -33703,8 +33727,8 @@
       "career_url": "https://troweprice.wd5.myworkdayjobs.com/troweprice",
       "ats": "Workday",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-19",
-      "total_jobs_seen": 83
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 85
     },
     "t1-energy": {
       "name": "T1 Energy Inc.",
@@ -34047,16 +34071,16 @@
       "career_url": "https://job-boards.greenhouse.io/tastylive",
       "ats": "Greenhouse",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "total_jobs_seen": 1
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 2
     },
     "tastytrade": {
       "name": "tastytrade",
       "career_url": "https://job-boards.greenhouse.io/tastytrade",
       "ats": "Greenhouse",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-10-20",
-      "total_jobs_seen": 16
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 17
     },
     "tatari": {
       "name": "Tatari",
@@ -34658,8 +34682,8 @@
       "last_seen": "2026-10-30",
       "total_jobs_seen": 1
     },
-    "the-pokémon-company-international": {
-      "name": "The Pokémon Company International",
+    "the-pok\u00e9mon-company-international": {
+      "name": "The Pok\u00e9mon Company International",
       "career_url": "https://job-boards.greenhouse.io/pokemoncareers",
       "ats": "Greenhouse",
       "first_seen": "2026-11-28",
@@ -34871,8 +34895,8 @@
       "career_url": "https://tiaa.wd1.myworkdayjobs.com/Search",
       "ats": "Workday",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-17",
-      "total_jobs_seen": 35
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 36
     },
     "tiffany-&": {
       "name": "Tiffany & Co.",
@@ -35432,7 +35456,7 @@
       "ats": "Workday",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 74
+      "total_jobs_seen": 75
     },
     "tremendous": {
       "name": "Tremendous",
@@ -35513,6 +35537,14 @@
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "total_jobs_seen": 5
+    },
+    "trihealth": {
+      "name": "Trihealth",
+      "career_url": "https://fa-evly-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+      "ats": "OracleHCM",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 1
     },
     "trillium-surveyor": {
       "name": "Trillium Surveyor",
@@ -35664,7 +35696,7 @@
       "ats": "Workday",
       "first_seen": "2026-10-24",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 1380
+      "total_jobs_seen": 1381
     },
     "trulioo": {
       "name": "Trulioo",
@@ -35976,7 +36008,7 @@
       "ats": "OracleHCM",
       "first_seen": "2026-10-30",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 175
+      "total_jobs_seen": 177
     },
     "uber-freight": {
       "name": "Uber Freight",
@@ -36024,7 +36056,7 @@
       "ats": "Workday",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 88
+      "total_jobs_seen": 89
     },
     "uipath": {
       "name": "UiPath",
@@ -36191,8 +36223,8 @@
       "career_url": "https://unisys.wd5.myworkdayjobs.com/external",
       "ats": "Workday",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-16",
-      "total_jobs_seen": 18
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 19
     },
     "unit": {
       "name": "Unit",
@@ -36432,7 +36464,7 @@
       "ats": "Workday",
       "first_seen": "2026-10-24",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 1280
+      "total_jobs_seen": 1281
     },
     "us-conec": {
       "name": "US Conec",
@@ -36826,6 +36858,14 @@
       "last_seen": "2026-12-20",
       "total_jobs_seen": 1
     },
+    "venture-search": {
+      "name": "Venture Search",
+      "career_url": "https://jobs.smartrecruiters.com/venturesolutions",
+      "ats": "SmartRecruiters",
+      "total_jobs_seen": 2,
+      "last_seen": "2026-12-21",
+      "first_seen": "2026-12-21"
+    },
     "venusaero": {
       "name": "Venusaero",
       "career_url": "https://jobs.lever.co/venusaero",
@@ -36935,8 +36975,8 @@
       "career_url": "https://jobs.ashbyhq.com/verisoul",
       "ats": "Ashby",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-09",
-      "total_jobs_seen": 18
+      "last_seen": "2026-12-21",
+      "total_jobs_seen": 19
     },
     "verizon": {
       "name": "Verizon",
@@ -37256,7 +37296,7 @@
       "ats": "Lever",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-20",
-      "total_jobs_seen": 7
+      "total_jobs_seen": 8
     },
     "visualconcepts": {
       "name": "Visual Concepts",
@@ -38000,7 +38040,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 137
+      "total_jobs_seen": 143
     },
     "whatnot": {
       "name": "Whatnot",
@@ -39104,7 +39144,7 @@
       "ats": "Workday",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-21",
-      "total_jobs_seen": 109
+      "total_jobs_seen": 111
     },
     "zoominfo": {
       "name": "ZoomInfo",
@@ -39200,38 +39240,6 @@
       "ats": "Ashby",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "total_jobs_seen": 1
-    },
-    "dollar-general": {
-      "name": "Dollar General",
-      "career_url": "https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-      "ats": "OracleHCM",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "total_jobs_seen": 1
-    },
-    "trihealth": {
-      "name": "Trihealth",
-      "career_url": "https://fa-evly-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-      "ats": "OracleHCM",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "total_jobs_seen": 1
-    },
-    "argano": {
-      "name": "Argano",
-      "career_url": "https://fa-eyau-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-      "ats": "OracleHCM",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "total_jobs_seen": 1
-    },
-    "jp-morgan-chase": {
-      "name": "JP Morgan Chase",
-      "career_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
-      "ats": "OracleHCM",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
       "total_jobs_seen": 1
     }
   }
