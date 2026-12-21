@@ -581,6 +581,100 @@ def parse_ats_url(raw_url: str) -> tuple[str, str, str, str]:
     return "", "", "", ""
 
 
+ORACLE_HCM_URL_RE = re.compile(
+    r"https?://[a-zA-Z0-9._-]*oraclecloud\.com/hcmUI/CandidateExperience/[^/\"'\s<>\\]+/sites/[a-zA-Z0-9._-]+(?:/job/\d+|/jobs)?",
+    re.IGNORECASE,
+)
+
+
+def probe_branded_url_for_ats(raw_url: str, timeout: float = 3.5) -> tuple[str, str, str, str]:
+    """
+    Resolves a branded/corporate career URL (`careers.company.com`, etc.) to a canonical
+    supported ATS tuple `(direct_url, ats_platform, root_career_url, winning_slug)`.
+    Uses HTTP GET (following redirects) and scans HTML for `<meta refresh>` redirects or
+    embedded Oracle Cloud HCM CandidateExperience links.
+    """
+    if not raw_url or not raw_url.startswith("http"):
+        return "", "", "", ""
+
+    parsed_res = parse_ats_url(raw_url)
+    if parsed_res[0]:
+        return parsed_res
+
+    req = urllib.request.Request(
+        raw_url,
+        headers={
+            "User-Agent": HEADERS["User-Agent"],
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            final_u = resp.geturl() or raw_url
+            parsed_final = parse_ats_url(final_u)
+            if parsed_final[0]:
+                return parsed_final
+            raw_html = resp.read(65536).decode("utf-8", errors="ignore")
+    except Exception as e:
+        final_err_u = getattr(e, "geturl", lambda: "")() or ""
+        if final_err_u:
+            return parse_ats_url(final_err_u)
+        return "", "", "", ""
+
+    html_norm = raw_html.replace("\\/", "/")
+    meta_m = re.search(
+        r'<meta[^>]+http-equiv=["\']refresh["\'][^>]+content=["\'][^"\']*url=([^"\'>\s]+)',
+        html_norm,
+        re.IGNORECASE,
+    )
+    if meta_m:
+        meta_u = urllib.parse.urljoin(final_u, meta_m.group(1).strip())
+        parsed_meta = parse_ats_url(meta_u)
+        if parsed_meta[0]:
+            return parsed_meta
+
+    for oh_m in ORACLE_HCM_URL_RE.finditer(html_norm):
+        parsed_oh = parse_ats_url(oh_m.group(0))
+        if parsed_oh[0]:
+            return parsed_oh
+
+    return "", "", "", ""
+
+
+def discover_oracle_board_from_domains(
+    company_name: str, slugs: list[str] | None = None, timeout: float = 3.0
+) -> tuple[str, str, int]:
+    """
+    Probes `https://careers.<slug>.com` and `https://jobs.<slug>.com` for corporate
+    redirects or embedded links to Oracle Cloud HCM (or another supported ATS).
+    Verifies discovered OracleHCM portals via `check_oracle_hcm_board`.
+    Returns `(ats_platform, root_career_url, active_jobs_count)`.
+    """
+    bases: list[str] = []
+    candidates = [normalize_company_key(company_name)] + list(slugs or [])
+    for raw in candidates:
+        s = re.sub(r"[^a-z0-9]", "", (raw or "").lower())
+        if 3 <= len(s) <= 24 and s not in bases:
+            bases.append(s)
+        if len(bases) >= 2:
+            break
+
+    for s in bases:
+        for test_url in (f"https://careers.{s}.com", f"https://jobs.{s}.com"):
+            _, ats_plat, root_u, _ = probe_branded_url_for_ats(test_url, timeout=timeout)
+            if not (ats_plat and root_u):
+                continue
+            if ats_plat == "OracleHCM":
+                oh_jobs = check_oracle_hcm_board(root_u)
+                if oh_jobs:
+                    return "OracleHCM", root_u, len(oh_jobs)
+            else:
+                return ats_plat, root_u, 1
+
+    return "", "", 0
+
+
 def unwrap_linkedin_apply_url(linkedin_url: str, timeout: float = 4.0) -> tuple[str, str, str, str]:
     """
     Fetches LinkedIn's public guest job posting endpoint for a LinkedIn job URL,
@@ -637,20 +731,9 @@ def unwrap_linkedin_apply_url(linkedin_url: str, timeout: float = 4.0) -> tuple[
     if parsed_res[0]:
         return parsed_res
 
-    # 1-hop redirect follow for branded corporate career links (e.g. careers.company.com -> *.oraclecloud.com / myworkdayjobs.com)
+    # Follow corporate redirects & embedded OracleHCM links for branded career URLs
     if raw_apply.startswith("http") and "linkedin.com" not in raw_apply.lower():
-        try:
-            r3 = urllib.request.Request(
-                raw_apply,
-                headers={"User-Agent": HEADERS["User-Agent"]},
-                method="HEAD",
-            )
-            with urllib.request.urlopen(r3, timeout=min(timeout, 3.5)) as res3:
-                final_u = res3.geturl() or ""
-            if final_u and final_u != raw_apply:
-                return parse_ats_url(final_u)
-        except Exception:
-            pass
+        return probe_branded_url_for_ats(raw_apply, timeout=min(timeout, 3.5))
     return "", "", "", ""
 
 

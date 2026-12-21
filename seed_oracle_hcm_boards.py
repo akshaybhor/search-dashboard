@@ -262,15 +262,17 @@ def discover_uscis_redirect_boards(
     uscis_sponsors: dict[str, int],
     existing_companies: dict,
     max_probe: int = 250,
+    max_workers: int = 30,
 ) -> dict[tuple[str, str], set[str]]:
     """
-    Probes `careers.<slug>.com` / `jobs.<slug>.com` on top unmapped USCIS H-1B sponsors
-    to discover Oracle Cloud HCM redirects or embedded links.
+    Probes `careers.<slug>.com` / `jobs.<slug>.com` on unmapped USCIS H-1B sponsors
+    to discover Oracle Cloud HCM redirects, meta-refresh targets, or embedded links.
+    Pass `max_probe=0` to scan all eligible sponsors.
     """
     mapped_ats = {"Greenhouse", "Ashby", "Lever", "Workday", "SmartRecruiters", "Rippling", "OracleHCM"}
     candidates: list[tuple[str, str, int]] = []
     for k, approvals in sorted(uscis_sponsors.items(), key=lambda x: x[1], reverse=True):
-        if len(candidates) >= max_probe:
+        if max_probe > 0 and len(candidates) >= max_probe:
             break
         existing = existing_companies.get(k)
         if existing and existing.get("ats") in mapped_ats:
@@ -283,6 +285,8 @@ def discover_uscis_redirect_boards(
         candidates.append((k.replace("-", " ").title(), slug, approvals))
 
     found: dict[tuple[str, str], set[str]] = {}
+    if not candidates:
+        return found
 
     def _probe_one(item: tuple[str, str, int]):
         name, slug, _ = item
@@ -292,17 +296,30 @@ def discover_uscis_redirect_boards(
                 with urllib.request.urlopen(req, timeout=4.5) as resp:
                     final_url = resp.geturl() or ""
                     body = resp.read(65536).decode("utf-8", errors="ignore")
-                blob = final_url + "\n" + body
+                blob = (final_url + "\n" + body).replace("\\/", "/")
+                if "oraclecloud.com" not in blob.lower():
+                    meta_m = re.search(
+                        r'<meta[^>]+http-equiv=["\']refresh["\'][^>]+content=["\'][^"\']*url=([^"\'>\s]+)',
+                        blob,
+                        re.IGNORECASE,
+                    )
+                    if meta_m and "oraclecloud.com" in meta_m.group(1).lower():
+                        blob += "\n" + meta_m.group(1)
                 if "oraclecloud.com" in blob.lower():
                     hits = ORACLE_URL_RE.findall(blob)
                     if hits:
                         return [(h.lower().rstrip("/"), s.rstrip(".,;)"), name) for h, s in hits]
-            except Exception:
+            except Exception as e:
+                err_url = getattr(e, "geturl", lambda: "")() or ""
+                if "oraclecloud.com" in err_url.lower():
+                    hits = ORACLE_URL_RE.findall(err_url)
+                    if hits:
+                        return [(h.lower().rstrip("/"), s.rstrip(".,;)"), name) for h, s in hits]
                 continue
         return []
 
-    print(f"  [USCIS Redirect Scan] Probing {len(candidates)} top unmapped H-1B employers (30 threads)...")
-    with ThreadPoolExecutor(max_workers=30) as ex:
+    print(f"  [USCIS Redirect Scan] Probing {len(candidates)} unmapped H-1B employers ({max_workers} threads)...")
+    with ThreadPoolExecutor(max_workers=max_workers) as ex:
         futs = [ex.submit(_probe_one, c) for c in candidates]
         for f in as_completed(futs):
             for host, site, name in f.result():
@@ -389,14 +406,20 @@ def verify_oracle_board(host: str, site: str, hints: set[str]) -> dict | None:
         return None
 
 
-def run_seeder(dry_run: bool = False) -> list[dict]:
+def run_seeder(
+    dry_run: bool = False,
+    skip_existing: bool = False,
+    max_probe: int = 250,
+    min_approvals: int = 10,
+    workers: int = 30,
+) -> list[dict]:
     print("=== Oracle Cloud HCM Multi-Source Seeder ===")
     comp_dir = load_company_directory()
     existing_companies = comp_dir.get("companies", {})
     before_oracle = sum(1 for c in existing_companies.values() if c.get("ats") == "OracleHCM")
 
-    uscis_sponsors = load_uscis_h1b_sponsors(min_approvals=10)
-    print(f"  [USCIS H-1B DB] Loaded {len(uscis_sponsors)} sponsors (>=10 approvals)")
+    uscis_sponsors = load_uscis_h1b_sponsors(min_approvals=min_approvals)
+    print(f"  [USCIS H-1B DB] Loaded {len(uscis_sponsors)} sponsors (>={min_approvals} approvals)")
 
     pairs = harvest_github_and_local_candidates()
     base_hosts = {h for h, _ in pairs.keys()}
@@ -404,9 +427,29 @@ def run_seeder(dry_run: bool = False) -> list[dict]:
     oj_only_hosts = {h for h, _ in oj_pairs.keys()} - base_hosts
     for k, v in oj_pairs.items():
         pairs.setdefault(k, set()).update(v)
-    redir_pairs = discover_uscis_redirect_boards(uscis_sponsors, existing_companies, max_probe=250)
+    redir_pairs = discover_uscis_redirect_boards(
+        uscis_sponsors,
+        existing_companies,
+        max_probe=max_probe,
+        max_workers=workers,
+    )
     for k, v in redir_pairs.items():
         pairs.setdefault(k, set()).update(v)
+
+    if skip_existing:
+        known_pair_keys = set()
+        for c in existing_companies.values():
+            if not isinstance(c, dict) or c.get("ats") != "OracleHCM":
+                continue
+            for m in ORACLE_URL_RE.finditer(c.get("career_url", "")):
+                known_pair_keys.add((urllib.parse.urlparse(m.group(1)).netloc.lower(), m.group(2).lower()))
+        before_cnt = len(pairs)
+        pairs = {
+            (h, s): hints
+            for (h, s), hints in pairs.items()
+            if (urllib.parse.urlparse(h).netloc.lower(), s.lower()) not in known_pair_keys
+        }
+        print(f"  [Skip Existing] Filtered {before_cnt - len(pairs)} already-seeded boards -> {len(pairs)} net-new candidates")
 
     print(f"\n>>> Live-verifying {len(pairs)} unique Oracle Cloud HCM (host, site) candidates (20 threads)...")
     verified: list[dict] = []
@@ -485,5 +528,15 @@ if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser(description="Seed and verify Oracle Cloud HCM boards into companies.json")
     ap.add_argument("--dry-run", action="store_true", help="Discover and verify without writing companies.json")
+    ap.add_argument("--skip-existing", action="store_true", help="Skip re-verifying boards already mapped to OracleHCM")
+    ap.add_argument("--max-probe", type=int, default=250, help="Max unmapped USCIS employers to probe (0 = full list)")
+    ap.add_argument("--min-approvals", type=int, default=10, help="Minimum USCIS H-1B approvals to probe")
+    ap.add_argument("--workers", type=int, default=30, help="Parallel threads for USCIS domain probes")
     args = ap.parse_args()
-    run_seeder(dry_run=args.dry_run)
+    run_seeder(
+        dry_run=args.dry_run,
+        skip_existing=args.skip_existing,
+        max_probe=args.max_probe,
+        min_approvals=args.min_approvals,
+        workers=args.workers,
+    )

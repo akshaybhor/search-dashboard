@@ -136,6 +136,112 @@ class TestAuditFixes(unittest.TestCase):
         self.assertEqual(jobs[0]["ats"], "SmartRecruiters")
         self.assertEqual(jobs[0]["url"], "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/7440001")
 
+    def test_unwrap_linkedin_apply_url_get_embedded_oracle_and_meta_refresh(self):
+        import discover_candidate_portals
+        import resolve_ats
+
+        class _FakeHtmlResp:
+            def __init__(self, final_url: str, body: str):
+                self._url = final_url
+                self._bytes = body.encode("utf-8")
+
+            def geturl(self):
+                return self._url
+
+            def read(self, n=-1):
+                return self._bytes if n < 0 else self._bytes[:n]
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, exc_type, exc, tb):
+                return False
+
+        def fake_urlopen(req, timeout=10):
+            url = req.full_url if hasattr(req, "full_url") else str(req)
+            if "linkedin.com/jobs-guest/jobs/api/jobPosting/4200000001" in url:
+                return _FakeHtmlResp(
+                    url,
+                    '<code id="applyUrl" style="display: none"><!--"https://careers.acme-health.com/apply/123"--></code>',
+                )
+            if "careers.acme-health.com/apply/123" in url:
+                return _FakeHtmlResp(
+                    url,
+                    '<html><script>window.TARGET="https:\\/\\/fa-acme.fa.ocs.oraclecloud.com\\/hcmUI\\/CandidateExperience\\/en\\/sites\\/CX_1001\\/job\\/9876";</script></html>',
+                )
+            if "careers.betafin.com" in url:
+                return _FakeHtmlResp(
+                    url,
+                    '<html><head><meta http-equiv="refresh" content="0;url=https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs"></head></html>',
+                )
+            if "recruitingCEJobRequisitions" in url:
+                return _FakeResponse({
+                    "items": [{"requisitionList": [{"Id": "551", "Title": "Platform Engineer"}]}]
+                })
+            raise urllib.error.URLError("not mapped")
+
+        with patch.object(resolve_ats.urllib.request, "urlopen", side_effect=fake_urlopen):
+            direct, ats, root, slug = resolve_ats.unwrap_linkedin_apply_url("https://www.linkedin.com/jobs/view/4200000001/")
+            self.assertEqual(ats, "OracleHCM")
+            self.assertEqual(root, "https://fa-acme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs")
+            self.assertIn("/job/9876", direct)
+
+            with patch.object(discover_candidate_portals, "check_greenhouse_board", return_value=[]), \
+                 patch.object(discover_candidate_portals, "check_ashby_board", return_value=[]), \
+                 patch.object(discover_candidate_portals, "check_lever_board", return_value=[]), \
+                 patch.object(discover_candidate_portals, "check_smartrecruiters_board", return_value=[]), \
+                 patch.object(discover_candidate_portals, "check_rippling_board", return_value=[]), \
+                 patch.object(discover_candidate_portals, "discover_workday_sites_from_robots", return_value=(False, [])):
+                p_ats, p_root, p_total = discover_candidate_portals.probe_company_portals("BetaFin", job_count=3)
+            self.assertEqual(p_ats, "OracleHCM")
+            self.assertEqual(p_root, "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs")
+            self.assertEqual(p_total, 1)
+
+    def test_seed_oracle_hcm_uscis_full_scan_max_probe_zero(self):
+        import seed_oracle_hcm_boards
+
+        class _FakeHtmlResp:
+            def __init__(self, final_url: str, body: str):
+                self._url = final_url
+                self._bytes = body.encode("utf-8")
+
+            def geturl(self):
+                return self._url
+
+            def read(self, n=-1):
+                return self._bytes if n < 0 else self._bytes[:n]
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, exc_type, exc, tb):
+                return False
+
+        probed_urls = []
+
+        def fake_urlopen(req, timeout=10):
+            url = req.full_url if hasattr(req, "full_url") else str(req)
+            probed_urls.append(url)
+            if "careers.gammahealth.com" in url:
+                return _FakeHtmlResp(
+                    "https://gamma.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+                    "<html></html>",
+                )
+            raise urllib.error.URLError("timeout")
+
+        sponsors = {"alpha-corp": 500, "beta-systems": 100, "gamma-health": 15}
+        with patch.object(seed_oracle_hcm_boards.urllib.request, "urlopen", side_effect=fake_urlopen):
+            found = seed_oracle_hcm_boards.discover_uscis_redirect_boards(
+                sponsors,
+                existing_companies={"beta-systems": {"ats": "Workday", "career_url": "https://beta.wd5.myworkdayjobs.com/Ext"}},
+                max_probe=0,
+                max_workers=2,
+            )
+
+        self.assertIn(("https://gamma.fa.us6.oraclecloud.com", "CX_1"), found)
+        self.assertTrue(any("careers.alpha-corp".replace("-", "") in u or "careers.alphacorp.com" in u for u in probed_urls))
+        self.assertFalse(any("betasystems" in u for u in probed_urls))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -42,7 +42,10 @@ jobs:
       - name: Discover and register new ATS portals from candidate employers
         run: python discover_candidate_portals.py --limit 100
 
-      - name: Scrape direct ATS career portals (Greenhouse, Ashby, Lever, Workday)
+      - name: Discover and verify net-new Oracle Cloud HCM portals
+        run: python seed_oracle_hcm_boards.py --skip-existing
+
+      - name: Scrape direct ATS career portals (Greenhouse, Ashby, Lever, Workday, SmartRecruiters, Rippling, OracleHCM)
         run: python scrape_direct_ats.py --lookback 48 --limit 0
 
       - name: Prune excluded companies from Company Directory

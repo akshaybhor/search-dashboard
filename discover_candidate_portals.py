@@ -58,6 +58,7 @@ from resolve_ats import (
     check_smartrecruiters_board,
     check_rippling_board,
     discover_workday_sites_from_robots,
+    discover_oracle_board_from_domains,
     unwrap_linkedin_apply_url,
     title_similarity,
 )
@@ -261,6 +262,11 @@ def probe_company_portals(company_name: str, job_count: int = 1, sample_urls: li
                     is_valid, total, sample = test_workday_endpoint(netloc, tenant, site)
                     if is_valid and total > 0:
                         return "Workday", f"https://{netloc}/{site}", total
+
+        # 3. Oracle Cloud HCM & corporate career-domain redirect probe
+        oh_ats, oh_root, oh_total = discover_oracle_board_from_domains(company_name, slugs=slugs)
+        if oh_ats and oh_root:
+            return oh_ats, oh_root, max(oh_total, 1)
 
     return "", "", 0
 
