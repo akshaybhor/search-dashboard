@@ -356,7 +356,7 @@ class TestAuditFixes(unittest.TestCase):
 
         self.assertEqual(out, '{"score": 85}')
         self.assertEqual(captured["url"], "http://localhost:11434/api/chat")
-        self.assertEqual(captured["timeout"], 60)
+        self.assertEqual(captured["timeout"], 180)
         self.assertEqual(captured["payload"]["model"], "gemma4:e2b")
         self.assertFalse(captured["payload"]["think"])
         self.assertEqual(captured["payload"]["keep_alive"], "60m")

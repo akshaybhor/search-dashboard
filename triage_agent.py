@@ -429,7 +429,7 @@ def make_call_model(model: str, use_npu: bool = False, use_ai_server: bool = Fal
                     headers={"Content-Type": "application/json"},
                     method="POST",
                 )
-                with urllib.request.urlopen(req, timeout=60) as resp:
+                with urllib.request.urlopen(req, timeout=180) as resp:
                     body = json.loads(resp.read().decode("utf-8"))
                 inp = int(body.get("prompt_eval_count") or 0)
                 out = int(body.get("eval_count") or 0)
