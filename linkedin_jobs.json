@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 02:31 UTC",
-  "total": 208,
-  "new_count": 202,
+  "scraped_at": "2026-12-22 03:05 UTC",
+  "total": 210,
+  "new_count": 204,
   "jobs": [
     {
       "company": "CVS Health",
@@ -238,6 +238,15 @@
       "remote": false
     },
     {
+      "company": "Allied Universal",
+      "title": "Application Engineer",
+      "location": "Secaucus, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4485277267/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Metagenics",
       "title": "Data Engineer (AI Engineering)",
       "location": "Jersey City, NJ",
@@ -314,15 +323,6 @@
       "title": "Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
       "location": "Quincy, MA",
       "url": "https://www.linkedin.com/jobs/view/4505116547/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "State Street",
-      "title": "Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4505105996/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -409,6 +409,15 @@
       "remote": false
     },
     {
+      "company": "N2P Systems",
+      "title": "Applied AI Engineer (.Net React Full Stack AI Developer)",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/4504084852/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Allied Universal",
       "title": "Application Engineer",
       "location": "Carrollton, TX",
@@ -431,15 +440,6 @@
       "title": "Applied AI Engineering Lead (Application Architect)",
       "location": "Dallas, TX",
       "url": "https://www.linkedin.com/jobs/view/4504099110/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "N2P Systems",
-      "title": "Applied AI Engineer (.Net React Full Stack AI Developer)",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4504084852/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -697,19 +697,19 @@
       "remote": false
     },
     {
-      "company": "AppGate",
-      "title": "Senior DevOps/Infrastructure Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503132253/",
+      "company": "Yochana",
+      "title": "Cloud Platform Engineer (Azure & AWS)",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/4504070920/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Yochana",
-      "title": "Cloud Platform Engineer (Azure & AWS)",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4504070920/",
+      "company": "AppGate",
+      "title": "Senior DevOps/Infrastructure Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4503132253/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -850,15 +850,6 @@
       "remote": false
     },
     {
-      "company": "General Motors",
-      "title": "Senior ML Infrastructure Engineer - Embodied AI",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505106449/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "John Deere",
       "title": "Senior MLOps Engineer",
       "location": "Santa Clara, CA",
@@ -877,13 +868,13 @@
       "remote": false
     },
     {
-      "company": "Philo",
-      "title": "Sr. Backend Software Engineer (Infrastructure ML Ops)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484542446/",
+      "company": "Superworq",
+      "title": "AI/ML Engineer, Sr.",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4504034889/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
-      "remote": false
+      "remote": true
     },
     {
       "company": "Baanyan Software Services, Inc.",
@@ -967,6 +958,15 @@
       "remote": false
     },
     {
+      "company": "General Motors",
+      "title": "Senior ML Infrastructure Engineer - Embodied AI",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505106449/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Clockwork Systems, Inc.",
       "title": "Senior Software Engineer \u2013 Network Observability",
       "location": "San Francisco, CA",
@@ -998,6 +998,15 @@
       "title": "Lead DevOps Engineer (Cloudflare)",
       "location": "San Ramon, CA",
       "url": "https://www.linkedin.com/jobs/view/4501506743/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Philo",
+      "title": "Sr. Backend Software Engineer (Infrastructure ML Ops)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4484542446/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -1147,6 +1156,15 @@
       "remote": false
     },
     {
+      "company": "Free-Work UK",
+      "title": "Software Engineer with C# or Java",
+      "location": "Livingston, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4504882999/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Eton Solution",
       "title": "Senior Software Engineer",
       "location": "Bellevue, WA",
@@ -1187,6 +1205,15 @@
       "title": "Manager - Database Platform Engineering",
       "location": "Seattle, WA",
       "url": "https://www.linkedin.com/jobs/view/4505102866/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "LinkedIn",
+      "title": "Manager, Software Engineering, Development Infrastructure",
+      "location": "Bellevue, WA",
+      "url": "https://www.linkedin.com/jobs/view/4505110181/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -1309,15 +1336,6 @@
       "remote": false
     },
     {
-      "company": "DeWinter Group",
-      "title": "Senior Software Engineer (.NET)",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4500183498/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "STR",
       "title": "Senior Model-Based Systems Engineer",
       "location": "Greater Boston",
@@ -1340,6 +1358,15 @@
       "title": "Senior Platform Data Engineer",
       "location": "Boston, MA",
       "url": "https://www.linkedin.com/jobs/view/4499747516/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "DeWinter Group",
+      "title": "Senior Software Engineer (.NET)",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4500183498/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -1543,6 +1570,15 @@
       "remote": false
     },
     {
+      "company": "University of Colorado",
+      "title": "Research Data Engineer - Information Technology Senior Professional",
+      "location": "Aurora, CO",
+      "url": "https://www.linkedin.com/jobs/view/4503139141/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Prominent",
       "title": "Java Software Developer- Security Remediation - Remote",
       "location": "Greenwood Village, CO",
@@ -1579,24 +1615,6 @@
       "remote": false
     },
     {
-      "company": "University of Colorado",
-      "title": "Research Data Engineer - Information Technology Senior Professional",
-      "location": "Aurora, CO",
-      "url": "https://www.linkedin.com/jobs/view/4503139141/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Coforge",
-      "title": "Senior Software Engineer (.NET Full Stack)",
-      "location": "Dallas-Fort Worth Metroplex",
-      "url": "https://www.linkedin.com/jobs/view/4504062788/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "U.S. Bank",
       "title": "Lead Software Engineer (Java Microservices & Cloud Architecture)",
       "location": "Irving, TX",
@@ -1619,6 +1637,15 @@
       "title": "Senior AI Engineer",
       "location": "Dallas, TX",
       "url": "https://www.linkedin.com/jobs/view/4504070952/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Coforge",
+      "title": "Senior Software Engineer (.NET Full Stack)",
+      "location": "Dallas-Fort Worth Metroplex",
+      "url": "https://www.linkedin.com/jobs/view/4504062788/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -1849,15 +1876,6 @@
       "remote": false
     },
     {
-      "company": "PURIS",
-      "title": "Software Engineering Intern",
-      "location": "Minneapolis, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504889513/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "Strategic Education, Inc",
       "title": "Software Engineering Manager",
       "location": "Minneapolis, MN",
@@ -1867,10 +1885,10 @@
       "remote": false
     },
     {
-      "company": "Atlas Technica",
-      "title": "Systems Engineer - Dedicated",
+      "company": "PURIS",
+      "title": "Software Engineering Intern",
       "location": "Minneapolis, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504897366/",
+      "url": "https://www.linkedin.com/jobs/view/4504889513/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -2112,6 +2130,15 @@
       "remote": false
     },
     {
+      "company": "Allied Universal",
+      "title": "Application Engineer",
+      "location": "Secaucus, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4485277267/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Metagenics",
       "title": "Data Engineer (AI Engineering)",
       "location": "Jersey City, NJ",
@@ -2188,15 +2215,6 @@
       "title": "Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
       "location": "Quincy, MA",
       "url": "https://www.linkedin.com/jobs/view/4505116547/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "State Street",
-      "title": "Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4505105996/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -2283,6 +2301,15 @@
       "remote": false
     },
     {
+      "company": "N2P Systems",
+      "title": "Applied AI Engineer (.Net React Full Stack AI Developer)",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/4504084852/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Allied Universal",
       "title": "Application Engineer",
       "location": "Carrollton, TX",
@@ -2305,15 +2332,6 @@
       "title": "Applied AI Engineering Lead (Application Architect)",
       "location": "Dallas, TX",
       "url": "https://www.linkedin.com/jobs/view/4504099110/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "N2P Systems",
-      "title": "Applied AI Engineer (.Net React Full Stack AI Developer)",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4504084852/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -2553,19 +2571,19 @@
       "remote": false
     },
     {
-      "company": "AppGate",
-      "title": "Senior DevOps/Infrastructure Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503132253/",
+      "company": "Yochana",
+      "title": "Cloud Platform Engineer (Azure & AWS)",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/4504070920/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Yochana",
-      "title": "Cloud Platform Engineer (Azure & AWS)",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4504070920/",
+      "company": "AppGate",
+      "title": "Senior DevOps/Infrastructure Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4503132253/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -2697,15 +2715,6 @@
       "remote": false
     },
     {
-      "company": "General Motors",
-      "title": "Senior ML Infrastructure Engineer - Embodied AI",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505106449/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "John Deere",
       "title": "Senior MLOps Engineer",
       "location": "Santa Clara, CA",
@@ -2724,13 +2733,13 @@
       "remote": false
     },
     {
-      "company": "Philo",
-      "title": "Sr. Backend Software Engineer (Infrastructure ML Ops)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484542446/",
+      "company": "Superworq",
+      "title": "AI/ML Engineer, Sr.",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4504034889/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
-      "remote": false
+      "remote": true
     },
     {
       "company": "Baanyan Software Services, Inc.",
@@ -2814,6 +2823,15 @@
       "remote": false
     },
     {
+      "company": "General Motors",
+      "title": "Senior ML Infrastructure Engineer - Embodied AI",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505106449/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Clockwork Systems, Inc.",
       "title": "Senior Software Engineer \u2013 Network Observability",
       "location": "San Francisco, CA",
@@ -2845,6 +2863,15 @@
       "title": "Lead DevOps Engineer (Cloudflare)",
       "location": "San Ramon, CA",
       "url": "https://www.linkedin.com/jobs/view/4501506743/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Philo",
+      "title": "Sr. Backend Software Engineer (Infrastructure ML Ops)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4484542446/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -2994,6 +3021,15 @@
       "remote": false
     },
     {
+      "company": "Free-Work UK",
+      "title": "Software Engineer with C# or Java",
+      "location": "Livingston, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4504882999/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Eton Solution",
       "title": "Senior Software Engineer",
       "location": "Bellevue, WA",
@@ -3034,6 +3070,15 @@
       "title": "Manager - Database Platform Engineering",
       "location": "Seattle, WA",
       "url": "https://www.linkedin.com/jobs/view/4505102866/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "LinkedIn",
+      "title": "Manager, Software Engineering, Development Infrastructure",
+      "location": "Bellevue, WA",
+      "url": "https://www.linkedin.com/jobs/view/4505110181/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -3156,15 +3201,6 @@
       "remote": false
     },
     {
-      "company": "DeWinter Group",
-      "title": "Senior Software Engineer (.NET)",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4500183498/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "STR",
       "title": "Senior Model-Based Systems Engineer",
       "location": "Greater Boston",
@@ -3187,6 +3223,15 @@
       "title": "Senior Platform Data Engineer",
       "location": "Boston, MA",
       "url": "https://www.linkedin.com/jobs/view/4499747516/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "DeWinter Group",
+      "title": "Senior Software Engineer (.NET)",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4500183498/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -3381,6 +3426,15 @@
       "remote": false
     },
     {
+      "company": "University of Colorado",
+      "title": "Research Data Engineer - Information Technology Senior Professional",
+      "location": "Aurora, CO",
+      "url": "https://www.linkedin.com/jobs/view/4503139141/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Prominent",
       "title": "Java Software Developer- Security Remediation - Remote",
       "location": "Greenwood Village, CO",
@@ -3408,24 +3462,6 @@
       "remote": false
     },
     {
-      "company": "University of Colorado",
-      "title": "Research Data Engineer - Information Technology Senior Professional",
-      "location": "Aurora, CO",
-      "url": "https://www.linkedin.com/jobs/view/4503139141/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Coforge",
-      "title": "Senior Software Engineer (.NET Full Stack)",
-      "location": "Dallas-Fort Worth Metroplex",
-      "url": "https://www.linkedin.com/jobs/view/4504062788/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "U.S. Bank",
       "title": "Lead Software Engineer (Java Microservices & Cloud Architecture)",
       "location": "Irving, TX",
@@ -3448,6 +3484,15 @@
       "title": "Senior AI Engineer",
       "location": "Dallas, TX",
       "url": "https://www.linkedin.com/jobs/view/4504070952/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Coforge",
+      "title": "Senior Software Engineer (.NET Full Stack)",
+      "location": "Dallas-Fort Worth Metroplex",
+      "url": "https://www.linkedin.com/jobs/view/4504062788/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false
@@ -3669,15 +3714,6 @@
       "remote": false
     },
     {
-      "company": "PURIS",
-      "title": "Software Engineering Intern",
-      "location": "Minneapolis, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504889513/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "Strategic Education, Inc",
       "title": "Software Engineering Manager",
       "location": "Minneapolis, MN",
@@ -3687,10 +3723,10 @@
       "remote": false
     },
     {
-      "company": "Atlas Technica",
-      "title": "Systems Engineer - Dedicated",
+      "company": "PURIS",
+      "title": "Software Engineering Intern",
       "location": "Minneapolis, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504897366/",
+      "url": "https://www.linkedin.com/jobs/view/4504889513/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "remote": false

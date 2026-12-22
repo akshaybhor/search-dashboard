@@ -1,7 +1,7 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-22 02:31 UTC*
+*Last updated: 2026-12-22 03:05 UTC*
 
-**202 new role(s)** since last run · 208 total in last 5h
+**204 new role(s)** since last run · 210 total in last 5h
 
 ### [Sr. Data Engineer - Data Governance/Analyst](https://www.linkedin.com/jobs/view/4505125513/) — CVS Health
 - 📍 **Location:** Hartford, CT
@@ -107,6 +107,10 @@
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-21
 
+### [Application Engineer](https://www.linkedin.com/jobs/view/4485277267/) — Allied Universal
+- 📍 **Location:** Secaucus, NJ
+- 🕒 **Posted:** 2026-12-21
+
 ### [Data Engineer (AI Engineering)](https://www.linkedin.com/jobs/view/4504400215/) — Metagenics
 - 📍 **Location:** Jersey City, NJ
 - 🕒 **Posted:** 2026-12-21
@@ -141,10 +145,6 @@
 
 ### [Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)](https://www.linkedin.com/jobs/view/4505116547/) — State Street
 - 📍 **Location:** Quincy, MA
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)](https://www.linkedin.com/jobs/view/4505105996/) — State Street
-- 📍 **Location:** Boston, MA
 - 🕒 **Posted:** 2026-12-21
 
 ### [Software Engineer III, Home Infrastructure](https://www.linkedin.com/jobs/view/4504099440/) — Google
@@ -183,6 +183,10 @@
 - 📍 **Location:** Allen, TX
 - 🕒 **Posted:** 2026-12-21
 
+### [Applied AI Engineer (.Net React Full Stack AI Developer)](https://www.linkedin.com/jobs/view/4504084852/) — N2P Systems
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-21
+
 ### [Application Engineer](https://www.linkedin.com/jobs/view/4491057243/) — Allied Universal
 - 📍 **Location:** Carrollton, TX
 - 🕒 **Posted:** 2026-12-21
@@ -192,10 +196,6 @@
 - 🕒 **Posted:** 2026-12-21
 
 ### [Applied AI Engineering Lead (Application Architect)](https://www.linkedin.com/jobs/view/4504099110/) — N2P Systems
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-21
-
-### [Applied AI Engineer (.Net React Full Stack AI Developer)](https://www.linkedin.com/jobs/view/4504084852/) — N2P Systems
 - 📍 **Location:** Dallas, TX
 - 🕒 **Posted:** 2026-12-21
 
@@ -303,12 +303,12 @@
 - 📍 **Location:** Detroit, MI
 - 🕒 **Posted:** 2026-12-21
 
-### [Senior DevOps/Infrastructure Engineer](https://www.linkedin.com/jobs/view/4503132253/) — AppGate
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-21
-
 ### [Cloud Platform Engineer (Azure & AWS)](https://www.linkedin.com/jobs/view/4504070920/) — Yochana
 - 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-21
+
+### [Senior DevOps/Infrastructure Engineer](https://www.linkedin.com/jobs/view/4503132253/) — AppGate
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-21
 
 ### [Sr. Backend Software Engineer (Infrastructure ML Ops)](https://www.linkedin.com/jobs/view/4484549172/) — Philo
@@ -367,10 +367,6 @@
 - 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-21
 
-### [Senior ML Infrastructure Engineer - Embodied AI](https://www.linkedin.com/jobs/view/4505106449/) — General Motors
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-21
-
 ### [Senior MLOps Engineer](https://www.linkedin.com/jobs/view/4504094274/) — John Deere
 - 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-12-21
@@ -379,8 +375,8 @@
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-21
 
-### [Sr. Backend Software Engineer (Infrastructure ML Ops)](https://www.linkedin.com/jobs/view/4484542446/) — Philo
-- 📍 **Location:** San Francisco, CA
+### [AI/ML Engineer, Sr.](https://www.linkedin.com/jobs/view/4504034889/) — Superworq
+- 📍 **Location:** United States
 - 🕒 **Posted:** 2026-12-21
 
 ### [Computer Vision Engineer](https://www.linkedin.com/jobs/view/4504094038/) — Baanyan Software Services, Inc.
@@ -419,6 +415,10 @@
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-21
 
+### [Senior ML Infrastructure Engineer - Embodied AI](https://www.linkedin.com/jobs/view/4505106449/) — General Motors
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-21
+
 ### [Senior Software Engineer – Network Observability](https://www.linkedin.com/jobs/view/4473962736/) — Clockwork Systems, Inc.
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-21
@@ -433,6 +433,10 @@
 
 ### [Lead DevOps Engineer (Cloudflare)](https://www.linkedin.com/jobs/view/4501506743/) — GSPANN Technologies, Inc
 - 📍 **Location:** San Ramon, CA
+- 🕒 **Posted:** 2026-12-21
+
+### [Sr. Backend Software Engineer (Infrastructure ML Ops)](https://www.linkedin.com/jobs/view/4484542446/) — Philo
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-21
 
 ### [Senior Data Engineer T:0](https://www.linkedin.com/jobs/view/4503126706/) — Airwallex
@@ -499,6 +503,10 @@
 - 📍 **Location:** Bridgewater, NJ
 - 🕒 **Posted:** 2026-12-21
 
+### [Software Engineer with C# or Java](https://www.linkedin.com/jobs/view/4504882999/) — Free-Work UK
+- 📍 **Location:** Livingston, NJ
+- 🕒 **Posted:** 2026-12-21
+
 ### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4504065804/) — Eton Solution
 - 📍 **Location:** Bellevue, WA
 - 🕒 **Posted:** 2026-12-21
@@ -517,6 +525,10 @@
 
 ### [Manager - Database Platform Engineering](https://www.linkedin.com/jobs/view/4505102866/) — Costco Wholesale
 - 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-21
+
+### [Manager, Software Engineering, Development Infrastructure](https://www.linkedin.com/jobs/view/4505110181/) — LinkedIn
+- 📍 **Location:** Bellevue, WA
 - 🕒 **Posted:** 2026-12-21
 
 ### [Associate Fellow I, Machine Learning Engineer](https://www.linkedin.com/jobs/view/4503141121/) — Walmart Global Tech
@@ -571,10 +583,6 @@
 - 📍 **Location:** Boston, MA
 - 🕒 **Posted:** 2026-12-21
 
-### [Senior Software Engineer (.NET)](https://www.linkedin.com/jobs/view/4500183498/) — DeWinter Group
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-21
-
 ### [Senior Model-Based Systems Engineer](https://www.linkedin.com/jobs/view/4505105404/) — STR
 - 📍 **Location:** Greater Boston
 - 🕒 **Posted:** 2026-12-21
@@ -584,6 +592,10 @@
 - 🕒 **Posted:** 2026-12-21
 
 ### [Senior Platform Data Engineer](https://www.linkedin.com/jobs/view/4499747516/) — DeWinter Group
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-21
+
+### [Senior Software Engineer (.NET)](https://www.linkedin.com/jobs/view/4500183498/) — DeWinter Group
 - 📍 **Location:** Boston, MA
 - 🕒 **Posted:** 2026-12-21
 
@@ -671,6 +683,10 @@
 - 📍 **Location:** Englewood, CO
 - 🕒 **Posted:** 2026-12-21
 
+### [Research Data Engineer - Information Technology Senior Professional](https://www.linkedin.com/jobs/view/4503139141/) — University of Colorado
+- 📍 **Location:** Aurora, CO
+- 🕒 **Posted:** 2026-12-21
+
 ### [Java Software Developer- Security Remediation - Remote](https://www.linkedin.com/jobs/view/4504081744/) — Prominent
 - 📍 **Location:** Greenwood Village, CO
 - 🕒 **Posted:** 2026-12-21
@@ -683,14 +699,6 @@
 - 📍 **Location:** Westminster, CO
 - 🕒 **Posted:** 2026-12-21
 
-### [Research Data Engineer - Information Technology Senior Professional](https://www.linkedin.com/jobs/view/4503139141/) — University of Colorado
-- 📍 **Location:** Aurora, CO
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Software Engineer (.NET Full Stack)](https://www.linkedin.com/jobs/view/4504062788/) — Coforge
-- 📍 **Location:** Dallas-Fort Worth Metroplex
-- 🕒 **Posted:** 2026-12-21
-
 ### [Lead Software Engineer (Java Microservices & Cloud Architecture)](https://www.linkedin.com/jobs/view/4505104008/) — U.S. Bank
 - 📍 **Location:** Irving, TX
 - 🕒 **Posted:** 2026-12-21
@@ -701,6 +709,10 @@
 
 ### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4504070952/) — Scotiabank - Global Banking and Markets
 - 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-21
+
+### [Senior Software Engineer (.NET Full Stack)](https://www.linkedin.com/jobs/view/4504062788/) — Coforge
+- 📍 **Location:** Dallas-Fort Worth Metroplex
 - 🕒 **Posted:** 2026-12-21
 
 ### [Technical Lead – SRE and Platform Engineering](https://www.linkedin.com/jobs/view/4503132351/) — Mary Kay Global
@@ -799,14 +811,10 @@
 - 📍 **Location:** Hopkins, MN
 - 🕒 **Posted:** 2026-12-21
 
-### [Software Engineering Intern](https://www.linkedin.com/jobs/view/4504889513/) — PURIS
-- 📍 **Location:** Minneapolis, MN
-- 🕒 **Posted:** 2026-12-21
-
 ### [Software Engineering Manager](https://www.linkedin.com/jobs/view/4505119173/) — Strategic Education, Inc
 - 📍 **Location:** Minneapolis, MN
 - 🕒 **Posted:** 2026-12-21
 
-### [Systems Engineer - Dedicated](https://www.linkedin.com/jobs/view/4504897366/) — Atlas Technica
+### [Software Engineering Intern](https://www.linkedin.com/jobs/view/4504889513/) — PURIS
 - 📍 **Location:** Minneapolis, MN
 - 🕒 **Posted:** 2026-12-21
