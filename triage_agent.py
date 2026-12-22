@@ -404,7 +404,43 @@ def make_call_model(model: str, use_npu: bool = False, use_ai_server: bool = Fal
     """
     if use_ai_server:
         server_url = (ai_server_url or os.environ.get("OLLAMA_BASE_URL", "http://192.168.0.133:11434/v1")).rstrip("/")
-        server_model = ai_server_model or "qwen2.5:7b"
+        server_model = ai_server_model or "gemma4:e2b"
+        is_ollama = (":11434" in server_url.lower()) or ("ollama" in server_url.lower())
+
+        if is_ollama:
+            base_root = server_url[:-3] if server_url.endswith("/v1") else server_url
+            chat_ep = f"{base_root}/api/chat"
+
+            def call_ai_server(static_prefix: str, job_prompt: str) -> str:
+                payload = json.dumps({
+                    "model": server_model,
+                    "messages": [
+                        {"role": "system", "content": static_prefix},
+                        {"role": "user", "content": job_prompt},
+                    ],
+                    "format": "json",
+                    "stream": False,
+                    "think": False,
+                    "keep_alive": "60m",
+                }).encode("utf-8")
+                req = urllib.request.Request(
+                    chat_ep,
+                    data=payload,
+                    headers={"Content-Type": "application/json"},
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                inp = int(body.get("prompt_eval_count") or 0)
+                out = int(body.get("eval_count") or 0)
+                global_token_usage["input"] += inp
+                global_token_usage["output"] += out
+                global_token_usage["last_input"] = inp
+                global_token_usage["last_output"] = out
+                return (body.get("message") or {}).get("content", "")
+
+            print(f"🧠 backend: Dedicated Ollama AI Server ({chat_ep} - {server_model}, think=False)")
+            return call_ai_server
 
         try:
             from openai import OpenAI

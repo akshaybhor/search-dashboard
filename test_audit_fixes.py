@@ -320,6 +320,48 @@ class TestAuditFixes(unittest.TestCase):
             self.assertEqual(written["summary"]["oraclehcm_count"], 0)
             self.assertEqual(len(written["smartrecruiters"]), 1)
 
+    def test_triage_agent_ollama_think_false_and_keep_alive(self):
+        import triage_agent
+
+        captured = {}
+
+        class _MockResp:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+            def read(self):
+                return json.dumps({
+                    "message": {"content": '{"score": 85}'},
+                    "prompt_eval_count": 42,
+                    "eval_count": 7,
+                }).encode("utf-8")
+
+        def _fake_urlopen(req, timeout=None):
+            captured["url"] = req.full_url
+            captured["timeout"] = timeout
+            captured["payload"] = json.loads(req.data.decode("utf-8"))
+            return _MockResp()
+
+        with patch.object(triage_agent.urllib.request, "urlopen", side_effect=_fake_urlopen):
+            fn = triage_agent.make_call_model(
+                "gemma4:e2b",
+                use_ai_server=True,
+                ai_server_url="http://localhost:11434/v1",
+                ai_server_model="gemma4:e2b",
+            )
+            out = fn("SYSTEM", "JOB")
+
+        self.assertEqual(out, '{"score": 85}')
+        self.assertEqual(captured["url"], "http://localhost:11434/api/chat")
+        self.assertEqual(captured["timeout"], 60)
+        self.assertEqual(captured["payload"]["model"], "gemma4:e2b")
+        self.assertFalse(captured["payload"]["think"])
+        self.assertEqual(captured["payload"]["keep_alive"], "60m")
+        self.assertEqual(captured["payload"]["format"], "json")
+
 
 if __name__ == "__main__":
     unittest.main()
