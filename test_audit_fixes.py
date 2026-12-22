@@ -242,6 +242,84 @@ class TestAuditFixes(unittest.TestCase):
         self.assertTrue(any("careers.alpha-corp".replace("-", "") in u or "careers.alphacorp.com" in u for u in probed_urls))
         self.assertFalse(any("betasystems" in u for u in probed_urls))
 
+    def test_generate_daily_queue_fast_ats_summary_has_oraclehcm_count_and_dedups_sr_case(self):
+        import os
+        import sys
+        import tempfile
+        import generate_daily_queue as gdq
+
+        now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        fake_jobs = {
+            "jobs": [
+                {
+                    "company": "Boyd Gaming",
+                    "title": "Sr Data Engineer",
+                    "location": "Remote, US",
+                    "ats": "SmartRecruiters",
+                    "direct_url": "https://jobs.smartrecruiters.com/BoydGaming/3743990017569296",
+                    "url": "https://jobs.smartrecruiters.com/BoydGaming/3743990017569296",
+                    "first_seen": now_iso,
+                    "fit_score": 80,
+                },
+                {
+                    "company": "Boyd Gaming",
+                    "title": "Sr Data Engineer",
+                    "location": "Remote, US",
+                    "ats": "SmartRecruiters",
+                    "direct_url": "https://jobs.smartrecruiters.com/boydgaming/3743990017569296",
+                    "url": "https://jobs.smartrecruiters.com/boydgaming/3743990017569296",
+                    "first_seen": now_iso,
+                    "fit_score": 80,
+                },
+                {
+                    "company": "Oracle",
+                    "title": "Core Infrastructure Engineer",
+                    "location": "Austin, TX",
+                    "ats": "OracleHCM",
+                    "direct_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950",
+                    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950",
+                    "first_seen": now_iso,
+                    "fit_score": 85,
+                },
+            ]
+        }
+
+        with tempfile.TemporaryDirectory() as tmp:
+            all_path = os.path.join(tmp, "all_jobs.json")
+            scores_path = os.path.join(tmp, "scores.json")
+            out_json = os.path.join(tmp, "sniper.json")
+            out_txt = os.path.join(tmp, "sniper.txt")
+            with open(all_path, "w", encoding="utf-8") as f:
+                json.dump(fake_jobs, f)
+            with open(scores_path, "w", encoding="utf-8") as f:
+                json.dump({}, f)
+
+            q = None
+            orig_load = gdq.build_daily_queue
+
+            def _wrapped_build(**kwargs):
+                nonlocal q
+                q = orig_load(**kwargs)
+                return q
+
+            import auto_apply.core.liveness_filter as lf
+            with patch.object(gdq, "ALL_JOBS_PATH", all_path), \
+                 patch.object(gdq, "SCORES_PATH", scores_path), \
+                 patch.object(gdq, "DAILY_DIR", tmp), \
+                 patch.object(gdq, "build_daily_queue", side_effect=_wrapped_build), \
+                 patch.object(lf, "filter_live_jobs", side_effect=lambda items: items), \
+                 patch.object(sys, "argv", [
+                     "generate_daily_queue.py", "--min-score", "50", "--lookback", "48",
+                     "--ats", "greenhouse", "ashby", "lever", "rippling", "smartrecruiters",
+                     "--skip-enrich", "--out-json", out_json, "--out-txt", out_txt,
+                 ]):
+                gdq.main()
+
+            written = json.load(open(out_json, encoding="utf-8"))
+            self.assertIn("oraclehcm_count", written["summary"])
+            self.assertEqual(written["summary"]["oraclehcm_count"], 0)
+            self.assertEqual(len(written["smartrecruiters"]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

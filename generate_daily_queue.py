@@ -369,9 +369,10 @@ def build_daily_queue(min_score: int = 50, max_hours: int = 48, allowed_ats: set
         if fit_score < min_score:
             continue
 
-        if direct_url in seen_urls:
+        seen_key = direct_url.strip().lower().rstrip("/")
+        if seen_key in seen_urls:
             continue
-        seen_urls.add(direct_url)
+        seen_urls.add(seen_key)
 
         first_seen_val = job.get("first_seen", "") or job.get("scraped_at", "")
         ts_ref = first_seen_val or job.get("date_posted", "")
@@ -476,12 +477,12 @@ def main():
         try:
             from auto_apply.core.liveness_filter import filter_live_jobs
             print("🔍 [Pre-Apply] Running rapid HTTP liveness verification on candidate queues...")
-            for k in ("greenhouse", "ashby", "workday", "lever", "smartrecruiters", "rippling", "universal"):
+            for k in ("greenhouse", "ashby", "workday", "lever", "smartrecruiters", "rippling", "oraclehcm", "universal"):
                 if queue.get(k):
                     queue[k] = filter_live_jobs(queue[k])
 
             all_eligible = sorted(
-                queue["greenhouse"] + queue["ashby"] + queue["workday"] + queue["lever"] + queue["smartrecruiters"] + queue["rippling"] + queue["universal"],
+                queue["greenhouse"] + queue["ashby"] + queue["workday"] + queue["lever"] + queue["smartrecruiters"] + queue["rippling"] + queue.get("oraclehcm", []) + queue["universal"],
                 key=_fresh_priority_sort_key,
                 reverse=True,
             )
@@ -494,6 +495,7 @@ def main():
                 "lever_count": len(queue["lever"]),
                 "smartrecruiters_count": len(queue["smartrecruiters"]),
                 "rippling_count": len(queue["rippling"]),
+                "oraclehcm_count": len(queue.get("oraclehcm", [])),
                 "universal_count": len(queue["universal"]),
             }
         except Exception as e:
@@ -529,15 +531,15 @@ def main():
                 f.write(f"{item['url']}\n")
 
     print(f"✅ Daily Queue successfully generated in '{os.path.dirname(out_json)}':")
-    print(f"   • Total Eligible Roles (Score >={args.min_score}, Lookback {args.lookback}h): {queue['summary']['total']}")
-    print(f"     - Greenhouse:      {queue['summary']['greenhouse_count']}")
-    print(f"     - Ashby:           {queue['summary']['ashby_count']}")
-    print(f"     - Workday:         {queue['summary']['workday_count']}")
-    print(f"     - Lever:           {queue['summary']['lever_count']}")
-    print(f"     - SmartRecruiters: {queue['summary']['smartrecruiters_count']}")
-    print(f"     - Rippling:        {queue['summary']['rippling_count']}")
-    print(f"     - OracleHCM:       {queue['summary']['oraclehcm_count']}")
-    print(f"     - Universal:       {queue['summary']['universal_count']}")
+    print(f"   • Total Eligible Roles (Score >={args.min_score}, Lookback {args.lookback}h): {queue['summary'].get('total', 0)}")
+    print(f"     - Greenhouse:      {queue['summary'].get('greenhouse_count', 0)}")
+    print(f"     - Ashby:           {queue['summary'].get('ashby_count', 0)}")
+    print(f"     - Workday:         {queue['summary'].get('workday_count', 0)}")
+    print(f"     - Lever:           {queue['summary'].get('lever_count', 0)}")
+    print(f"     - SmartRecruiters: {queue['summary'].get('smartrecruiters_count', 0)}")
+    print(f"     - Rippling:        {queue['summary'].get('rippling_count', 0)}")
+    print(f"     - OracleHCM:       {queue['summary'].get('oraclehcm_count', 0)}")
+    print(f"     - Universal:       {queue['summary'].get('universal_count', 0)}")
     print(f"   • Files created: {out_json}, {out_txt}")
 
 
