@@ -2059,6 +2059,12 @@
     "probed_at": "2026-11-16",
     "status": "not_found"
   },
+  "arrowhead-intermediaries": {
+    "jobs_seen": 1,
+    "name": "Arrowhead Intermediaries",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "arrowhead-pharmaceuticals": {
     "jobs_seen": 1,
     "name": "Arrowhead Pharmaceuticals",
@@ -3661,6 +3667,12 @@
     "probed_at": "2026-11-28",
     "status": "not_found"
   },
+  "bmc-software": {
+    "jobs_seen": 1,
+    "name": "BMC Software",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "bmo-us": {
     "jobs_seen": 2,
     "name": "BMO U.S.",
@@ -3819,6 +3831,12 @@
     "jobs_seen": 6,
     "name": "Boston University",
     "probed_at": "2026-11-09",
+    "status": "not_found"
+  },
+  "boulder-connect": {
+    "jobs_seen": 10,
+    "name": "Boulder Connect",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "bouvet-asa": {
@@ -4053,6 +4071,14 @@
     "probed_at": "2026-11-09",
     "status": "not_found"
   },
+  "brooks-running": {
+    "ats": "Lever",
+    "career_url": "https://jobs.lever.co/brooksrunning",
+    "name": "Brooks Running",
+    "probed_at": "2026-12-26",
+    "status": "found",
+    "total_jobs": 2
+  },
   "brooksource": {
     "jobs_seen": 5,
     "name": "Brooksource",
@@ -4097,6 +4123,12 @@
     "probed_at": "2026-12-15",
     "status": "not_found"
   },
+  "btig": {
+    "jobs_seen": 2,
+    "name": "BTIG",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "bubble": {
     "ats": "Ashby",
     "career_url": "https://jobs.ashbyhq.com/bubble",
@@ -4127,6 +4159,12 @@
     "jobs_seen": 1,
     "name": "Bull",
     "probed_at": "2026-12-22",
+    "status": "not_found"
+  },
+  "bullhorn-middleware-test-company": {
+    "jobs_seen": 1,
+    "name": "Bullhorn Middleware Test Company",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "burgeon-it-services": {
@@ -4299,6 +4337,12 @@
     "jobs_seen": 1,
     "name": "California School Employees Association",
     "probed_at": "2026-12-11",
+    "status": "not_found"
+  },
+  "california-state-university-fullerton": {
+    "jobs_seen": 1,
+    "name": "California State University, Fullerton",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "caliola-engineering": {
@@ -4843,6 +4887,12 @@
     "jobs_seen": 1,
     "name": "Cerence AI",
     "probed_at": "2026-11-29",
+    "status": "not_found"
+  },
+  "ceres": {
+    "jobs_seen": 1,
+    "name": "CERES Group",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "certaai": {
@@ -5761,6 +5811,12 @@
     "probed_at": "2026-11-08",
     "status": "not_found"
   },
+  "compassion-international": {
+    "jobs_seen": 1,
+    "name": "Compassion International",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "complete-automation-controls": {
     "ats": "Ashby",
     "career_url": "https://jobs.ashbyhq.com/complete",
@@ -6109,6 +6165,12 @@
     "jobs_seen": 2,
     "name": "Corient",
     "probed_at": "2026-11-13",
+    "status": "not_found"
+  },
+  "cornell-fitness-centers": {
+    "jobs_seen": 1,
+    "name": "Cornell Fitness Centers",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "cornerstone-technology-talent-services": {
@@ -7707,6 +7769,12 @@
     "probed_at": "2026-11-12",
     "status": "not_found"
   },
+  "eccalon": {
+    "jobs_seen": 2,
+    "name": "Eccalon, LLC",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "ece-global": {
     "jobs_seen": 1,
     "name": "ECE Global",
@@ -9209,6 +9277,12 @@
     "probed_at": "2026-12-15",
     "status": "not_found"
   },
+  "flexivan": {
+    "jobs_seen": 1,
+    "name": "FlexiVan",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "flexjet": {
     "jobs_seen": 4,
     "name": "Flexjet",
@@ -9919,6 +9993,12 @@
     "probed_at": "2026-11-10",
     "status": "not_found"
   },
+  "gea": {
+    "jobs_seen": 1,
+    "name": "GEA Group",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "gei-consultants": {
     "jobs_seen": 1,
     "name": "GEI Consultants, Inc.",
@@ -10619,6 +10699,12 @@
     "probed_at": "2026-11-22",
     "status": "not_found"
   },
+  "hader-solutions": {
+    "jobs_seen": 9,
+    "name": "Hader Solutions",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "hadrian": {
     "jobs_seen": 6,
     "name": "Hadrian",
@@ -10745,6 +10831,12 @@
     "jobs_seen": 2,
     "name": "Harris Computer",
     "probed_at": "2026-11-25",
+    "status": "not_found"
+  },
+  "harris-teeter": {
+    "jobs_seen": 1,
+    "name": "Harris Teeter",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "harrison-clarke": {
@@ -12567,6 +12659,12 @@
     "probed_at": "2026-11-25",
     "status": "not_found"
   },
+  "j-dubroy-consulting": {
+    "jobs_seen": 1,
+    "name": "J Dubroy Consulting",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "jabil": {
     "jobs_seen": 2,
     "name": "Jabil",
@@ -14049,6 +14147,12 @@
     "status": "found",
     "total_jobs": 23
   },
+  "lone-star-national-bank": {
+    "jobs_seen": 1,
+    "name": "Lone Star National Bank",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "longbridge-singapore": {
     "jobs_seen": 1,
     "name": "Longbridge Singapore",
@@ -14517,6 +14621,12 @@
     "probed_at": "2026-12-12",
     "status": "not_found"
   },
+  "marmon-foodservice": {
+    "jobs_seen": 1,
+    "name": "Marmon Foodservice Technologies",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "marsh-agency": {
     "jobs_seen": 2,
     "name": "Marsh Agency",
@@ -14583,6 +14693,12 @@
     "jobs_seen": 2,
     "name": "MathCo",
     "probed_at": "2026-11-27",
+    "status": "not_found"
+  },
+  "mathnasium---the-math-learning-center": {
+    "jobs_seen": 1,
+    "name": "Mathnasium - The Math Learning Center",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "mathworks": {
@@ -14675,6 +14791,12 @@
     "jobs_seen": 1,
     "name": "MaximaTek",
     "probed_at": "2026-11-27",
+    "status": "not_found"
+  },
+  "maximus": {
+    "jobs_seen": 1,
+    "name": "Maximus",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "maxit-consulting---max-corporate": {
@@ -16503,6 +16625,12 @@
     "probed_at": "2026-12-14",
     "status": "not_found"
   },
+  "norrin": {
+    "jobs_seen": 1,
+    "name": "Norrin",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "norsk-helsenett-sf": {
     "jobs_seen": 2,
     "name": "Norsk helsenett SF",
@@ -17241,6 +17369,12 @@
     "jobs_seen": 40,
     "name": "Optum",
     "probed_at": "2026-11-07",
+    "status": "not_found"
+  },
+  "opw-retail-fueling": {
+    "jobs_seen": 1,
+    "name": "OPW Retail Fueling",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "ora-apps": {
@@ -22417,6 +22551,12 @@
     "probed_at": "2026-11-07",
     "status": "not_found"
   },
+  "straiker": {
+    "jobs_seen": 3,
+    "name": "Straiker",
+    "probed_at": "2026-12-26",
+    "status": "not_found"
+  },
   "straive": {
     "jobs_seen": 2,
     "name": "Straive",
@@ -22751,6 +22891,12 @@
     "jobs_seen": 1,
     "name": "Swire Coca-Cola, USA",
     "probed_at": "2026-11-22",
+    "status": "not_found"
+  },
+  "swiss-re": {
+    "jobs_seen": 1,
+    "name": "Swiss Re",
+    "probed_at": "2026-12-26",
     "status": "not_found"
   },
   "switchthink-solutions": {
