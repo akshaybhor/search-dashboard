@@ -1,160 +1,112 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-27 01:10 UTC*
+*Last updated: 2026-12-27 06:05 UTC*
 
-**39 new role(s)** since last run · 46 total in last 5h
+**27 new role(s)** since last run · 31 total in last 5h
 
-### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4500065980/) — Leap Metrics
-- 📍 **Location:** Dallas-Fort Worth Metroplex
-- 🕒 **Posted:** 2026-12-26
-
-### [Software Engineer - Power Platform](https://www.linkedin.com/jobs/view/4503901840/) — AIS (Applied Information Sciences)
-- 📍 **Location:** Washington, DC
-- 🕒 **Posted:** 2026-12-26
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4478623830/) — Morgan, Lewis & Bockius LLP
-- 📍 **Location:** Greater Philadelphia
-- 🕒 **Posted:** 2026-12-26
-
-### [Senior Software Engineer, Platform](https://www.linkedin.com/jobs/view/4504706689/) — Oracle
-- 📍 **Location:** Nashville, TN
-- 🕒 **Posted:** 2026-12-26
-
-### [Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4500516107/) — Retail Success Co
-- 📍 **Location:** Overland Park, KS
-- 🕒 **Posted:** 2026-12-26
-
-### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4505507228/) — ejobs Finland
-- 📍 **Location:** Phoenix, AZ
-- 🕒 **Posted:** 2026-12-26
-
-### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4505291955/) — ejobs Finland
-- 📍 **Location:** Tucson, AZ
-- 🕒 **Posted:** 2026-12-26
-
-### [Backend Software Engineer (Node.Js, SQL)](https://www.linkedin.com/jobs/view/4505285544/) — Superworq
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [Software Developer](https://www.linkedin.com/jobs/view/4504719071/) — Netrolynx AI
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [Senior Systems Engineer - HPC & GPU Infrastructure](https://www.linkedin.com/jobs/view/4505295752/) — Base-2 Solutions
-- 📍 **Location:** Bethesda, MD
-- 🕒 **Posted:** 2026-12-26
-
-### [Systems Engineer – Data Center Liquid Cooling](https://www.linkedin.com/jobs/view/4501303496/) — Navigate Search
-- 📍 **Location:** Dallas County, TX
-- 🕒 **Posted:** 2026-12-26
-
-### [Systems Engineer - Data Center Liquid Cooling](https://www.linkedin.com/jobs/view/4501099532/) — Navigate Search
-- 📍 **Location:** Harris County, TX
-- 🕒 **Posted:** 2026-12-26
-
-### [Systems Engineer](https://www.linkedin.com/jobs/view/4505505385/) — iSphere Global
-- 📍 **Location:** Elmhurst, IL
-- 🕒 **Posted:** 2026-12-26
-
-### [Senior Systems Engineer](https://www.linkedin.com/jobs/view/4505514035/) — Base-2 Solutions
-- 📍 **Location:** Bethesda, MD
-- 🕒 **Posted:** 2026-12-26
-
-### [Cloud Engineer](https://www.linkedin.com/jobs/view/4504705711/) — Netrolynx AI
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [Software Engineer (Java, Node.Js)](https://www.linkedin.com/jobs/view/4505277959/) — Superworq
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [Controls/Automation Systems Engineer](https://www.linkedin.com/jobs/view/4420445640/) — Polaris Inc.
-- 📍 **Location:** Huntsville, AL
-- 🕒 **Posted:** 2026-12-26
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4373625591/) — Bastion Technologies, Inc.
-- 📍 **Location:** Fort Worth, TX
-- 🕒 **Posted:** 2026-12-26
-
-### [DevOps Engineer, Sr.](https://www.linkedin.com/jobs/view/4505287450/) — Superworq
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [Platform Engineer](https://www.linkedin.com/jobs/view/4505505455/) — Base-2 Solutions
-- 📍 **Location:** Bethesda, MD
-- 🕒 **Posted:** 2026-12-26
-
-### [Data & AI Engineer III (Hybrid)](https://www.linkedin.com/jobs/view/4504867252/) — Globe Life
-- 📍 **Location:** McKinney, TX
-- 🕒 **Posted:** 2026-12-26
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4505295134/) — Superworq
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [AI Engineer - Public Sector](https://www.linkedin.com/jobs/view/4428882890/) — Unstructured
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [AI Engineer - Remote](https://www.linkedin.com/jobs/view/4505278871/) — Superworq
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [AI/ML Engineer II](https://www.linkedin.com/jobs/view/4505279835/) — Superworq
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [Applied AI Engineer](https://www.linkedin.com/jobs/view/4506624301/) — Ramp
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-26
-
-### [Senior AI Engineer, Forward Deployed](https://www.linkedin.com/jobs/view/4506623409/) — RADcube
-- 📍 **Location:** Carmel, IN
-- 🕒 **Posted:** 2026-12-26
-
-### [Applied AI Engineer](https://www.linkedin.com/jobs/view/4506627166/) — Ramp
+### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4506620999/) — Weave Bio
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-26
 
-### [Machine Learning Engineer II](https://www.linkedin.com/jobs/view/4505283589/) — Superworq
+### [R&D C++ Software Developer](https://www.linkedin.com/jobs/view/4506644018/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4479629099/) — Ally
+- 📍 **Location:** Detroit, MI
+- 🕒 **Posted:** 2026-12-26
+
+### [Software Engineering Scientist](https://www.linkedin.com/jobs/view/4506644016/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [Software Engineer, Order System](https://www.linkedin.com/jobs/view/4501858970/) — Temu
 - 📍 **Location:** United States
 - 🕒 **Posted:** 2026-12-26
 
-### [ML Engineer](https://www.linkedin.com/jobs/view/4505283588/) — Superworq
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4504718388/) — Domino's
+- 📍 **Location:** Ann Arbor, MI
+- 🕒 **Posted:** 2026-12-26
+
+### [Hardware Systems Architect / Systems Engineering Lead](https://www.linkedin.com/jobs/view/4506637157/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [Design Assurance Systems Engineering Scientist](https://www.linkedin.com/jobs/view/4506625699/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [Linux Server Systems Engineer](https://www.linkedin.com/jobs/view/4505503807/) — Base-2 Solutions
+- 📍 **Location:** Bethesda, MD
+- 🕒 **Posted:** 2026-12-26
+
+### [OT Network & Site Infrastructure Engineer](https://www.linkedin.com/jobs/view/4506635049/) — Intersect
+- 📍 **Location:** Amarillo, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [GPU Software Engineer (CUDA/C++)](https://www.linkedin.com/jobs/view/4504703983/) — TekPillar®
 - 📍 **Location:** United States
 - 🕒 **Posted:** 2026-12-26
 
-### [Applied AI Engineer, Fullstack](https://www.linkedin.com/jobs/view/4506623453/) — Ramp
-- 📍 **Location:** San Francisco, CA
+### [Full Stack Cloud Architect / Systems Engineering Lead](https://www.linkedin.com/jobs/view/4506631347/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
 - 🕒 **Posted:** 2026-12-26
 
-### [Network DevOps Engineer](https://www.linkedin.com/jobs/view/4505290919/) — Headway Tek Inc
-- 📍 **Location:** Palo Alto, CA
+### [DevOps Software Engineer](https://www.linkedin.com/jobs/view/4505520008/) — Base-2 Solutions
+- 📍 **Location:** Bethesda, MD
 - 🕒 **Posted:** 2026-12-26
 
-### [Applied AI Engineer, Fullstack](https://www.linkedin.com/jobs/view/4506627167/) — Ramp
-- 📍 **Location:** New York, NY
+### [R&D DevSecOps Engineering Scientist](https://www.linkedin.com/jobs/view/4506621960/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
 - 🕒 **Posted:** 2026-12-26
 
-### [Senior Software Engineer](https://www.linkedin.com/jobs/view/4505505431/) — ejobs Finland
-- 📍 **Location:** Los Angeles, CA
+### [Appian Software Developer/Integrator](https://www.linkedin.com/jobs/view/4505509511/) — Base-2 Solutions
+- 📍 **Location:** Bethesda, MD
 - 🕒 **Posted:** 2026-12-26
 
-### [Senior Software Engineer - Data](https://www.linkedin.com/jobs/view/4465078192/) — All Your BI
-- 📍 **Location:** Rotterdam and The Hague
+### [Senior AI/ML Engineer](https://www.linkedin.com/jobs/view/4504732084/) — lululemon
+- 📍 **Location:** Seattle, WA
 - 🕒 **Posted:** 2026-12-26
 
-### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4465065221/) — All Your BI
-- 📍 **Location:** Rotterdam and The Hague
+### [R&D Data Analysis and Machine Learning Software Engineer](https://www.linkedin.com/jobs/view/4506636134/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
 - 🕒 **Posted:** 2026-12-26
 
-### [Computer Vision Engineer](https://www.linkedin.com/jobs/view/4504700933/) — Ajlouni & Co
-- 📍 **Location:** Jordan
+### [R&D Data Analysis and Machine Learning Software Engineer (Engineering Scientist Associate)](https://www.linkedin.com/jobs/view/4506635157/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
 - 🕒 **Posted:** 2026-12-26
 
-### [Lead Software Engineer](https://www.linkedin.com/jobs/view/4372167013/) — Las Vegas Sands Corp.
-- 📍 **Location:** Dallas, TX
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4505508350/) — Talemexa
+- 📍 **Location:** United States
 - 🕒 **Posted:** 2026-12-26
 
-### [Systems Engineer – Data Center Liquid Cooling](https://www.linkedin.com/jobs/view/4506625255/) — Navigate Search
-- 📍 **Location:** Dallas County, TX
+### [Purdue Global Machine Learning and Software Engineer - Temporary Support | Remote, Grant-Funded](https://www.linkedin.com/jobs/view/4505500881/) — Purdue University Institute of CHIPS and AI
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-26
+
+### [AI Engineer](https://www.linkedin.com/jobs/view/4505518115/) — Makoons Play School
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-26
+
+### [Robotics Software Engineer](https://www.linkedin.com/jobs/view/4506641016/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [R&D Software Engineer (ESA)](https://www.linkedin.com/jobs/view/4506644015/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [R&D Software Developer (Engineering Scientist)](https://www.linkedin.com/jobs/view/4506637156/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [Systems Engineering Process Engineering Scientist](https://www.linkedin.com/jobs/view/4506624746/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [Security Systems Engineering Scientist](https://www.linkedin.com/jobs/view/4506633207/) — The University of Texas at Austin
+- 📍 **Location:** Austin, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [Machine Learning Engineer – 3D Gaussian Splatting & Neural Rendering](https://www.linkedin.com/jobs/view/4506638006/) — LIT8
+- 📍 **Location:** Greater Paris Metropolitan Region
 - 🕒 **Posted:** 2026-12-26
