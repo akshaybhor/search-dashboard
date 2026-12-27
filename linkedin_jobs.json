@@ -1,22 +1,22 @@
 {
-  "scraped_at": "2026-12-27 17:16 UTC",
-  "total": 201,
-  "new_count": 142,
+  "scraped_at": "2026-12-27 20:04 UTC",
+  "total": 120,
+  "new_count": 54,
   "jobs": [
-    {
-      "company": "Milacron",
-      "title": "Controls Software Engineer II",
-      "location": "Batavia, OH",
-      "url": "https://www.linkedin.com/jobs/view/4456385861/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
     {
       "company": "Henderson Scott US",
       "title": "Sr. Manager, Data Engineering and MLOps",
       "location": "Cincinnati, OH",
       "url": "https://www.linkedin.com/jobs/view/4505535060/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Jacobs",
+      "title": "Fire Safety - Life Safety Systems Engineer (Semiconductor)",
+      "location": "Cincinnati, OH",
+      "url": "https://www.linkedin.com/jobs/view/4429731327/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -31,46 +31,10 @@
       "remote": false
     },
     {
-      "company": "ExtraHop",
-      "title": "Senior Software Engineer | Middleware",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4476918015/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Plaid",
-      "title": "Software Engineer, Backend",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4410261275/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Rippling",
-      "title": "Senior Software Engineer, Backend - Platform",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4466488195/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Plaid",
-      "title": "Senior Software Engineer, Backend",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4410255594/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Clean Harbors",
-      "title": "Senior Software Engineer",
-      "location": "Norwell, MA",
-      "url": "https://www.linkedin.com/jobs/view/4474192291/",
+      "company": "Snap Inc.",
+      "title": "Software Engineer, Backend, Level 5",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4474539939/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -94,37 +58,64 @@
       "remote": false
     },
     {
-      "company": "Plaid",
-      "title": "Senior Software Engineer, Backend",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4410272050/",
+      "company": "NetApp",
+      "title": "Software Engineer - Cloud Engineering (C++)",
+      "location": "Waltham, MA",
+      "url": "https://www.linkedin.com/jobs/view/4504736748/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Coinbase",
-      "title": "Senior Software Engineer (Institutional, Foundations)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4475026501/",
+      "company": "Cox Automotive Inc.",
+      "title": "Software Engineer II",
+      "location": "Carmel, IN",
+      "url": "https://www.linkedin.com/jobs/view/4491060083/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "OpenAI",
-      "title": "Software Engineer, API Frontiers",
+      "company": "Microsoft",
+      "title": "Software Engineer II - XBOX",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4506654163/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "NetApp",
+      "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
+      "location": "Morrisville, NC",
+      "url": "https://www.linkedin.com/jobs/view/4504753000/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Roadie",
+      "title": "Senior Software Engineer - Backend",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4463925703/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "McKesson",
+      "title": "Software Engineer \u2013 Pricing Applications",
+      "location": "Richmond, VA",
+      "url": "https://www.linkedin.com/jobs/view/4483113500/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Cape",
+      "title": "Software Engineer, Backend",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4464838510/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, API Frontiers",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4464841499/",
+      "url": "https://www.linkedin.com/jobs/view/4317483397/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -148,10 +139,10 @@
       "remote": false
     },
     {
-      "company": "GE Vernova",
-      "title": "Senior Systems Engineer \u2013 Drivetrain Retrofits",
-      "location": "Schenectady, NY",
-      "url": "https://www.linkedin.com/jobs/view/4489811020/",
+      "company": "Shamrock Trading Corporation",
+      "title": "Senior Systems Engineer",
+      "location": "Overland Park, KS",
+      "url": "https://www.linkedin.com/jobs/view/4454626891/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -166,46 +157,19 @@
       "remote": false
     },
     {
+      "company": "HuntingCube",
+      "title": "Senior Backend Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506664189/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
       "company": "ATEC Spine",
       "title": "Senior Software Engineer, Valence",
       "location": "Carlsbad, CA",
       "url": "https://www.linkedin.com/jobs/view/4436883010/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, LLVM Compiler",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4463992558/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Garmin",
-      "title": "Software Engineer - Fitness Wearables",
-      "location": "Olathe, KS",
-      "url": "https://www.linkedin.com/jobs/view/4482791859/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "CesiumAstro",
-      "title": "Senior Flight Software Engineer",
-      "location": "Denver Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4490766647/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "NetApp",
-      "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
-      "location": "Morrisville, NC",
-      "url": "https://www.linkedin.com/jobs/view/4504753000/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -220,6 +184,24 @@
       "remote": false
     },
     {
+      "company": "RTX",
+      "title": "Senior Software Engineer",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4429910299/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Applied Materials",
+      "title": "Software Engineer III (E3)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496189086/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "ATEC Spine",
       "title": "Software Engineer II, Valence",
       "location": "Carlsbad, CA",
@@ -229,127 +211,64 @@
       "remote": false
     },
     {
-      "company": "Quva",
-      "title": "Senior Cloud Infrastructure Engineer",
-      "location": "Sugar Land, TX",
-      "url": "https://www.linkedin.com/jobs/view/4488966101/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Salient",
-      "title": "Infrastructure Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4387771929/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Benchling",
-      "title": "Software Engineer, Cloud Infrastructure",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4483172007/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "LSEG",
-      "title": "Cloud DevOps Engineer",
-      "location": "St Louis, MO",
-      "url": "https://www.linkedin.com/jobs/view/4234684149/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
-      "location": "Tampa, FL",
-      "url": "https://www.linkedin.com/jobs/view/4480079407/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
-      "location": "San Antonio, TX",
-      "url": "https://www.linkedin.com/jobs/view/4480080427/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Siemens Digital Industries Software",
-      "title": "Software Engineer - Associate",
-      "location": "Livonia, MI",
-      "url": "https://www.linkedin.com/jobs/view/4456611969/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Plaid",
-      "title": "Senior Data Engineer",
-      "location": "Greater Seattle Area",
-      "url": "https://www.linkedin.com/jobs/view/4491029072/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Superhuman",
-      "title": "Data Engineer, Foundations",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4488996047/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Vertiv",
-      "title": "Data Engineer - Cloud/AI",
-      "location": "Westerville, OH",
-      "url": "https://www.linkedin.com/jobs/view/4369954288/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Valorem Reply",
-      "title": "Data Engineer",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4457360721/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Fuze Health",
-      "title": "Senior Data Engineer",
-      "location": "Texas, United States",
-      "url": "https://www.linkedin.com/jobs/view/4497527809/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Remote Hunter",
-      "title": "Data Engineer",
+      "company": "Raydar",
+      "title": "Senior Infrastructure Engineer",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4505514874/",
+      "url": "https://www.linkedin.com/jobs/view/4506669141/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": true
     },
     {
-      "company": "SmartRent",
-      "title": "Data Engineer",
-      "location": "Phoenix, AZ",
-      "url": "https://www.linkedin.com/jobs/view/4490524890/",
+      "company": "Microsoft",
+      "title": "Azure Cloud Infrastructure Engineer",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4465687043/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Capital One",
+      "title": "Cloud Engineer (Multi-Cloud Architecture Patterns) - CORE Technologies",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4498976331/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "iDWTeam",
+      "title": "Platform Engineer",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4505540101/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Microsoft",
+      "title": "Senior Quantum Software Engineer - HPC Infrastructure",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4491087411/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "EY",
+      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
+      "location": "Charlotte, NC",
+      "url": "https://www.linkedin.com/jobs/view/4480068910/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "EY",
+      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/4480084414/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -364,10 +283,10 @@
       "remote": false
     },
     {
-      "company": "Comcast",
-      "title": "Data Engineer 3 - Data Analytics & Business Intelligence",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4505523640/",
+      "company": "Capital One",
+      "title": "Data Engineer 4",
+      "location": "Plano, TX",
+      "url": "https://www.linkedin.com/jobs/view/4491071036/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -382,613 +301,28 @@
       "remote": false
     },
     {
-      "company": "Scale",
-      "title": "Machine Learning Engineer, Public Sector",
-      "location": "Honolulu, HI",
-      "url": "https://www.linkedin.com/jobs/view/4465822575/",
+      "company": "Comcast",
+      "title": "Data Engineer 3 - Data Analytics & Business Intelligence",
+      "location": "Philadelphia, PA",
+      "url": "https://www.linkedin.com/jobs/view/4505523640/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Plaid",
-      "title": "Senior Machine Learning Engineer - Fraud",
-      "location": "Greater Seattle Area",
-      "url": "https://www.linkedin.com/jobs/view/4466498024/",
+      "company": "Universal Music Group",
+      "title": "Senior Data Engineer",
+      "location": "Philadelphia, PA",
+      "url": "https://www.linkedin.com/jobs/view/4499424613/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Scale",
-      "title": "Senior Machine Learning Engineer, Public Sector",
-      "location": "Honolulu, HI",
-      "url": "https://www.linkedin.com/jobs/view/4465844336/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Pinterest",
-      "title": "Machine Learning Engineer, EPD Ads",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/3981020696/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Machine Learning Engineer, Level 5",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474561007/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "ACV Auctions",
-      "title": "Machine Learning Engineer III, Data",
-      "location": "Buffalo, NY",
-      "url": "https://www.linkedin.com/jobs/view/4475096668/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Plaid",
-      "title": "Senior Machine Learning Engineer - Fraud",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4466489132/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Machine Learning Engineer, Level 5",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474547524/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Plenful",
-      "title": "Senior Machine Learning Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4444171613/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Workday",
-      "title": "Machine Learning Engineer - Payroll",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4463081766/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OKX",
-      "title": "Sr. Software Engineer, Machine Learning & Data Infrastructure",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489872886/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Medallia",
-      "title": "Senior AI/ML Platform Engineer",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4481952815/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "MrBeast",
-      "title": "Senior Machine Learning Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4430133882/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Block",
-      "title": "Senior Machine Learning Engineer, Platform",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4488948538/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Boston Dynamics",
-      "title": "Atlas ML Software Engineer - Large Scale Behavior Cloning",
-      "location": "Waltham, MA",
-      "url": "https://www.linkedin.com/jobs/view/4456380956/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "RedBalloon",
-      "title": "Computer Vision Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4438499387/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "General Motors",
-      "title": "AI/ML Engineer - Model Inference",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4491093939/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Vivint",
-      "title": "Sr Software Engineer, Video Intelligence",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4422210419/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Plaid",
-      "title": "Software Engineer, Full Stack",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4410255593/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Google",
-      "title": "Software Engineer III, Infrastructure, YouTube",
-      "location": "San Bruno, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489581623/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "NetApp",
-      "title": "Software Engineer - Cloud Engineering (C++)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504747293/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Google",
-      "title": "Software Engineer III, Infrastructure, Google Cloud Platforms",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4362660451/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Superhuman",
-      "title": "Software Engineer, Full-Stack - Growth Platform",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488974987/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Verkada",
-      "title": "Senior Backend Engineer - Access Control",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4483125204/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Backend Engineer, Central Growth",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4480675350/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "General Motors",
-      "title": "Senior Software Systems Engineer, Autonomous Vehicles - Metrics & Evaluation",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4466327181/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Sunbelt Controls",
-      "title": "Automation Systems Engineer",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481964101/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Verkada",
-      "title": "Senior Systems Engineer - Camera Platform",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4465893173/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Software Engineer - Machine Bootstrap",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4464810338/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Roblox",
-      "title": "Software Engineer, Engine Infrastructure",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4464188031/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Google",
-      "title": "Senior Software Engineer, Embedded Systems/Firmware, AI and Infrastructure",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4428757739/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Sony Interactive Entertainment",
-      "title": "Software Engineer II DevEx",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4473113074/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Everpure",
-      "title": "Senior Software Engineer, Datapath",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4418531467/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "NetApp",
-      "title": "Lead Software Engineer - Cloud & Software Defined Storage Solutions (C++)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504743426/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Palantir Technologies",
-      "title": "Software Engineer, New Grad - Infrastructure",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4434149314/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "IT Systems Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481909918/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Software Engineer, Engineering Acceleration",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4445758096/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Infrastructure - Ads Infra and Ranking",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496401117/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Superhuman",
-      "title": "Data Engineer, Foundations",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488995165/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Data Engineer",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4456062235/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Data Engineer, Meta Superintelligence Labs",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4463480913/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Data Engineer, Hardware & Consumer Devices",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472801061/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Data Engineer, Product Analytics",
-      "location": "Burlingame, CA",
-      "url": "https://www.linkedin.com/jobs/view/4427314650/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Zipline",
-      "title": "Senior Full Stack Software Engineer, Data",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4491001983/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Capital One",
-      "title": "AI Engineer 5 (FM Hosting, LLM inference)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498915447/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Pinterest",
-      "title": "Sr. Machine Learning Engineer, EPD Ads",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/3981023528/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Google",
-      "title": "Senior Software Engineer, AI/ML GenAI, AI and Infrastructure",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4464124363/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Nebius",
-      "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4444263541/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Google",
-      "title": "Senior Software Engineer, AI/ML, AI and Infrastructure",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4455635350/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Anyscale",
-      "title": "Software Engineer (Ray Data)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4454132401/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "General Motors",
-      "title": "2027 Summer Intern - AI/ML Engineer, Autonomous Vehicle: Simulation",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474575962/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Multimedia & Multimodal AI",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4473442066/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Ramp",
-      "title": "Software Engineer, Fullstack, Spend Controls",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4490797621/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Cape",
-      "title": "Software Engineer, Backend",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4317483397/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Cape",
-      "title": "Senior Software Engineer, Android",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4317479429/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Betterment",
-      "title": "Sr. Software Engineer \u2013 API & Auth Platform",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4469352344/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Spring Health",
-      "title": "Senior Software Engineer II, Search & Matching (Alma)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4473171037/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Senior Software Engineer, Eval Engine",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4446431961/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "MARICI Solutions GmbH",
-      "title": "Platform Engineer (AWS & Linux Infrastructure)",
-      "location": "Paramus, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505521604/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Infrastructure - Ads Infra and Ranking",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4496181997/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Systems",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4496181996/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Uber",
-      "title": "Sr Software Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4483304853/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "IBM",
-      "title": "Quantum Software Engineer",
-      "location": "Yorktown Heights, NY",
-      "url": "https://www.linkedin.com/jobs/view/4488950567/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Palantir Technologies",
-      "title": "Software Engineer, Internship - Defense Tech",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4434132944/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Scale",
-      "title": "Senior Software Engineer, Orchestration Platform",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4474559136/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Optimum",
-      "title": "Software Development Engineer III",
-      "location": "Bethpage, NY",
-      "url": "https://www.linkedin.com/jobs/view/4473976575/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, Identity Infrastructure",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4481381655/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "CoreWeave",
-      "title": "Senior Software Engineer I",
-      "location": "Livingston, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4472620449/",
+      "company": "Mastercard",
+      "title": "Senior Data Engineer",
+      "location": "O'Fallon, MO",
+      "url": "https://www.linkedin.com/jobs/view/4472992071/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1003,19 +337,28 @@
       "remote": false
     },
     {
-      "company": "Clearbrook",
-      "title": "Senior Data Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4465851035/",
+      "company": "Banc of California",
+      "title": "Data Platform Engineer",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4481951480/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Pharming Group",
-      "title": "Data Engineer",
-      "location": "Warren, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4481286544/",
+      "company": "Pinterest",
+      "title": "Machine Learning Engineer, EPD Ads",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/3981020696/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "SAP",
+      "title": "Senior AI/ML Engineer - Agentic AI",
+      "location": "Newport Beach, CA",
+      "url": "https://www.linkedin.com/jobs/view/4446438625/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1023,80 +366,260 @@
     {
       "company": "Snap Inc.",
       "title": "Machine Learning Engineer, Level 4",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4474554218/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "AI Engineer, Specialist - VR",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4489382667/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, Enterprise",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4437362103/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, API Platform, Digital Natives",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4437363083/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Microsoft",
-      "title": "Software Engineer II - XBOX",
-      "location": "Redmond, WA",
-      "url": "https://www.linkedin.com/jobs/view/4506654163/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Google",
-      "title": "Software Engineer III, Infrastructure, AI and Infrastructure",
-      "location": "Kirkland, WA",
-      "url": "https://www.linkedin.com/jobs/view/4464197790/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Vivint",
-      "title": "Sr Software Engineer, Platform",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4436614990/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Microsoft AI",
-      "title": "Senior Software Engineer",
-      "location": "Redmond, WA",
-      "url": "https://www.linkedin.com/jobs/view/4491036962/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Systems ML",
       "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4434862692/",
+      "url": "https://www.linkedin.com/jobs/view/4474545703/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Snap Inc.",
+      "title": "Machine Learning Engineer, Level 5",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4474538960/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Capital One",
+      "title": "AI Engineer 5 (FM Hosting, LLM inference)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498915447/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "MrBeast",
+      "title": "Senior Machine Learning Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4430133882/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Pinterest",
+      "title": "Sr. Machine Learning Engineer, EPD Ads",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/3981023528/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Superworq",
+      "title": "Machine Learning Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4505510754/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Talemexa",
+      "title": "Machine Learning Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4505533315/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Medallia",
+      "title": "Senior AI/ML Platform Engineer",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4481952815/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Block",
+      "title": "Senior Machine Learning Engineer, Platform",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4488948538/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Electronic Arts (EA)",
+      "title": "Machine Learning Engineer III",
+      "location": "Kirkland, WA",
+      "url": "https://www.linkedin.com/jobs/view/4444183156/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "RedBalloon",
+      "title": "Computer Vision Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4438499387/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "NetApp",
+      "title": "Software Engineer - Cloud Engineering (C++)",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504747293/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Superhuman",
+      "title": "Software Engineer, Full-Stack - Growth Platform",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4488974987/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "NetApp",
+      "title": "Lead Software Engineer - Cloud & Software Defined Storage Solutions (C++)",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504743426/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Whatnot",
+      "title": "Software Engineer, Seller Growth",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4455483544/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Cadence",
+      "title": "Lead Software Engineer",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4437319393/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Palantir Technologies",
+      "title": "Software Engineer, New Grad - Infrastructure",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4434149314/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Anyscale",
+      "title": "Software Engineer (Ray Data)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4454132401/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "SLB",
+      "title": "Research Software Engineer",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4453832265/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Nebius",
+      "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4444263541/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Zeta Global",
+      "title": "Lead Software Engineer, Identity",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4414183097/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Cape",
+      "title": "Senior Software Engineer, Android",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4317479429/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "CCC Intelligent Solutions",
+      "title": "Senior Software Engineer (Python / AI Insurance SaaS)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491004163/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Agentio",
+      "title": "Software Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4479079364/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "CCC Intelligent Solutions",
+      "title": "Software Engineer (AI Data Engineering)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491026912/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "MARICI Solutions GmbH",
+      "title": "Platform Engineer (AWS & Linux Infrastructure)",
+      "location": "Paramus, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4505521604/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Raydar",
+      "title": "Applied AI Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4506649841/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Forward Deployed Engineer - Software Engineer - USA",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4474368550/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Hasbro",
+      "title": "Senior Software Development Engineer",
+      "location": "Renton, WA",
+      "url": "https://www.linkedin.com/jobs/view/4457518985/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1105,16 +628,7 @@
       "company": "WSP in the U.S.",
       "title": "Full Stack Software Engineer",
       "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4491040193/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Everpure",
-      "title": "Senior Full Stack Software Engineer, Digital Experience",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4465187332/",
+      "url": "https://www.linkedin.com/jobs/view/4489849911/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1129,37 +643,19 @@
       "remote": false
     },
     {
-      "company": "OpenAI",
-      "title": "Software Engineer, Compute - Storage",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4472318829/",
+      "company": "Snap Inc.",
+      "title": "Software Engineer, Android, Level 4",
+      "location": "Bellevue, WA",
+      "url": "https://www.linkedin.com/jobs/view/4475045843/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Microsoft",
-      "title": "Software Engineer II",
-      "location": "Redmond, WA",
-      "url": "https://www.linkedin.com/jobs/view/4491088340/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Backend Engineer (Technical Leadership), Product Risk & Compliance",
+      "company": "Axon",
+      "title": "Senior Software Engineer I - Connected Devices",
       "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4496191554/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, Developer Productivity",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4418864441/",
+      "url": "https://www.linkedin.com/jobs/view/4418917698/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1174,46 +670,28 @@
       "remote": false
     },
     {
-      "company": "Meta",
-      "title": "AI Engineer, Specialist - VR",
+      "company": "Microsoft",
+      "title": "Senior Systems Engineer- Bill of Materials & Configuration Control",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4482872318/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Microsoft",
+      "title": "Software Engineering II - CTJ - Poly",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4483334188/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Block",
+      "title": "Senior Software Engineer, Developer Platform",
       "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4489380639/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Plaid",
-      "title": "Senior Machine Learning Engineer - Embedded Insights",
-      "location": "Greater Seattle Area",
-      "url": "https://www.linkedin.com/jobs/view/4465884836/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, API Platform, Digital Natives",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4437349643/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "TeamViewer",
-      "title": "Senior Full Stack Software Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4475041383/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Mirantis",
-      "title": "Senior Software Engineer (Storage)",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4501681746/",
+      "url": "https://www.linkedin.com/jobs/view/4480691148/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1228,28 +706,10 @@
       "remote": false
     },
     {
-      "company": "TeamViewer",
-      "title": "Senior Fullstack AI Engineer (React, Python)",
+      "company": "Block",
+      "title": "Senior Software Engineer, Developer Platform",
       "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4450717739/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Rev1 Energy",
-      "title": "Lead Software Developer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4436249850/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "2K",
-      "title": "Senior Build Systems Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4474516925/",
+      "url": "https://www.linkedin.com/jobs/view/4480685477/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1264,10 +724,19 @@
       "remote": false
     },
     {
-      "company": "NetApp",
-      "title": "Software Engineer - Cloud Engineering (C++)",
-      "location": "Waltham, MA",
-      "url": "https://www.linkedin.com/jobs/view/4504736748/",
+      "company": "Rev1 Energy",
+      "title": "Lead Software Developer",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4436249850/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Teradyne",
+      "title": "Field Application Engineer (SEG; Austin, TX)",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4359896497/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1291,19 +760,10 @@
       "remote": false
     },
     {
-      "company": "Tempus AI",
-      "title": "Senior Software Engineer, Eval Engine",
+      "company": "Axon",
+      "title": "Software Engineer II, Android Engineering",
       "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4446426938/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "PUMA Group",
-      "title": "Cloud Systems Engineer",
-      "location": "Somerville, MA",
-      "url": "https://www.linkedin.com/jobs/view/4490731821/",
+      "url": "https://www.linkedin.com/jobs/view/4418934570/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1318,10 +778,28 @@
       "remote": false
     },
     {
-      "company": "Snap Inc.",
-      "title": "Software Engineer, Backend, Level 5",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474554222/",
+      "company": "Ryan",
+      "title": "Senior DevOps Engineer",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4472343273/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "KIHOMAC",
+      "title": "Senior Systems Engineer",
+      "location": "Hanscom AFB, MA",
+      "url": "https://www.linkedin.com/jobs/view/4506649887/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Vast",
+      "title": "Software Engineer II, Enterprise Applications",
+      "location": "Long Beach, CA",
+      "url": "https://www.linkedin.com/jobs/view/4462097571/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1330,7 +808,34 @@
       "company": "WSP in the U.S.",
       "title": "Full Stack Software Engineer",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4491042189/",
+      "url": "https://www.linkedin.com/jobs/view/4489851909/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "FORT",
+      "title": "Senior Software Engineer",
+      "location": "Los Angeles Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4492449961/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Motorola Solutions",
+      "title": "Senior Embedded Software Engineer \u2013 R&D",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4390635881/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Lightspark",
+      "title": "Senior Software Engineer, Data & AI",
+      "location": "Culver City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4464160481/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1354,10 +859,19 @@
       "remote": false
     },
     {
-      "company": "AEG",
-      "title": "Systems Engineer",
+      "company": "Motorola Solutions",
+      "title": "Wireless Communication Systems Engineer",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4446368577/",
+      "url": "https://www.linkedin.com/jobs/view/4437711549/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Vast",
+      "title": "Senior Power Systems Engineer",
+      "location": "Long Beach, CA",
+      "url": "https://www.linkedin.com/jobs/view/4470487667/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1367,15 +881,6 @@
       "title": "Senior Flight Software Engineer",
       "location": "Long Beach, CA",
       "url": "https://www.linkedin.com/jobs/view/4481760253/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "WSP in the U.S.",
-      "title": "Full Stack Software Engineer",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489851909/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1408,73 +913,10 @@
       "remote": false
     },
     {
-      "company": "Tractian",
-      "title": "Generative AI Engineering Intern",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4472840492/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Tractian",
-      "title": "Software Engineering Intern",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4454926837/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Mativ",
-      "title": "Senior BI Data Engineer",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504739611/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "Cox Automotive Inc.",
       "title": "Systems Engineer I - 20379",
       "location": "Atlanta, GA",
       "url": "https://www.linkedin.com/jobs/view/4497758036/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4480080426/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Microsoft",
-      "title": "Senior Quantum Software Engineer - HPC Infrastructure",
-      "location": "Redmond, WA",
-      "url": "https://www.linkedin.com/jobs/view/4491087411/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "ispace, inc.",
-      "title": "Flight Software Engineer",
-      "location": "Englewood, CO",
-      "url": "https://www.linkedin.com/jobs/view/4481009515/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "UCAR - The University Corporation for Atmospheric Research",
-      "title": "Software Engineer II, High-Performance Computing (HPC)",
-      "location": "Boulder, CO",
-      "url": "https://www.linkedin.com/jobs/view/4503247645/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1498,55 +940,10 @@
       "remote": false
     },
     {
-      "company": "Scale",
-      "title": "Senior Machine Learning Engineer, Public Sector",
-      "location": "Denver, CO",
-      "url": "https://www.linkedin.com/jobs/view/4465840326/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "Planet Pharma",
       "title": "Prin Software Engineer",
       "location": "Lafayette, CO",
       "url": "https://www.linkedin.com/jobs/view/4494572483/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "PulteGroup",
-      "title": "Senior DevOps Engineer (PulteMortgage)",
-      "location": "Denver, CO",
-      "url": "https://www.linkedin.com/jobs/view/4464817977/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "McKesson",
-      "title": "Software Engineer",
-      "location": "Irving, TX",
-      "url": "https://www.linkedin.com/jobs/view/4465626912/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Neighborly\u00ae",
-      "title": "Software Engineer II",
-      "location": "Dallas-Fort Worth Metroplex",
-      "url": "https://www.linkedin.com/jobs/view/4417232999/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "WSP in the U.S.",
-      "title": "Full Stack Software Engineer",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4491039227/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1561,64 +958,10 @@
       "remote": false
     },
     {
-      "company": "VIZIO",
-      "title": "Senior, Software Engineer",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4399706483/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "Topgolf",
       "title": "Sr. Software Engineer",
       "location": "Dallas, TX",
       "url": "https://www.linkedin.com/jobs/view/4475041064/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Liberty Software",
-      "title": "Infrastructure Engineer",
-      "location": "Southlake, TX",
-      "url": "https://www.linkedin.com/jobs/view/4455429300/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4480084414/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Brown & Brown",
-      "title": "Senior Azure DevOps & Cloud Platform Engineer",
-      "location": "Plano, TX",
-      "url": "https://www.linkedin.com/jobs/view/4498947607/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Cyber Managed Services - Data Engineer - Senior",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4489317370/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "BOK Financial",
-      "title": "Senior Manager, Data Engineering",
-      "location": "Richardson, TX",
-      "url": "https://www.linkedin.com/jobs/view/4475034331/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1633,19 +976,19 @@
       "remote": false
     },
     {
-      "company": "Banc of California",
-      "title": "Data Platform Engineer",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481951480/",
+      "company": "National Life Group",
+      "title": "Sr Cloud Platform & Site Reliability Engineering Lead",
+      "location": "Addison, TX",
+      "url": "https://www.linkedin.com/jobs/view/4472355071/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Siemens EDA (Siemens Digital Industries Software)",
-      "title": "Senior Field Application Engineer - Emulation",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4482365948/",
+      "company": "EY",
+      "title": "Cyber Managed Services - Data Engineer - Senior",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/4489317370/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1660,19 +1003,19 @@
       "remote": false
     },
     {
-      "company": "Cisco",
-      "title": "Software Engineer NextGen AI Search",
-      "location": "Durham, NC",
-      "url": "https://www.linkedin.com/jobs/view/4491015128/",
+      "company": "First Citizens Bank",
+      "title": "Senior Data Engineer (Remote - NC, AZ, TX, FL)",
+      "location": "Raleigh, NC",
+      "url": "https://www.linkedin.com/jobs/view/4452889416/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "remote": false
+      "remote": true
     },
     {
-      "company": "Cisco",
-      "title": "Site Reliability Engineer- FedRamp",
+      "company": "Tanium",
+      "title": "Software Engineering Intern \u2013\u00a0Summer 2027",
       "location": "Durham, NC",
-      "url": "https://www.linkedin.com/jobs/view/4473966343/",
+      "url": "https://www.linkedin.com/jobs/view/4464599131/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1687,64 +1030,19 @@
       "remote": false
     },
     {
-      "company": "Womble Bond Dickinson (US) LLP",
-      "title": "AI Engineer",
+      "company": "American Express",
+      "title": "Data Engineer III",
       "location": "Phoenix, AZ",
-      "url": "https://www.linkedin.com/jobs/view/4472974161/",
+      "url": "https://www.linkedin.com/jobs/view/4481986857/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
-    },
-    {
-      "company": "PrePass",
-      "title": "DevOps Engineer",
-      "location": "Phoenix, AZ",
-      "url": "https://www.linkedin.com/jobs/view/4481617722/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Royal Caribbean Group",
-      "title": "Lead, AI Engineer",
-      "location": "Miami, FL",
-      "url": "https://www.linkedin.com/jobs/view/4490741651/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Ryan",
-      "title": "Senior DevOps Engineer",
-      "location": "Miami, FL",
-      "url": "https://www.linkedin.com/jobs/view/4472340337/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "M3 USA",
-      "title": "AI Software Engineer (Remote)",
-      "location": "Fort Washington, PA",
-      "url": "https://www.linkedin.com/jobs/view/4473955471/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": true
     },
     {
       "company": "CoreWeave",
       "title": "Senior Software Engineer I",
       "location": "Philadelphia, PA",
       "url": "https://www.linkedin.com/jobs/view/4472619546/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Senior Data Engineer",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4499424613/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1759,6 +1057,15 @@
       "remote": false
     },
     {
+      "company": "Liberty Personnel Services, Inc.",
+      "title": "Lead DevOps Engineer",
+      "location": "Philadelphia, PA",
+      "url": "https://www.linkedin.com/jobs/view/4463081394/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
       "company": "Pariveda",
       "title": "Software Engineering Manager, Technology Consulting",
       "location": "Philadelphia, PA",
@@ -1768,46 +1075,10 @@
       "remote": false
     },
     {
-      "company": "Cox Automotive Inc.",
-      "title": "Software Engineer II",
-      "location": "Carmel, IN",
-      "url": "https://www.linkedin.com/jobs/view/4491060083/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "KNAPP North America",
-      "title": "Control Systems Engineer - PLC",
-      "location": "McCordsville, IN",
-      "url": "https://www.linkedin.com/jobs/view/4433975418/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Starkey Hearing",
-      "title": "Audio Systems Engineering Intern",
-      "location": "Eden Prairie, MN",
-      "url": "https://www.linkedin.com/jobs/view/4498911656/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "nVent",
-      "title": "Field Application Engineer - Data Center Solutions",
-      "location": "St Louis Park, MN",
-      "url": "https://www.linkedin.com/jobs/view/4482770763/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "nVent",
-      "title": "Field Application Engineer - Data Center Solutions",
-      "location": "Minneapolis\u2013Saint Paul, WI",
-      "url": "https://www.linkedin.com/jobs/view/4482765837/",
+      "company": "Ryan",
+      "title": "Senior DevOps Engineer",
+      "location": "Richfield, MN",
+      "url": "https://www.linkedin.com/jobs/view/4472337427/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -1815,883 +1086,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Milacron",
-      "title": "Controls Software Engineer II",
-      "location": "Batavia, OH",
-      "url": "https://www.linkedin.com/jobs/view/4456385861/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Henderson Scott US",
-      "title": "Sr. Manager, Data Engineering and MLOps",
-      "location": "Cincinnati, OH",
-      "url": "https://www.linkedin.com/jobs/view/4505535060/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
       "company": "Jacobs",
       "title": "Fire Safety - Life Safety Systems Engineer (Semiconductor)",
-      "location": "Wethersfield, CT",
-      "url": "https://www.linkedin.com/jobs/view/4429737197/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "ExtraHop",
-      "title": "Senior Software Engineer | Middleware",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4476918015/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Vast",
-      "title": "Senior Software Engineer, Backend",
-      "location": "Long Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4408066633/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Coinbase",
-      "title": "Senior Software Engineer (Institutional, Foundations)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4475026500/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Coinbase",
-      "title": "Senior Software Engineer (Institutional, Foundations)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4475026501/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, API Frontiers",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4464841499/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "SOGECLAIR",
-      "title": "Systems Engineer",
-      "location": "Wichita, KS",
-      "url": "https://www.linkedin.com/jobs/view/4482762484/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Brooks Automation",
-      "title": "Systems Engineer - Atmospheric Systems",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488933964/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "GE Vernova",
-      "title": "Senior Systems Engineer \u2013 Drivetrain Retrofits",
-      "location": "Schenectady, NY",
-      "url": "https://www.linkedin.com/jobs/view/4489811020/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Mission Technologies, a division of HII",
-      "title": "Systems Engineer - Jr/Mid/Sr - 28350 *",
-      "location": "Dayton, OH",
-      "url": "https://www.linkedin.com/jobs/view/4437350903/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "ATEC Spine",
-      "title": "Senior Software Engineer, Valence",
-      "location": "Carlsbad, CA",
-      "url": "https://www.linkedin.com/jobs/view/4436883010/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "NetApp",
-      "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
-      "location": "Morrisville, NC",
-      "url": "https://www.linkedin.com/jobs/view/4504753000/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Curtiss-Wright Corporation",
-      "title": "Embedded Software Engineer, SR",
-      "location": "East Farmingdale, NY",
-      "url": "https://www.linkedin.com/jobs/view/4453470813/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "ATEC Spine",
-      "title": "Software Engineer II, Valence",
-      "location": "Carlsbad, CA",
-      "url": "https://www.linkedin.com/jobs/view/4436865735/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "LSEG",
-      "title": "Cloud DevOps Engineer",
-      "location": "St Louis, MO",
-      "url": "https://www.linkedin.com/jobs/view/4234684149/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
-      "location": "Tampa, FL",
-      "url": "https://www.linkedin.com/jobs/view/4480079407/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
-      "location": "San Antonio, TX",
-      "url": "https://www.linkedin.com/jobs/view/4480080427/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Siemens Digital Industries Software",
-      "title": "Software Engineer - Associate",
-      "location": "Livonia, MI",
-      "url": "https://www.linkedin.com/jobs/view/4456611969/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Valorem Reply",
-      "title": "Data Engineer",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4457360721/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Fuze Health",
-      "title": "Senior Data Engineer",
-      "location": "Texas, United States",
-      "url": "https://www.linkedin.com/jobs/view/4497527809/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Remote Hunter",
-      "title": "Data Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4505514874/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Capital One",
-      "title": "Data Engineer 4",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4474520081/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Comcast",
-      "title": "Data Engineer 3 - Data Analytics & Business Intelligence",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4505523640/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Cyber Managed Services - Data Engineer - Senior",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4489316354/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Scale",
-      "title": "Machine Learning Engineer, Public Sector",
-      "location": "Honolulu, HI",
-      "url": "https://www.linkedin.com/jobs/view/4465822575/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Scale",
-      "title": "Senior Machine Learning Engineer, Public Sector",
-      "location": "Honolulu, HI",
-      "url": "https://www.linkedin.com/jobs/view/4465844336/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Pinterest",
-      "title": "Machine Learning Engineer, EPD Ads",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/3981020696/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Machine Learning Engineer, Level 5",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474561007/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Plaid",
-      "title": "Senior Machine Learning Engineer - Fraud",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4466489132/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Machine Learning Engineer, Level 5",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474547524/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Medallia",
-      "title": "Senior AI/ML Platform Engineer",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4481952815/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "MrBeast",
-      "title": "Senior Machine Learning Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4430133882/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Block",
-      "title": "Senior Machine Learning Engineer, Platform",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4488948538/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "RedBalloon",
-      "title": "Computer Vision Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4438499387/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Vivint",
-      "title": "Sr Software Engineer, Video Intelligence",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4422210419/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Plaid",
-      "title": "Software Engineer, Full Stack",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4410255593/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "NetApp",
-      "title": "Software Engineer - Cloud Engineering (C++)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504747293/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Superhuman",
-      "title": "Software Engineer, Full-Stack - Growth Platform",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488974987/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Verkada",
-      "title": "Senior Backend Engineer - Access Control",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4483125204/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Backend Engineer, Central Growth",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4480675350/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Sunbelt Controls",
-      "title": "Automation Systems Engineer",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481964101/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Software Engineer - Machine Bootstrap",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4464810338/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Everpure",
-      "title": "Senior Software Engineer, Datapath",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4418531467/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "NetApp",
-      "title": "Lead Software Engineer - Cloud & Software Defined Storage Solutions (C++)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504743426/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Palantir Technologies",
-      "title": "Software Engineer, New Grad - Infrastructure",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4434149314/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "IT Systems Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481909918/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Software Engineer, Engineering Acceleration",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4445758096/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Infrastructure - Ads Infra and Ranking",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496401117/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Data Engineer",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4456062235/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Data Engineer, Hardware & Consumer Devices",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472801061/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Zipline",
-      "title": "Senior Full Stack Software Engineer, Data",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4491001983/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Capital One",
-      "title": "AI Engineer 5 (FM Hosting, LLM inference)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498915447/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Pinterest",
-      "title": "Sr. Machine Learning Engineer, EPD Ads",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/3981023528/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Nebius",
-      "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4444263541/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Anyscale",
-      "title": "Software Engineer (Ray Data)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4454132401/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "General Motors",
-      "title": "2027 Summer Intern - AI/ML Engineer, Autonomous Vehicle: Simulation",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474575962/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Multimedia & Multimodal AI",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4473442066/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Ramp",
-      "title": "Software Engineer, Fullstack, Spend Controls",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4490797621/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Cape",
-      "title": "Software Engineer, Backend",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4317483397/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Cape",
-      "title": "Senior Software Engineer, Android",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4317479429/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Betterment",
-      "title": "Sr. Software Engineer \u2013 API & Auth Platform",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4469352344/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Spring Health",
-      "title": "Senior Software Engineer II, Search & Matching (Alma)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4473171037/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Senior Software Engineer, Eval Engine",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4446431961/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "MARICI Solutions GmbH",
-      "title": "Platform Engineer (AWS & Linux Infrastructure)",
-      "location": "Paramus, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505521604/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Palantir Technologies",
-      "title": "Software Engineer, Internship - Defense Tech",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4434132944/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Optimum",
-      "title": "Software Development Engineer III",
-      "location": "Bethpage, NY",
-      "url": "https://www.linkedin.com/jobs/view/4473976575/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, Identity Infrastructure",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4481381655/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "CoreWeave",
-      "title": "Senior Software Engineer I",
-      "location": "Livingston, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4472620449/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "New York Post",
-      "title": "Data Engineer",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4491002483/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Pharming Group",
-      "title": "Data Engineer",
-      "location": "Warren, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4481286544/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Machine Learning Engineer, Level 4",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4474554218/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, Enterprise",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4437362103/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, API Platform, Digital Natives",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4437363083/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Microsoft",
-      "title": "Software Engineer II - XBOX",
-      "location": "Redmond, WA",
-      "url": "https://www.linkedin.com/jobs/view/4506654163/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Vivint",
-      "title": "Sr Software Engineer, Platform",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4436614990/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Microsoft AI",
-      "title": "Senior Software Engineer",
-      "location": "Redmond, WA",
-      "url": "https://www.linkedin.com/jobs/view/4491036962/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "WSP in the U.S.",
-      "title": "Full Stack Software Engineer",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4491040193/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Everpure",
-      "title": "Senior Full Stack Software Engineer, Digital Experience",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4465187332/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Whatnot",
-      "title": "Senior Software Engineer, Infrastructure Traffic",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4456033353/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, Compute - Storage",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4472318829/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Microsoft",
-      "title": "Software Engineer II",
-      "location": "Redmond, WA",
-      "url": "https://www.linkedin.com/jobs/view/4491088340/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Meta",
-      "title": "Backend Engineer (Technical Leadership), Product Risk & Compliance",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4496191554/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, Developer Productivity",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4418864441/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Superhuman",
-      "title": "Software Engineer, Data Governance",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4481025653/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, API Platform, Digital Natives",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4437349643/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Mirantis",
-      "title": "Senior Software Engineer (Storage)",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4501681746/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Q2",
-      "title": "Senior Software Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4504751036/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Rev1 Energy",
-      "title": "Lead Software Developer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4436249850/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "2K",
-      "title": "Senior Build Systems Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4474516925/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Bloom",
-      "title": "Software Engineer I (Hewlett Packard Enterprise)",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4505529437/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "NetApp",
-      "title": "Software Engineer - Cloud Engineering (C++)",
-      "location": "Waltham, MA",
-      "url": "https://www.linkedin.com/jobs/view/4504736748/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "IBM",
-      "title": "Quantum Software Engineer",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4488946850/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "NetApp",
-      "title": "Lead Software Engineer - Cloud & Software Defined Storage Solutions (C++)",
-      "location": "Waltham, MA",
-      "url": "https://www.linkedin.com/jobs/view/4504741521/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Senior Software Engineer, Eval Engine",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4446426938/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "PUMA Group",
-      "title": "Cloud Systems Engineer",
-      "location": "Somerville, MA",
-      "url": "https://www.linkedin.com/jobs/view/4490731821/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "QuEra Computing Inc.",
-      "title": "Scientific Software Engineer - Hardware Compilation",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4465337075/",
+      "location": "Cincinnati, OH",
+      "url": "https://www.linkedin.com/jobs/view/4429731327/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -2699,125 +1097,98 @@
     {
       "company": "Snap Inc.",
       "title": "Software Engineer, Backend, Level 5",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474554222/",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4474539939/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "WSP in the U.S.",
-      "title": "Full Stack Software Engineer",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4491042189/",
+      "company": "Roadie",
+      "title": "Senior Software Engineer - Backend",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4463925703/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Senior Data Engineer",
-      "location": "Santa Monica, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499429469/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Point B",
-      "title": "Manager, Software Engineer",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489846665/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "AEG",
-      "title": "Systems Engineer",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4446368577/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Vast",
-      "title": "Senior Flight Software Engineer",
-      "location": "Long Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481760253/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "WSP in the U.S.",
-      "title": "Full Stack Software Engineer",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489851909/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
+      "remote": true
     },
     {
       "company": "McKesson",
-      "title": "Software Engineer",
+      "title": "Software Engineer \u2013 Pricing Applications",
+      "location": "Richmond, VA",
+      "url": "https://www.linkedin.com/jobs/view/4483113500/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Shamrock Trading Corporation",
+      "title": "Senior Systems Engineer",
+      "location": "Overland Park, KS",
+      "url": "https://www.linkedin.com/jobs/view/4454626891/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "HuntingCube",
+      "title": "Senior Backend Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506664189/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "RTX",
+      "title": "Senior Software Engineer",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4429910299/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Applied Materials",
+      "title": "Software Engineer III (E3)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496189086/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Raydar",
+      "title": "Senior Infrastructure Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506669141/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Microsoft",
+      "title": "Azure Cloud Infrastructure Engineer",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4465687043/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Capital One",
+      "title": "Cloud Engineer (Multi-Cloud Architecture Patterns) - CORE Technologies",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4498976331/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "iDWTeam",
+      "title": "Platform Engineer",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4465632821/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Cyber Managed Services - Software Engineer - Privileged Access Management - Senior",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4489300901/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Equifax",
-      "title": "Software Engineer (Java and Big Data)",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4473360963/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Tractian",
-      "title": "Generative AI Engineering Intern",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4472840492/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Tractian",
-      "title": "Software Engineering Intern",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4454926837/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Mativ",
-      "title": "Senior BI Data Engineer",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504739611/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Cox Automotive Inc.",
-      "title": "Systems Engineer I - 20379",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4497758036/",
+      "url": "https://www.linkedin.com/jobs/view/4505540101/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -2825,188 +1196,251 @@
     {
       "company": "EY",
       "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4480080426/",
+      "location": "Charlotte, NC",
+      "url": "https://www.linkedin.com/jobs/view/4480068910/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Capital One",
+      "title": "Data Engineer 4",
+      "location": "Plano, TX",
+      "url": "https://www.linkedin.com/jobs/view/4491071036/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Mastercard",
+      "title": "Senior Data Engineer",
+      "location": "O'Fallon, MO",
+      "url": "https://www.linkedin.com/jobs/view/4472992071/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "SAP",
+      "title": "Senior AI/ML Engineer - Agentic AI",
+      "location": "Newport Beach, CA",
+      "url": "https://www.linkedin.com/jobs/view/4446438625/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Snap Inc.",
+      "title": "Machine Learning Engineer, Level 4",
+      "location": "Bellevue, WA",
+      "url": "https://www.linkedin.com/jobs/view/4474545703/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Snap Inc.",
+      "title": "Machine Learning Engineer, Level 5",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4474538960/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Superworq",
+      "title": "Machine Learning Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4505510754/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Talemexa",
+      "title": "Machine Learning Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4505533315/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Electronic Arts (EA)",
+      "title": "Machine Learning Engineer III",
+      "location": "Kirkland, WA",
+      "url": "https://www.linkedin.com/jobs/view/4444183156/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Whatnot",
+      "title": "Software Engineer, Seller Growth",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4455483544/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Cadence",
+      "title": "Lead Software Engineer",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4437319393/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "SLB",
+      "title": "Research Software Engineer",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4453832265/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Zeta Global",
+      "title": "Lead Software Engineer, Identity",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4414183097/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "CCC Intelligent Solutions",
+      "title": "Senior Software Engineer (Python / AI Insurance SaaS)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491004163/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Agentio",
+      "title": "Software Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4479079364/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "CCC Intelligent Solutions",
+      "title": "Software Engineer (AI Data Engineering)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491026912/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Raydar",
+      "title": "Applied AI Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4506649841/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Forward Deployed Engineer - Software Engineer - USA",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4474368550/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Hasbro",
+      "title": "Senior Software Development Engineer",
+      "location": "Renton, WA",
+      "url": "https://www.linkedin.com/jobs/view/4457518985/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "WSP in the U.S.",
+      "title": "Full Stack Software Engineer",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/4489849911/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Snap Inc.",
+      "title": "Software Engineer, Android, Level 4",
+      "location": "Bellevue, WA",
+      "url": "https://www.linkedin.com/jobs/view/4475045843/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Axon",
+      "title": "Senior Software Engineer I - Connected Devices",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/4418917698/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
       "company": "Microsoft",
-      "title": "Senior Quantum Software Engineer - HPC Infrastructure",
+      "title": "Senior Systems Engineer- Bill of Materials & Configuration Control",
       "location": "Redmond, WA",
-      "url": "https://www.linkedin.com/jobs/view/4491087411/",
+      "url": "https://www.linkedin.com/jobs/view/4482872318/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "ispace, inc.",
-      "title": "Flight Software Engineer",
-      "location": "Englewood, CO",
-      "url": "https://www.linkedin.com/jobs/view/4481009515/",
+      "company": "Microsoft",
+      "title": "Software Engineering II - CTJ - Poly",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4483334188/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "TalentBurst, an Inc 5000 company",
-      "title": "Software Development Engineer IV-",
-      "location": "Greenwood Village, CO",
-      "url": "https://www.linkedin.com/jobs/view/4410607903/",
+      "company": "Block",
+      "title": "Senior Software Engineer, Developer Platform",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/4480691148/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Ibotta",
-      "title": "Data Engineer",
-      "location": "Denver, CO",
-      "url": "https://www.linkedin.com/jobs/view/4483149199/",
+      "company": "Block",
+      "title": "Senior Software Engineer, Developer Platform",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4480685477/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Scale",
-      "title": "Senior Machine Learning Engineer, Public Sector",
-      "location": "Denver, CO",
-      "url": "https://www.linkedin.com/jobs/view/4465840326/",
+      "company": "Teradyne",
+      "title": "Field Application Engineer (SEG; Austin, TX)",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4359896497/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Planet Pharma",
-      "title": "Prin Software Engineer",
-      "location": "Lafayette, CO",
-      "url": "https://www.linkedin.com/jobs/view/4494572483/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "PulteGroup",
-      "title": "Senior DevOps Engineer (PulteMortgage)",
-      "location": "Denver, CO",
-      "url": "https://www.linkedin.com/jobs/view/4464817977/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "WSP in the U.S.",
-      "title": "Full Stack Software Engineer",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4491039227/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Cyber Managed Services - Software Engineer - Privileged Access Management - Senior",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4489302859/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Topgolf",
-      "title": "Sr. Software Engineer",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4475041064/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4480084414/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Brown & Brown",
-      "title": "Senior Azure DevOps & Cloud Platform Engineer",
-      "location": "Plano, TX",
-      "url": "https://www.linkedin.com/jobs/view/4498947607/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Cyber Managed Services - Data Engineer - Senior",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4489317370/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "BOK Financial",
-      "title": "Senior Manager, Data Engineering",
-      "location": "Richardson, TX",
-      "url": "https://www.linkedin.com/jobs/view/4475034331/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Copart",
-      "title": "Software Engineering Intern",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4483127672/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Banc of California",
-      "title": "Data Platform Engineer",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481951480/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Siemens EDA (Siemens Digital Industries Software)",
-      "title": "Senior Field Application Engineer - Emulation",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4482365948/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Bandwidth Inc.",
-      "title": "Sr. Software Development Engineer (Voice Network)",
-      "location": "Raleigh, NC",
-      "url": "https://www.linkedin.com/jobs/view/4473388297/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Cisco",
-      "title": "Site Reliability Engineer- FedRamp",
-      "location": "Durham, NC",
-      "url": "https://www.linkedin.com/jobs/view/4473966343/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Jacobs",
-      "title": "Fire Safety - Life Safety Systems Engineer (Semiconductor)",
-      "location": "Salt Lake City, UT",
-      "url": "https://www.linkedin.com/jobs/view/4429733274/",
+      "company": "Axon",
+      "title": "Software Engineer II, Android Engineering",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4418934570/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
@@ -3014,80 +1448,125 @@
     {
       "company": "Ryan",
       "title": "Senior DevOps Engineer",
-      "location": "Miami, FL",
-      "url": "https://www.linkedin.com/jobs/view/4472340337/",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4472343273/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "CoreWeave",
-      "title": "Senior Software Engineer I",
+      "company": "KIHOMAC",
+      "title": "Senior Systems Engineer",
+      "location": "Hanscom AFB, MA",
+      "url": "https://www.linkedin.com/jobs/view/4506649887/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Vast",
+      "title": "Software Engineer II, Enterprise Applications",
+      "location": "Long Beach, CA",
+      "url": "https://www.linkedin.com/jobs/view/4462097571/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "FORT",
+      "title": "Senior Software Engineer",
+      "location": "Los Angeles Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4492449961/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Motorola Solutions",
+      "title": "Senior Embedded Software Engineer \u2013 R&D",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4390635881/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Lightspark",
+      "title": "Senior Software Engineer, Data & AI",
+      "location": "Culver City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4464160481/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Motorola Solutions",
+      "title": "Wireless Communication Systems Engineer",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4437711549/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Vast",
+      "title": "Senior Power Systems Engineer",
+      "location": "Long Beach, CA",
+      "url": "https://www.linkedin.com/jobs/view/4470487667/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "National Life Group",
+      "title": "Sr Cloud Platform & Site Reliability Engineering Lead",
+      "location": "Addison, TX",
+      "url": "https://www.linkedin.com/jobs/view/4472355071/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "First Citizens Bank",
+      "title": "Senior Data Engineer (Remote - NC, AZ, TX, FL)",
+      "location": "Raleigh, NC",
+      "url": "https://www.linkedin.com/jobs/view/4452889416/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Tanium",
+      "title": "Software Engineering Intern \u2013\u00a0Summer 2027",
+      "location": "Durham, NC",
+      "url": "https://www.linkedin.com/jobs/view/4464599131/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "American Express",
+      "title": "Data Engineer III",
+      "location": "Phoenix, AZ",
+      "url": "https://www.linkedin.com/jobs/view/4481986857/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Liberty Personnel Services, Inc.",
+      "title": "Lead DevOps Engineer",
       "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4472619546/",
+      "url": "https://www.linkedin.com/jobs/view/4463081394/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Universal Music Group",
-      "title": "Senior Data Engineer",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4499424613/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "EY",
-      "title": "Service Delivery Center - Apigee Platform Engineer - Senior",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4480079405/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Pariveda",
-      "title": "Software Engineering Manager, Technology Consulting",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/4489833229/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Cox Automotive Inc.",
-      "title": "Software Engineer II",
-      "location": "Carmel, IN",
-      "url": "https://www.linkedin.com/jobs/view/4491060083/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "KNAPP North America",
-      "title": "Control Systems Engineer - PLC",
-      "location": "McCordsville, IN",
-      "url": "https://www.linkedin.com/jobs/view/4433975418/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Starkey Hearing",
-      "title": "Audio Systems Engineering Intern",
-      "location": "Eden Prairie, MN",
-      "url": "https://www.linkedin.com/jobs/view/4498911656/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "nVent",
-      "title": "Field Application Engineer - Data Center Solutions",
-      "location": "Minneapolis\u2013Saint Paul, WI",
-      "url": "https://www.linkedin.com/jobs/view/4482765837/",
+      "company": "Ryan",
+      "title": "Senior DevOps Engineer",
+      "location": "Richfield, MN",
+      "url": "https://www.linkedin.com/jobs/view/4472337427/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "remote": false
