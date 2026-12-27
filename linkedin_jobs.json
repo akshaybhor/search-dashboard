@@ -1,8 +1,26 @@
 {
-  "scraped_at": "2026-12-27 06:05 UTC",
-  "total": 31,
-  "new_count": 27,
+  "scraped_at": "2026-12-27 07:47 UTC",
+  "total": 46,
+  "new_count": 25,
   "jobs": [
+    {
+      "company": "State Street",
+      "title": "Software Engineer II - Java, Officer",
+      "location": "Burlington, MA",
+      "url": "https://www.linkedin.com/jobs/view/4498210785/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Software Engineer - Full Stack, Officer",
+      "location": "Burlington, MA",
+      "url": "https://www.linkedin.com/jobs/view/4488076641/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
     {
       "company": "Weave Bio",
       "title": "Senior Software Engineer",
@@ -32,33 +50,6 @@
     },
     {
       "company": "The University of Texas at Austin",
-      "title": "Software Engineering Scientist",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506644016/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Temu",
-      "title": "Software Engineer, Order System",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4501858970/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Domino's",
-      "title": "Senior Data Engineer",
-      "location": "Ann Arbor, MI",
-      "url": "https://www.linkedin.com/jobs/view/4504718388/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "The University of Texas at Austin",
       "title": "Hardware Systems Architect / Systems Engineering Lead",
       "location": "Austin, TX",
       "url": "https://www.linkedin.com/jobs/view/4506637157/",
@@ -74,6 +65,15 @@
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
+    },
+    {
+      "company": "Kapsch Group",
+      "title": "Lead Systems Engineer - Tolling Delivery",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4504733245/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": true
     },
     {
       "company": "Base-2 Solutions",
@@ -94,64 +94,64 @@
       "remote": false
     },
     {
-      "company": "Intersect",
-      "title": "OT Network & Site Infrastructure Engineer",
-      "location": "Amarillo, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506635049/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "TekPillar\u00ae",
-      "title": "GPU Software Engineer (CUDA/C++)",
+      "company": "Navokaar",
+      "title": "C, C++ Software Engineer II (Remote)",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4504703983/",
+      "url": "https://www.linkedin.com/jobs/view/4506638207/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": true
     },
     {
       "company": "The University of Texas at Austin",
-      "title": "Full Stack Cloud Architect / Systems Engineering Lead",
+      "title": "Software Engineering Scientist",
       "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506631347/",
+      "url": "https://www.linkedin.com/jobs/view/4506644016/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
+    },
+    {
+      "company": "Navokaar",
+      "title": "Software Engineer (Fully Remote)",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506627737/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "UCAR - The University Corporation for Atmospheric Research",
+      "title": "Software Engineer II, High-Performance Computing (HPC)",
+      "location": "Boulder, CO",
+      "url": "https://www.linkedin.com/jobs/view/4503247645/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Navokaar",
+      "title": "DevOps Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506628784/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Navokaar",
+      "title": "Cloud DevOps Engineer (100% Remote)",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506633361/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": true
     },
     {
       "company": "Base-2 Solutions",
       "title": "DevOps Software Engineer",
       "location": "Bethesda, MD",
       "url": "https://www.linkedin.com/jobs/view/4505520008/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "The University of Texas at Austin",
-      "title": "R&D DevSecOps Engineering Scientist",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506621960/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Base-2 Solutions",
-      "title": "Appian Software Developer/Integrator",
-      "location": "Bethesda, MD",
-      "url": "https://www.linkedin.com/jobs/view/4505509511/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "lululemon",
-      "title": "Senior AI/ML Engineer",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4504732084/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
@@ -166,10 +166,46 @@
       "remote": false
     },
     {
-      "company": "Unstructured",
-      "title": "AI Engineer - Public Sector",
+      "company": "Domino's",
+      "title": "Senior Data Engineer",
+      "location": "Ann Arbor, MI",
+      "url": "https://www.linkedin.com/jobs/view/4505500954/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Ancile Inc",
+      "title": "Jr AI Engineer",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/4505517337/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "lululemon",
+      "title": "Senior AI/ML Engineer",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/4504732084/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street Investment Management",
+      "title": "AI Engineer \u2013 Agentic Systems, Officer - State Street Investment Management",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492081210/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Navokaar",
+      "title": "ML Engineer",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4428882890/",
+      "url": "https://www.linkedin.com/jobs/view/4506641172/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": true
@@ -184,24 +220,6 @@
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "R&D Data Analysis and Machine Learning Software Engineer (Engineering Scientist Associate)",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506635157/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Talemexa",
-      "title": "Machine Learning Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4505508350/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
       "company": "Purdue University Institute of CHIPS and AI",
       "title": "Purdue Global Machine Learning and Software Engineer - Temporary Support | Remote, Grant-Funded",
       "location": "United States",
@@ -211,19 +229,28 @@
       "remote": true
     },
     {
-      "company": "Makoons Play School",
-      "title": "AI Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4505518115/",
+      "company": "The University of Texas at Austin",
+      "title": "R&D Data Analysis and Machine Learning Software Engineer (Engineering Scientist Associate)",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4506635157/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "remote": true
+      "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "Robotics Software Engineer",
+      "company": "Aquent",
+      "title": "Senior Robotics Software Engineer, AI Manipulation [AQ-32535]",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504293806/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Aquent",
+      "title": "Senior Software Development Engineer / AI [AQ-32615]",
       "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506641016/",
+      "url": "https://www.linkedin.com/jobs/view/4504705267/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
@@ -239,18 +266,27 @@
     },
     {
       "company": "The University of Texas at Austin",
-      "title": "R&D Software Developer (Engineering Scientist)",
+      "title": "Robotics Software Engineer",
       "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506637156/",
+      "url": "https://www.linkedin.com/jobs/view/4506641016/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
       "company": "The University of Texas at Austin",
-      "title": "Systems Engineering Process Engineering Scientist",
+      "title": "Full Stack Cloud Architect / Systems Engineering Lead",
       "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506624746/",
+      "url": "https://www.linkedin.com/jobs/view/4506631347/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "The University of Texas at Austin",
+      "title": "R&D DevSecOps Engineering Scientist",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4506621960/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
@@ -260,6 +296,105 @@
       "title": "Security Systems Engineering Scientist",
       "location": "Austin, TX",
       "url": "https://www.linkedin.com/jobs/view/4506633207/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Full Stack Software Engineer - Technical Lead, AVP II",
+      "location": "Burlington, MA",
+      "url": "https://www.linkedin.com/jobs/view/4487511734/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4491795247/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Software Engineer Internship - Full-time (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4497050033/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4491785140/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492071622/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492074337/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4494689120/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4491781321/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492083091/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492066879/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "State Street",
+      "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Burlington, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492082278/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
@@ -285,46 +420,73 @@
   ],
   "new_jobs": [
     {
-      "company": "Weave Bio",
-      "title": "Senior Software Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506620999/",
+      "company": "State Street",
+      "title": "Software Engineer II - Java, Officer",
+      "location": "Burlington, MA",
+      "url": "https://www.linkedin.com/jobs/view/4498210785/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "R&D C++ Software Developer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506644018/",
+      "company": "State Street",
+      "title": "Software Engineer - Full Stack, Officer",
+      "location": "Burlington, MA",
+      "url": "https://www.linkedin.com/jobs/view/4488076641/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Ally",
-      "title": "Senior Software Engineer",
-      "location": "Detroit, MI",
-      "url": "https://www.linkedin.com/jobs/view/4479629099/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "The University of Texas at Austin",
-      "title": "Software Engineering Scientist",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506644016/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Temu",
-      "title": "Software Engineer, Order System",
+      "company": "Kapsch Group",
+      "title": "Lead Systems Engineer - Tolling Delivery",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4501858970/",
+      "url": "https://www.linkedin.com/jobs/view/4504733245/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Navokaar",
+      "title": "C, C++ Software Engineer II (Remote)",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506638207/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Navokaar",
+      "title": "Software Engineer (Fully Remote)",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506627737/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "UCAR - The University Corporation for Atmospheric Research",
+      "title": "Software Engineer II, High-Performance Computing (HPC)",
+      "location": "Boulder, CO",
+      "url": "https://www.linkedin.com/jobs/view/4503247645/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Navokaar",
+      "title": "DevOps Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506628784/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": true
+    },
+    {
+      "company": "Navokaar",
+      "title": "Cloud DevOps Engineer (100% Remote)",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4506633361/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": true
@@ -333,196 +495,151 @@
       "company": "Domino's",
       "title": "Senior Data Engineer",
       "location": "Ann Arbor, MI",
-      "url": "https://www.linkedin.com/jobs/view/4504718388/",
+      "url": "https://www.linkedin.com/jobs/view/4505500954/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "Hardware Systems Architect / Systems Engineering Lead",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506637157/",
+      "company": "Ancile Inc",
+      "title": "Jr AI Engineer",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/4505517337/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "Design Assurance Systems Engineering Scientist",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506625699/",
+      "company": "State Street Investment Management",
+      "title": "AI Engineer \u2013 Agentic Systems, Officer - State Street Investment Management",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492081210/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Base-2 Solutions",
-      "title": "Linux Server Systems Engineer",
-      "location": "Bethesda, MD",
-      "url": "https://www.linkedin.com/jobs/view/4505503807/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "Intersect",
-      "title": "OT Network & Site Infrastructure Engineer",
-      "location": "Amarillo, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506635049/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "TekPillar\u00ae",
-      "title": "GPU Software Engineer (CUDA/C++)",
+      "company": "Navokaar",
+      "title": "ML Engineer",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4504703983/",
+      "url": "https://www.linkedin.com/jobs/view/4506641172/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": true
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "Full Stack Cloud Architect / Systems Engineering Lead",
+      "company": "Aquent",
+      "title": "Senior Robotics Software Engineer, AI Manipulation [AQ-32535]",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504293806/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "remote": false
+    },
+    {
+      "company": "Aquent",
+      "title": "Senior Software Development Engineer / AI [AQ-32615]",
       "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506631347/",
+      "url": "https://www.linkedin.com/jobs/view/4504705267/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Base-2 Solutions",
-      "title": "DevOps Software Engineer",
-      "location": "Bethesda, MD",
-      "url": "https://www.linkedin.com/jobs/view/4505520008/",
+      "company": "State Street",
+      "title": "Full Stack Software Engineer - Technical Lead, AVP II",
+      "location": "Burlington, MA",
+      "url": "https://www.linkedin.com/jobs/view/4487511734/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "R&D DevSecOps Engineering Scientist",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506621960/",
+      "company": "State Street",
+      "title": "Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4491795247/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Base-2 Solutions",
-      "title": "Appian Software Developer/Integrator",
-      "location": "Bethesda, MD",
-      "url": "https://www.linkedin.com/jobs/view/4505509511/",
+      "company": "State Street",
+      "title": "Software Engineer Internship - Full-time (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4497050033/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "lululemon",
-      "title": "Senior AI/ML Engineer",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4504732084/",
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4491785140/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "R&D Data Analysis and Machine Learning Software Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506636134/",
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492071622/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "R&D Data Analysis and Machine Learning Software Engineer (Engineering Scientist Associate)",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506635157/",
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492074337/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "Talemexa",
-      "title": "Machine Learning Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4505508350/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Purdue University Institute of CHIPS and AI",
-      "title": "Purdue Global Machine Learning and Software Engineer - Temporary Support | Remote, Grant-Funded",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4505500881/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "Makoons Play School",
-      "title": "AI Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4505518115/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": true
-    },
-    {
-      "company": "The University of Texas at Austin",
-      "title": "Robotics Software Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506641016/",
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4494689120/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "R&D Software Engineer (ESA)",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506644015/",
+      "company": "State Street",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4491781321/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "R&D Software Developer (Engineering Scientist)",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506637156/",
+      "company": "State Street",
+      "title": "Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492083091/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "Systems Engineering Process Engineering Scientist",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506624746/",
+      "company": "State Street",
+      "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492066879/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
     },
     {
-      "company": "The University of Texas at Austin",
-      "title": "Security Systems Engineering Scientist",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4506633207/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "remote": false
-    },
-    {
-      "company": "LIT8",
-      "title": "Machine Learning Engineer \u2013 3D Gaussian Splatting & Neural Rendering",
-      "location": "Greater Paris Metropolitan Region",
-      "url": "https://www.linkedin.com/jobs/view/4506638006/",
+      "company": "State Street",
+      "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Burlington, MA",
+      "url": "https://www.linkedin.com/jobs/view/4492082278/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "remote": false
