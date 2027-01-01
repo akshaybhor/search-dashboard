@@ -521,6 +521,12 @@
     "probed_at": "2026-12-24",
     "status": "not_found"
   },
+  "adidas": {
+    "jobs_seen": 1,
+    "name": "adidas",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "admarketplace": {
     "jobs_seen": 1,
     "name": "adMarketplace",
@@ -721,6 +727,12 @@
     "jobs_seen": 1,
     "name": "AgreeYa Solutions",
     "probed_at": "2026-12-09",
+    "status": "not_found"
+  },
+  "agri-beef": {
+    "jobs_seen": 1,
+    "name": "Agri Beef",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "ags---american-gaming-systems": {
@@ -2239,6 +2251,12 @@
     "probed_at": "2026-11-27",
     "status": "not_found"
   },
+  "ascendiun": {
+    "jobs_seen": 8,
+    "name": "Ascendiun",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "ascendum-solutions": {
     "jobs_seen": 2,
     "name": "Ascendum Solutions",
@@ -3033,6 +3051,12 @@
     "probed_at": "2026-11-17",
     "status": "not_found"
   },
+  "bankfund-credit-union": {
+    "jobs_seen": 2,
+    "name": "BankFund Credit Union",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "bankunited": {
     "jobs_seen": 1,
     "name": "BankUnited",
@@ -3387,6 +3411,12 @@
     "probed_at": "2026-12-05",
     "status": "not_found"
   },
+  "bestpegasus": {
+    "jobs_seen": 1,
+    "name": "BestPegasus",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "bet365": {
     "jobs_seen": 4,
     "name": "bet365",
@@ -3404,6 +3434,14 @@
     "name": "Beth Israel Lahey Health",
     "probed_at": "2026-11-18",
     "status": "not_found"
+  },
+  "betsson": {
+    "ats": "Greenhouse",
+    "career_url": "https://job-boards.greenhouse.io/betsson",
+    "name": "Betsson Group",
+    "probed_at": "2027-01-01",
+    "status": "found",
+    "total_jobs": 64
   },
   "betterment": {
     "ats": "Greenhouse",
@@ -3581,6 +3619,12 @@
     "jobs_seen": 1,
     "name": "Biztec Global",
     "probed_at": "2026-12-05",
+    "status": "not_found"
+  },
+  "biztech-staffing": {
+    "jobs_seen": 1,
+    "name": "BizTech Staffing",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "bkv": {
@@ -5641,6 +5685,12 @@
     "probed_at": "2026-12-12",
     "status": "not_found"
   },
+  "clio": {
+    "jobs_seen": 1,
+    "name": "Clio",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "clm-dallas-chapter": {
     "jobs_seen": 1,
     "name": "CLM Dallas Chapter",
@@ -6141,6 +6191,12 @@
     "status": "found",
     "total_jobs": 20
   },
+  "concero": {
+    "jobs_seen": 1,
+    "name": "Concero",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "concora-credit": {
     "jobs_seen": 2,
     "name": "Concora Credit",
@@ -6285,6 +6341,12 @@
     "jobs_seen": 3,
     "name": "Consumer Cellular, Inc.",
     "probed_at": "2026-11-12",
+    "status": "not_found"
+  },
+  "consygn": {
+    "jobs_seen": 1,
+    "name": "Consygn",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "contexture": {
@@ -9631,6 +9693,12 @@
     "probed_at": "2026-12-01",
     "status": "not_found"
   },
+  "fitch": {
+    "jobs_seen": 1,
+    "name": "Fitch Group, Inc.",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "fitch-ratings": {
     "jobs_seen": 2,
     "name": "Fitch Ratings",
@@ -9685,6 +9753,12 @@
     "jobs_seen": 1,
     "name": "FlexGen",
     "probed_at": "2026-12-15",
+    "status": "not_found"
+  },
+  "flexi-software": {
+    "jobs_seen": 1,
+    "name": "Flexi Software",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "flexivan": {
@@ -9801,10 +9875,22 @@
     "probed_at": "2026-11-25",
     "status": "not_found"
   },
+  "flynn": {
+    "jobs_seen": 1,
+    "name": "Flynn Group",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "flywheel": {
     "jobs_seen": 1,
     "name": "Flywheel",
     "probed_at": "2026-11-30",
+    "status": "not_found"
+  },
+  "fnbo": {
+    "jobs_seen": 1,
+    "name": "FNBO",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "fnz": {
@@ -10005,6 +10091,12 @@
     "jobs_seen": 1,
     "name": "Frameworx Consulting",
     "probed_at": "2026-12-05",
+    "status": "not_found"
+  },
+  "franklin-electric": {
+    "jobs_seen": 1,
+    "name": "Franklin Electric",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "franklin-fitch": {
@@ -10971,6 +11063,12 @@
     "status": "found",
     "total_jobs": 12
   },
+  "greycell-labs": {
+    "jobs_seen": 1,
+    "name": "Greycell Labs Inc",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "greylock-partners": {
     "jobs_seen": 1,
     "name": "Greylock Partners",
@@ -11763,6 +11861,12 @@
     "probed_at": "2026-12-06",
     "status": "not_found"
   },
+  "homeserve-usa": {
+    "jobs_seen": 1,
+    "name": "HomeServe USA",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "homeservices-of-america": {
     "jobs_seen": 1,
     "name": "HomeServices of America",
@@ -11785,6 +11889,12 @@
     "jobs_seen": 1,
     "name": "HONHR",
     "probed_at": "2026-12-06",
+    "status": "not_found"
+  },
+  "honorex": {
+    "jobs_seen": 1,
+    "name": "Honorex Technologies.",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "honorhealth": {
@@ -12719,6 +12829,12 @@
     "jobs_seen": 2,
     "name": "Insulet Corporation",
     "probed_at": "2026-11-16",
+    "status": "not_found"
+  },
+  "intact-insurance-us": {
+    "jobs_seen": 1,
+    "name": "Intact Insurance U.S.",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "intec-select": {
@@ -13967,6 +14083,12 @@
     "probed_at": "2026-12-06",
     "status": "not_found"
   },
+  "knights-of-columbus": {
+    "jobs_seen": 1,
+    "name": "Knights of Columbus",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "knitt": {
     "jobs_seen": 2,
     "name": "KniTT",
@@ -14240,6 +14362,12 @@
     "probed_at": "2026-11-24",
     "status": "found",
     "total_jobs": 98
+  },
+  "languageline-solutions": {
+    "jobs_seen": 1,
+    "name": "LanguageLine Solutions",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
   },
   "lansweeper": {
     "jobs_seen": 3,
@@ -17193,6 +17321,12 @@
     "probed_at": "2026-11-11",
     "status": "not_found"
   },
+  "nikon-slm-solutions": {
+    "jobs_seen": 3,
+    "name": "Nikon SLM Solutions",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "niksun": {
     "jobs_seen": 1,
     "name": "NIKSUN",
@@ -17212,6 +17346,12 @@
     "probed_at": "2026-11-08",
     "status": "found",
     "total_jobs": 111
+  },
+  "nippon-sanso-matheson": {
+    "jobs_seen": 1,
+    "name": "Nippon Sanso MATHESON",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
   },
   "nira": {
     "jobs_seen": 1,
@@ -17717,6 +17857,12 @@
     "jobs_seen": 3,
     "name": "Ocho",
     "probed_at": "2026-11-16",
+    "status": "not_found"
+  },
+  "octane\u00ae": {
+    "jobs_seen": 2,
+    "name": "Octane\u00ae",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "oculus": {
@@ -18885,6 +19031,12 @@
     "probed_at": "2026-11-18",
     "status": "not_found"
   },
+  "peterson-cat": {
+    "jobs_seen": 1,
+    "name": "Peterson Cat",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "peterson-technology-partners": {
     "jobs_seen": 2,
     "name": "Peterson Technology Partners",
@@ -18972,6 +19124,14 @@
     "probed_at": "2026-12-01",
     "status": "found",
     "total_jobs": 8
+  },
+  "phoenix-pro-connect": {
+    "ats": "Ashby",
+    "career_url": "https://jobs.ashbyhq.com/phoenix",
+    "name": "Phoenix Pro Connect, LLC",
+    "probed_at": "2027-01-01",
+    "status": "found",
+    "total_jobs": 6
   },
   "photon": {
     "jobs_seen": 5,
@@ -19287,6 +19447,12 @@
     "jobs_seen": 1,
     "name": "PracticeTek",
     "probed_at": "2026-11-26",
+    "status": "not_found"
+  },
+  "prairie-fund-accounting": {
+    "jobs_seen": 1,
+    "name": "Prairie Fund Accounting",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "pratt-&-whitney": {
@@ -19771,10 +19937,22 @@
     "probed_at": "2026-12-03",
     "status": "not_found"
   },
+  "pulsewave": {
+    "jobs_seen": 1,
+    "name": "Pulsewave",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "puma": {
     "jobs_seen": 1,
     "name": "PUMA Group",
     "probed_at": "2026-12-06",
+    "status": "not_found"
+  },
+  "punch-through": {
+    "jobs_seen": 1,
+    "name": "Punch Through",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "purdue-university-institute-of-chips-and-ai": {
@@ -20653,6 +20831,12 @@
     "jobs_seen": 4,
     "name": "Renesas Electronics",
     "probed_at": "2026-11-16",
+    "status": "not_found"
+  },
+  "rennerbrown": {
+    "jobs_seen": 1,
+    "name": "RennerBrown",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "rent-items": {
@@ -26127,6 +26311,12 @@
     "probed_at": "2026-12-13",
     "status": "not_found"
   },
+  "tykhe": {
+    "jobs_seen": 1,
+    "name": "Tykhe Inc",
+    "probed_at": "2027-01-01",
+    "status": "not_found"
+  },
   "tyler": {
     "jobs_seen": 4,
     "name": "Tyler Technologies",
@@ -27943,6 +28133,12 @@
     "jobs_seen": 1,
     "name": "Whip Media",
     "probed_at": "2026-11-21",
+    "status": "not_found"
+  },
+  "whitecrow-research": {
+    "jobs_seen": 1,
+    "name": "WhiteCrow Research",
+    "probed_at": "2027-01-01",
     "status": "not_found"
   },
   "whova": {
